@@ -3,7 +3,7 @@ name: assess-findings
 description: Assess Findings, Improvements and Explorations, preserve evidence and decisions, and recommend scoped next actions. Use for Just, Yak or Explore handoffs, reassessing a specified records folder, and decisions about whether an observed finding warrants a fix, improvement or PR.
 metadata:
   author: sakana
-  version: "2026.11.24"
+  version: "2026.11.29"
 ---
 
 # Assess Findings
@@ -128,6 +128,8 @@ Keep reachability, observed occurrence and response value separate: a supported 
 Fix the response goal before evaluating a remedy. Connect a proposed change to that goal, its evidence-backed benefit, the responsible consumer or repository, and meaningful costs or existing alternatives. Separate independent goals and remedies: explaining an empty view and correcting a library calculation may each have value without either requiring the other.
 
 If a remedy could change what a result means or whether users can still complete a task that works today, identify one such task. Compare the current and proposed behavior on the same inputs. When assessing the proposed remedy, explain what users gain, what they could lose or have to do manually, and whether a narrower fix would address the original finding. Recommend the next step based on this assessment. The user or the responsible project maintainer decides which product change to adopt.
+
+When the cost of an implementation leads you to consider dropping or delaying a capability users have accepted, try an ordinary use case with information the caller already has. Identify the benefit it could retain. Then try a case that depends on the original guarantee and explain what users would lose.
 
 Before recommending that a constraint be removed or relaxed, trace what relies on it and what would enforce it after the change. Check a supported input that could invalidate the replacement guarantee. Use the result to choose the repair and its acceptance checks. Stop when the remaining uncertainty would not change that choice.
 

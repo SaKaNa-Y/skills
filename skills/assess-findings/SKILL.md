@@ -3,7 +3,7 @@ name: assess-findings
 description: Assess Findings, Improvements and Explorations, preserve evidence and decisions, and recommend scoped next actions. Use for Just, Yak or Explore handoffs, reassessing a specified records folder, and decisions about whether an observed finding warrants a fix, improvement or PR.
 metadata:
   author: sakana
-  version: "2026.11.29"
+  version: "2026.12.02"
 ---
 
 # Assess Findings
@@ -137,6 +137,8 @@ When proposed or existing tests affect a repair recommendation or acceptance jud
 
 When a dependency boundary affects the remedy, distinguish the evidence-supported defect location from the proposed intervention location. Explain what that intervention resolves and leaves unresolved, including meaningful compatibility or delivery trade-offs. Mark uncertain attribution explicitly; an effective consumer workaround establishes its tested scope, while upstream resolution needs its own evidence.
 
+Before recommending that a consumer infer missing information, trace its input through the relevant libraries. Check what the producer already knows and what it exposes to the consumer. When users need different details at different steps, compare the smallest fact the producer could share for each step with what the consumer would still check locally. If sharing that fact requires an upstream change, ask whether the local solution would be worth building and maintaining if the interface stayed as it is. Use that answer to recommend starting with an upstream discussion or with the local implementation.
+
 A positive PR recommendation needs a concrete scenario and goal, a supported defect or reasoned practical improvement value, a plausible change that achieves that goal in the appropriate owner, relevant tracker reconciliation, and no outstanding factual uncertainty that could overturn the recommendation. State reasoned benefits as reasoning when they have not been directly observed. Necessity is a stronger claim than worthwhile improvement; assess it only when the decision requires it. When a finding summary or the requested decision calls for priority, assess it using the method below. Yak requests this assessment by default for confirmed findings; other callers retain their reporting scope.
 
 When a concrete repair is proposed, apply the [change-risk criteria](../investigate-with-evidence/references/change-risk.md). Compare alternatives separately when risk affects the choice. With only an observed problem, leave repair risk open until a proposal exists. Carry the selected proposal, level, failure path and material assumptions into the handoff and any eligible primary record. If the shared reference is unavailable, use an applicable project scale or describe the consequences and identify the missing rating basis.
@@ -165,6 +167,8 @@ Proceed when the recommendation follows from the assessed goal and evidence, wit
 Reconcile outcomes against the original questions and current worklist: evidence-supported judgments, judgments bounded by genuine limitations, and work interrupted before its checks. For repair scope or grouping, include the [affected-scope check](#establish-the-affected-scope). Worker agreement and a full set of status labels do not establish completion.
 
 When persistent capture applies, the coordinator carries these outcomes through the [save checkpoint](references/working-records.md#save-and-commit-a-checkpoint): primary assessments first, affected overview fields from those saved assessments, then coverage of the actual changed files. Preserve decisive evidence, relationships, accepted goal and scope, acceptance conditions, user decisions and next action; link existing discussion or specs. Readiness to discuss a finding and readiness to implement it remain separate.
+
+In the primary record, group material options by the question they answer. Keep each reason beside the recommendation or owner decision it explains. Mark choices still open and apply the [handoff check](references/working-records.md#check-handoff-quality).
 
 Build the return from that reconciled state: scenario, disposition and expectation basis, decisive evidence, response rationale, assessed priority and remaining dependency. When reachability affects the judgment, retain in the existing scenario account the conditions and evidence that establish reachability or exclude the claimed path, with material occurrence or frequency limits. A brief explanation or precise evidence pointer is enough. Account for every original in-scope question, including duplicate links and bounded unresolved outcomes. Report the actual saved/committed state separately from the assessment. The coordinator owns the consuming task's final synthesis.
 

@@ -223,6 +223,15 @@
       "limitations": [
         "Bounded offline cases. General omission rate is unknown."
       ]
+    },
+    {
+      "path": "discussions/066-pr662-review-decisions/record.md",
+      "status": "completed",
+      "adoption": "applied",
+      "validation": "supported",
+      "limitations": [
+        "One historical review pair and one small control informed the source wording. The individual edits have no measured general success rate."
+      ]
     }
   ],
   "files": [],

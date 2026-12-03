@@ -3,7 +3,7 @@ name: review-change
 description: Review a PR, branch, commit range or working-tree change against project standards and its intended requirements. Use for code review, review since a fixed point, or the review stage of implementation. Use the requested or established conversation language from the first progress message.
 metadata:
   author: sakana
-  version: "2026.11.18"
+  version: "2026.12.03"
 ---
 
 # Review Change
@@ -76,7 +76,7 @@ When changed tests or a claimed coverage gap affect a finding, use the shared [t
 
 Before accepting a finding, inspect the exact source and the strongest relevant counterevidence. For a behavioral defect, establish the trigger, expected and actual behavior, and consequence. For an explicit standards violation, the applicable rule and conflicting code can suffice without a runtime failure. For a design concern, explain the maintenance situation and cost rather than inventing a failing input. Use a bounded test or reproduction when it could distinguish competing explanations. Inspect setup effects and use existing authorized, controlled environments. Preserve product files and unrelated work. Report actual commands and results separately from static reasoning; a reviewer's agreement or confidence is not evidence.
 
-Distinguish issues introduced, exposed or worsened by this change from problems already present. A real old problem remains visible when relevant, but does not become the author's regression or an authorized repair. An unsupported suspicion stays outside the confirmed-defect count. Material uncertainty that could change the review outcome remains explicit.
+Distinguish issues introduced, exposed or worsened by this change from problems already present. If a problem predates the patch, check whether it still prevents a promised outcome. Report other relevant existing problems separately when the patch leaves their impact unchanged. An unsupported suspicion stays outside the confirmed-defect count. Material uncertainty that could change the review outcome remains explicit.
 
 **Ready when:** reported findings have inspectable support, competing explanations have been addressed where material, and remaining evidence gaps are named.
 
@@ -90,7 +90,7 @@ When the known reach of a failure matters to a repair or merge recommendation, s
 
 When a public output changes a value callers use or an artifact users review or apply, name the affected use and show the old and new output. Omit differences in representation alone unless a project guarantee or a known consumer depends on that representation.
 
-For each finding, including your own, identify the requirement, affected caller or project rule that establishes the expected behavior in that case. If the expectation depends on a new design choice, report the observation and the open question outside the defect count and merge conditions. If a proposed fix for a confirmed regression would also extend a guarantee, keep that extension optional and judge the regression on its own evidence. If you recommend holding the merge, identify the findings or missing acceptance evidence that justify waiting. Explain the consequence. Keep missing evidence outside the defect count. Priority alone does not establish either judgment. If an unresolved requirement would change the verdict, ask for the missing decision and keep it outside the defect count.
+For each finding, including your own, identify the requirement, affected caller or project rule that establishes the expected behavior in that case. If the expectation depends on a new design choice, report the observation and the open question outside the defect count and merge conditions. If a proposed fix for a confirmed regression would also extend a guarantee, keep that extension optional and judge the regression on its own evidence. Tie each reason to hold the merge to a promised outcome, a consequence the patch introduces or worsens, or a project rule. Explain what waiting for a fix would prevent or what a missing acceptance check would establish. If accepting a known regression remains a trade-off, give the maintainer its impact and recovery options. Keep missing evidence outside the defect count. Priority alone does not establish either judgment. If an unresolved requirement would change the verdict, ask for the missing decision and keep it outside the defect count.
 
 Each finding gives a precise title, priority or impact, the location in the examined state, expectation or rule, consequence and supporting evidence. Include triggering conditions for behavioral defects and the relevant maintenance situation for design concerns. Give a repair direction when supported, without requiring a patch. Label a justified heuristic as a design concern rather than a confirmed defect. Keep pure preferences and tool-enforced formatting noise out of the findings; include material check failures in the check results. Use the project's priority convention when present, otherwise explain impact plainly.
 

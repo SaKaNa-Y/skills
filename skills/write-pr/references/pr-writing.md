@@ -3,14 +3,23 @@
 The PR title and description must be in English, whatever language the user,
 issue or Working Record uses. Apply this method to new text and revisions.
 Use this template and its writing rules. Use the target repository to establish
-facts. Do not adopt its PR template, title conventions or prose rules.
+facts. Read its contribution guide and PR template for concrete validation,
+compatibility and rollout requirements. Check stale instructions against current
+project guidance or tooling. Put applicable requirements and gaps beside the
+claims they affect. Keep this title style and body template.
 
 ## Prepare the draft
 
 1. Identify the intended base and head. Read the full candidate diff, relevant
-   implementation and tests, and the existing PR text when revising it. For a
-   stacked PR, compare against its intended parent branch. If the candidate is
-   local, distinguish its changes from the published version.
+   implementation and tests, and the existing PR text when revising it. Check
+   the actual PR base and compare committed changes with `git diff base...head`
+   (use the parent branch for a stack). Account separately for local changes,
+   including new files intended for the PR. Consult Git history when a revert
+   or overlapping commits obscure what survives in the diff.
+   Read generated files, lockfiles and snapshots to the depth their effect
+   warrants. A dependency resolution or changed expected output can be the
+   change under review. Trace entry points and callers as far as each claim
+   about their behavior requires.
 2. Recover the actual use case, problem, acceptance conditions and relevant
    issue scope. Use the agreement, issue and applicable Working Records. If
    essential author intent is still unknown after checking these sources, ask
@@ -18,7 +27,12 @@ facts. Do not adopt its PR template, title conventions or prose rules.
 3. Match each material claim to the code or observation that supports it.
    Keep required failure conditions separate from optional triggers. Describe
    a cause only when established. A reproduction setup or a workaround can
-   help demonstrate the issue without explaining its cause.
+   help demonstrate the issue without explaining its cause. Use the
+   [comparison evidence method](comparison-evidence.md) to select or qualify
+   evidence. Carry final user requirements into the claims they affect.
+   Omit the patch author's model and tools, including when a project template
+   requests them. Omit a fixed sign-off. Mention human review only when
+   confirmed for this revision.
 4. Before writing or editing any English PR text, load and apply the installed
    `simple-english/SKILL.md`. Reuse its instructions if already loaded. Preserve
    the author’s meaning, uncertainty, identifiers, literal output and the required
@@ -31,7 +45,7 @@ facts. Do not adopt its PR template, title conventions or prose rules.
 Use `<type>(<scope>)!?: <imperative summary>`. Select the type from the main
 purpose of the whole PR. Use `feat`, `fix`, `refactor`, `perf`, `docs`,
 `test`, `deps`, `build`, `ci`, `chore` or `revert` as appropriate. Choose
-a recognizable feature, module or subsystem as the scope. Omit the scope
+the project's existing package, module or feature name as the scope. Omit the scope
 when the change has no clear one. Add `!` for a breaking change. Start the
 subject with a lowercase imperative verb, omit the final period and aim for
 72 characters or fewer without losing essential meaning.
@@ -50,7 +64,7 @@ before Summary only when the issue meets the closing rule below.
 ## Summary
 
 <One or two sentences about the scenario and problem or need.>
-<A visual that explains the change.>
+<A comparison sketch or diagram when it makes the change easier to see.>
 
 ## Evidence
 
@@ -73,9 +87,14 @@ action and conditions that triggered the problem, its observable effect and
 the correction. Open a feature with a concrete use case, the previous
 limitation and the new capability. For other work, explain the practical
 need. Include implementation details only when they help assess correctness,
-scope or a tradeoff. Keep the account proportional to the change.
+scope or a tradeoff. Mention a rejected option only when its cost or constraint
+explains the final choice. For a stacked PR, name the parent PR and what this
+layer adds in one sentence.
 
-Pick the smallest visual that answers the reviewer's question:
+Choose the form that makes the old and new behavior easiest to compare.
+If two parallel lines show the changed rule more clearly than prose, use or
+retain a two-line diff sketch in Summary. Let the opening prose explain the
+user-visible effect. Use prose alone when the comparison is just as clear.
 
 | Question | Form |
 | --- | --- |
@@ -85,7 +104,11 @@ Pick the smallest visual that answers the reviewer's question:
 | How do several rules together determine the result for any input? | Pseudocode |
 
 Label illustrative inputs and outputs as examples. Put the visual beside the
-claim it explains. One view is enough when a second would repeat it.
+claim it explains. For two views, use the same participants and level of
+detail, and mark the step that changed. A short before/after table can show
+how responsibilities moved across modules. If a working preview, PR build
+or API example already reaches the changed behavior, check that it targets
+this revision and give the reviewer a direct way to try it.
 
 For a confirmed breaking change, add `### Breaking change` under Summary,
 immediately after the opening prose. Identify the old and new contracts,
@@ -96,7 +119,8 @@ Evidence and rollback conditions in Door.
 
 ### Evidence
 
-Keep both Before and After. Describe the operation, when or where the result
+Keep one bullet per comparison, with After on the continuation line under
+Before as shown in the template. Describe the operation, when or where the result
 was observed, and the actual result. Compare the same input and operation
 when possible. For example, state which shortcuts the test read back after
 saving. A passing assertion about saved data supports that behavior only.
@@ -110,9 +134,11 @@ failed or unrun check when it limits a claim.
 
 Include a real command when it helps reproduce the check, a specific CI job
 or artifact link when it helps inspect the result, or a screenshot or clip
-when visible behavior matters. For a visual comparison use comparable states.
-If reproducing a failure required applying a new test to the base revision,
-say so. Omit unrelated checks and debugging history.
+when visible behavior matters. Place each result or attachment under its
+corresponding Before or After. Give the shortest steps when a hidden setting,
+fixture or action is needed to see the result. A try-it link alone establishes
+no observation. Report measured regressions that affect the review alongside
+gains, even when tests pass. Omit unrelated checks and debugging history.
 
 ### Merge Danger and Working Records
 
@@ -121,7 +147,9 @@ say so. Omit unrelated checks and debugging history.
   timing, name the step that changes the answer.
 - **Blast Radius:** Name the affected users, callers, data or workflows in a
   word or short phrase. Add a concrete consequence and any condition that
-  materially limits the reach.
+  materially limits the reach. For a material failure path, name its guard
+  and supporting check or gap. Distinguish a merge blocker from a condition
+  that must be met before enabling the change.
 - **Change Risk:** Use the assessment for the whole candidate patch. Read
   the applicable primary Working Record or the implementation handoff,
   including the rated revision or proposal, failure path, reach, recovery
@@ -148,7 +176,8 @@ Formal record updates belong to the assessment or implementation workflow.
 Verify the issue identity and its current scope against the complete change.
 For a PR targeting the default branch that resolves the whole issue, put
 `Closes #N` on its own line before Summary. Use a qualified repository
-reference for a cross-repository issue. For a non-default target, use a plain
+reference for a cross-repository issue. Judge each issue separately and use
+one closing line per fully resolved issue that qualifies. For a non-default target, use a plain
 reference and reconsider closure in the PR targeting the default branch.
 
 For partial coverage, cite the issue in Summary and say which scope is fixed
@@ -163,7 +192,9 @@ Respect the requested edit scope. For existing PRs, compare the current title
 and body with the full candidate diff and preserve accurate author wording,
 visuals and evidence. When the requested description contains non-English
 prose, translate that prose into English while preserving its meaning and
-quoted evidence. Change the parts affected by new facts or scope.
+quoted evidence. After a follow-up changes the scope, behavior, risk, issue
+coverage, verification or media, revise the affected claims against the new
+head.
 Recheck the title, Summary, Evidence, all three Merge Danger fields and
 closing lines. If part of a fix is withdrawn, narrow any broad title, remove
 stale After claims, and replace an obsolete closing line with the remaining
@@ -173,3 +204,6 @@ claim in another field to the caller.
 Read the result once as a reviewer. Keep only material that helps explain the
 need, assess correctness or evaluate risk. Return the requested English
 title, description or revision and surface any material blocker separately.
+For local media, hand the publisher the files and their exact positions in
+the body (scenario and Before or After). Distinguish pending uploads from
+usable URLs. Keep needed copies available through publication and verification.

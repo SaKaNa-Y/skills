@@ -79,6 +79,12 @@ Handle in-scope defects discovered during implementation. Preserve independently
 
 Keep three questions distinct: does the change implement the agreement, does it follow repository standards, and does the behavior work under the tested conditions? Use [Review Change](../review-change/SKILL.md) when available for the Standards and Spec review of the selected change. Give it the agreement, examined state and relevant guidance; it returns evidence and findings for this workflow to handle. It does not replace execution. If unavailable, perform proportionate review inline and state that the shared method did not run. Activate explicit-only alternatives only when the user selects them.
 
+For final verification that compares behavior, use the [comparison evidence
+method](../write-pr/references/comparison-evidence.md). When drafting a PR,
+give the writer the
+examined base and integrated revision, matched observations and their limits,
+including publishable media when the claim needs it.
+
 When repairing runnable commands or configuration examples, use the [documentation verification example](references/documentation-verification.md) to check the edited document from its stated starting conditions.
 
 Choose independent review or verification when complexity, risk or hidden author assumptions justify it and delegation is available. Give a verifier the acceptance conditions, delivered artifacts, setup and safety constraints, not a preferred verdict. Inline checks remain valid where proportionate but are not labeled independent.
@@ -93,7 +99,10 @@ For follow-up reviews, use [Review Change's revision method](../review-change/SK
 
 Inspect the final diff, target branch, existing PR and applicable commit conventions. Whenever drafting or revising a PR title or description, including direct follow-ups and single-field edits, read and apply the [Write PR method](../write-pr/references/pr-writing.md). Supply the agreed scope, base and head, current PR text, relevant issues and Working Records, verification evidence and the final patch risk. Apply its required English-writing dependency and its rules for incomplete evidence. If the method is unavailable, return the factual handoff and identify the pending writing step. A local or commit-only endpoint needs this method only when PR text is requested.
 
-Keep useful adjacent work and excluded matches in authorized Working Records. When shortening an account for the author, preserve the supported scenario and its limits. Under the user's implementation request and applicable authorization, commit and create a Draft PR, or update the matching PR without creating a duplicate. Preserve an existing PR's draft/ready state unless a change is authorized. Attach the PR to the current task when the host requires it. Never merge it as part of this skill.
+Keep useful adjacent work and excluded matches in authorized Working Records. When shortening an account for the author, preserve the supported scenario and its limits. Under the user's implementation request and applicable authorization, commit and create a Draft PR, or update the matching PR without creating a duplicate. Preserve an existing PR's draft/ready state unless a change is authorized. For PRs with attachments, use the [publication checks](references/pr-publication.md)
+for upload, rendered verification and cleanup. For every published PR, check
+the actual title, base, head revision and rendered body against the handoff.
+Attach the PR to the current task when the host requires it. Never merge it as part of this skill.
 
 Report the actual patch's risk with its reason, the decisive checks and any gap that affects the requested endpoint. Reconcile differences from the initial estimate using evidence from the integrated change. For recorded work, include this judgment in the same writeback.
 

@@ -108,6 +108,14 @@ Before a capture or assessment handoff, check whether an agent without the origi
 
 For continued discussion, preserve selected and rejected alternatives with their reasons, unresolved questions and the next decision or factual check. For implementation, retain the user's selected scope, preserved behavior, acceptance conditions and execution authority, or name the gaps that must be settled first. An unfinished opportunity can be ready for continued discussion without being ready or authorized for implementation. When a repair has a risk rating, keep its proposal or patch revision, level, reason, and decisive evidence or gaps in the same primary record. Retain the earlier basis when the level changes. For a PR that covers several records, link the whole-change judgment where relevant and preserve each problem's own priority. Assessment records also retain priority when assessed, relevant issue/PR coverage, remaining acceptance conditions and the reason for a changed status. Link supporting artifacts instead of duplicating them. For provisional capture, identify missing facts and the check that would resolve them; do not invent a diagnosis or require completed assessment before saving. A status label alone is not a usable handoff.
 
+For a comparison that informs acceptance or a PR claim, keep the base and
+candidate revisions, matched input or command, observation point and results
+together in the existing primary record or its linked evidence packet. Identify
+simulations, material regressions and the limits of unverified claims. Link any
+required retained media by scenario and revision, using a durable location
+with the appropriate access. A later PR can cite that evidence after checking
+its revision and conditions.
+
 Preserve essential evidence before disposable cleanup. Prefer a small replayable input, command and result over full logs; retain the version and known limitations. Sanitize secrets and unrelated personal data. A temporary path about to be removed is not durable evidence. Large evidence deletion requires an applicable retention policy or explicit instruction.
 
 ## Qualify evidence on entry

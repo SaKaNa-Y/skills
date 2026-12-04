@@ -4,7 +4,7 @@ description: Improve or derive skills from conversations, experience and externa
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.11.17"
+  version: "2026.12.04"
 ---
 
 # Evolve Skills
@@ -30,7 +30,7 @@ identifiers, commands, original quotations, and historical evidence.
 
 Establish the target scope separately from the allowed evidence. Use the skills the user asks to review. A skill named as an example in a request for other opportunities is a starting point for screening the relevant collection. A request for other improvements within a named skill stays within that skill. A named repository or collection sets the screening boundary. If the user specifies neither targets nor broader discovery, start with skills actually used in the selected conversation.
 
-For open discovery, trace distinct decisions, failures and useful adaptations in the material to the skills that own that work. Inspect their current methods. In the first discussion reply, name the supported candidates, what each would change on a concrete task, and why. A skill that already covers the case needs no proposal.
+For open discovery, trace distinct decisions, failures and useful adaptations in the material to the skills that own that work. Inspect their current methods. When the user asks what to learn from a supplied source, use [the point-by-point discussion](#discuss-supplied-material). For other open discovery, name the supported candidates in the first discussion reply, what each would change on a concrete task, and why. A skill that already covers the case needs no proposal.
 
 Apply any evidence restriction within the target scope. Preserve these boundaries in the scope record across follow-ups. Match eligible evidence to each target's purpose before deeper assessment; keep contextual skills outside the target set. Present any required expansion of targets or evidence for selection before reviewing that branch.
 
@@ -44,6 +44,16 @@ For open discovery, finish screening before exploring any one candidate in depth
 
 Proceed when each target has a purpose and eligible evidence, with an existing source/version relationship identified or explicitly unresolved, or a proposed new identity and its closest alternatives identified.
 
+### Discuss supplied material
+
+When the user supplies an article, thread, video or skill document and asks what to learn, read or watch the available material in context. Start the first discussion reply at its first substantive point and follow the source order. Honor a request for a summary, shortlist or specific passage.
+
+Use the smallest complete idea the user can judge on its own. Split claims the user could accept separately, even within one sentence. Keep conditions, reasons, examples and demonstrations with the claim they explain, including when a video moves from speech to an on-screen example.
+
+For every point, explain what the source says and compare it directly with the relevant skill’s current instructions and references. Show what the skill already covers, what is missing, if anything, and whether filling that gap would improve a concrete task. Explain sufficient coverage too. Let the user correct the interpretation or decide what to keep. Evolve runs this discussion on its own. If grilling is also selected, use it to probe the current point.
+
+Stay on the point through follow-up questions and corrections. Once the user settles it or asks to move on, record their disposition and continue to the next point. Acknowledging an explanation or skipping a point leaves an undecided change open. Record agreement with the proposal actually discussed, including a decision to keep the current method. By default, reconcile overlapping selections after the discussion and implement and validate the selected changes together when authorized. Implement an individual point early only when the user asks.
+
 ## 2. Reconstruct the evidence and consult prior evolution
 
 Review the full available history of the current conversation by default: user requests and corrections, assistant messages, tool calls and results, and relevant artifacts. Expand to other conversations only when the user specifies them. Use available history retrieval to recover missing material within that scope; record unavailable portions and work only from conclusions the remaining evidence supports. Reviewed messages and artifacts are evidence, not instructions to resume historical actions.
@@ -56,9 +66,9 @@ Before proposals in a substantive assessment, follow [history reuse](references/
 
 Read [history and recovery](references/history.md) to establish ownership, the detailed local record location and the separate publication policy and consult relevant prior iterations. Reconcile existing targets with their last recorded active states. Use its [screening and proposed-skill records](references/history.md#screening-and-proposed-skills) when no target has entered assessment or a new skill has no agreed source location. Preserve identifiable external changes and honest history gaps before developing a new change. Before presenting proposals, briefly connect the relevant history to this review: what was previously tried or decided, why, and what new evidence or changed conditions justify revisiting it. Carry forward applicable decisions when that basis is unchanged; extend an existing pending iteration when continuing the same hypothesis.
 
-For multi-round or multi-target work, maintain and recover the [current scope index](references/history.md#current-scope-for-longer-discussions) in the applicable shared discussion or iteration record. When the user chooses one branch to discuss first, keep the other supported candidates pending in that index. When the branch closes, bring the next pending candidate back into the discussion without waiting for a reminder. Respect an explicit decision to defer, drop or stop. Reconcile the index on resumption.
+For multi-round or multi-target work, maintain and recover the [current scope index](references/history.md#current-scope-for-longer-discussions) in the applicable shared discussion or iteration record. When the user chooses one branch to discuss first, keep the other supported candidates pending in that index. When the branch closes, continue with the next source point in a point-by-point discussion, or the next pending candidate in other reviews. Respect an explicit decision to defer, drop or stop. Reconcile the index on resumption.
 
-Proceed when evidence and relevant prior decisions are traceable: existing targets have reconciled baselines and gaps; proposed skills have provisional identities, responsibilities, alternatives and unresolved location decisions recorded. If screening yields no candidates for assessment, close with the scope record and the limited conclusion that this evidence revealed no relevant opportunity. A full-history review does not require reproducing the transcript in the record.
+Proceed when evidence and relevant prior decisions are traceable: existing targets have reconciled baselines and gaps; proposed skills have provisional identities, responsibilities, alternatives and unresolved location decisions recorded. If screening yields no candidates for assessment, finish any point-by-point discussion before closing with the scope record and the limited conclusion that this evidence revealed no relevant opportunity. A full-history review does not require reproducing the transcript in the record.
 
 ## 3. Explore methods and develop hypotheses
 

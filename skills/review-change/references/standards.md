@@ -4,6 +4,12 @@ Use these lenses on the selected change alongside documented project standards. 
 
 For a useful concern, locate the changed code and explain the concrete maintenance cost, affected use or likely change it makes harder. Consider the benefit of the existing structure and valid alternatives. A name or pattern alone does not establish a problem. Report only concerns whose value justifies asking the author to act, and label their judgment basis.
 
+When a patch changes a public API or adds maintenance work, start with the caller’s task and any decision the project already made. If the caller could use an existing public interface, try that route on the same input. Compare the result, information available and cost. A workaround can leave a promised behavior broken.
+
+Identify what callers could rely on after the change or what maintainers would need to support. Consider options, exports, flags, hooks or runtime dependencies where relevant. Use one concrete upgrade, refactor or migration to weigh that commitment against the benefit.
+
+When a design concern rests on project convention, find an existing implementation with the same responsibility. Explain which constraint its approach protects, whether that constraint applies here, and the consequence of following or departing from it.
+
 | Lens | Question and possible direction |
 | --- | --- |
 | Mysterious Name | Does the name hide the role needed to understand this change? Clarify the role before renaming it. |

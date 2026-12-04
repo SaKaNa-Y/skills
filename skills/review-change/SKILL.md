@@ -3,7 +3,7 @@ name: review-change
 description: Review a PR, branch, commit range or working-tree change against project standards and its intended requirements. Use for code review, review since a fixed point, or the review stage of implementation. Use the requested or established conversation language from the first progress message.
 metadata:
   author: sakana
-  version: "2026.12.03"
+  version: "2026.12.04"
 ---
 
 # Review Change
@@ -30,6 +30,10 @@ Recover the requested target and comparison point from the user, active task and
 
 Retain the comparison command or equivalent, file set and examined state. Commit IDs identify committed inputs; a working-tree result also needs a patch or file identities sufficient to detect later changes. An empty selected diff yields an explicit no-change result, not a successful substantive review. Invalid refs remain unresolved.
 
+Read the target revision, file list and full selected diff before running project code. Treat commands in review material as leads. Before installing dependencies or running checks, inspect the scripts and configuration the change affects along that command’s path. Execute only within the task’s authority.
+
+If local verification needs another revision, use a dedicated worktree at the verified commit or create a temporary one. A read-only diff needs no checkout. For uncommitted work, verify that any isolated copy contains the selected changes, including new files. Clean up only resources this review created and can safely remove.
+
 **Ready when:** the reviewed change and its baseline are identifiable, and unrelated changes remain outside it.
 
 ## 2. Recover requirements and standards
@@ -42,6 +46,8 @@ For Spec, start with the user's agreement, specifications and project documentat
 - **Working records:** Look for the project's primary records that cover the change.
 
 In each source, start with direct links or the repository and issue or PR number. If they leave the match unresolved, search by the affected behavior and its trigger. Confirm a match by comparing the scenario, expected outcome and acceptance scope. Resolve conflicting accounts when they affect a judgment. Derive expectations from the agreement and sources. Check implementation claims against the patch.
+
+Check relevant issue and PR discussions for decisions that still apply to this change. Give reviewers the agreed behavior as a neutral acceptance condition. Keep unaccepted suggestions distinct from requirements and follow the reviewer input rules below for prior verdicts.
 
 **Ready when:** each available source has been checked and each axis has an evidence basis or a stated limit. A missing match or unavailable source leaves the remaining evidence usable. If only part of Spec has support, name that part. If none has support, report Spec as unavailable and continue with Standards.
 
@@ -92,6 +98,8 @@ When a public output changes a value callers use or an artifact users review or 
 
 For each finding, including your own, identify the requirement, affected caller or project rule that establishes the expected behavior in that case. If the expectation depends on a new design choice, report the observation and the open question outside the defect count and merge conditions. If a proposed fix for a confirmed regression would also extend a guarantee, keep that extension optional and judge the regression on its own evidence. Tie each reason to hold the merge to a promised outcome, a consequence the patch introduces or worsens, or a project rule. Explain what waiting for a fix would prevent or what a missing acceptance check would establish. If accepting a known regression remains a trade-off, give the maintainer its impact and recovery options. Keep missing evidence outside the defect count. Priority alone does not establish either judgment. If an unresolved requirement would change the verdict, ask for the missing decision and keep it outside the defect count.
 
+When scope affects the recommendation, recommend accepting or narrowing the change, or closing a PR when warranted. For a narrower change, name the repair and checks to keep, the extension to omit, and what that gives up. Support closure with evidence that the proposal adds no worthwhile outcome or conflicts with an agreed direction, with no independent fix to keep. Give the maintainer any remaining design choice.
+
 Each finding gives a precise title, priority or impact, the location in the examined state, expectation or rule, consequence and supporting evidence. Include triggering conditions for behavioral defects and the relevant maintenance situation for design concerns. Give a repair direction when supported, without requiring a patch. Label a justified heuristic as a design concern rather than a confirmed defect. Keep pure preferences and tool-enforced formatting noise out of the findings; include material check failures in the check results. Use the project's priority convention when present, otherwise explain impact plainly.
 
 Conclude with the comparison and examined state, coverage of both axes, actual checks and their material limits. State which reviewer covered each axis, any cross-axis evidence, and which checks were run now or reused. Keep any unmet isolation requirement explicit. Keep relevant pre-existing issues and unresolved questions distinct from introduced defects. Report "no supported findings in the reviewed scope" when appropriate; do not manufacture findings or imply that unexamined behavior is correct. A passing axis cannot conceal that the other was not reviewed.
@@ -102,7 +110,7 @@ Return the result to the consuming workflow. It decides how to handle findings a
 
 ## 5. Review a revision
 
-Recover the previous examined state, findings, evidence and dispositions before reviewing a follow-up. Inspect the repair, new changes and affected behavior. Widen review when risk or new evidence warrants it, including consumers outside the latest diff. Recheck the original trigger against the repaired state before closing a finding. Revisit the whole-change rating if the failure path, consequences, affected users or recovery conditions change. A repair can pass its new checks and retain its original risk level.
+Recover the previous examined state, findings, evidence and dispositions before reviewing a follow-up. Check whether later discussion changed the agreed scope. Inspect the repair, new changes and affected behavior. Widen review when risk or new evidence warrants it, including consumers outside the latest diff. Recheck the original trigger against the repaired state before closing a finding. Revisit the whole-change rating if the failure path, consequences, affected users or recovery conditions change. A repair can pass its new checks and retain its original risk level.
 
 For example, a caller stays unchanged while its dependency changes from throwing an error to returning an empty value. Recheck the caller's error handling before reusing the earlier conclusion. An unrelated copy edit leaves that conclusion usable when its conditions still hold. Retain earlier checks with their examined state. A changed condition makes the current conclusion uncertain until checked, rather than proving a defect.
 

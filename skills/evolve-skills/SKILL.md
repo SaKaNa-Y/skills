@@ -48,7 +48,7 @@ Proceed when each target has a purpose and eligible evidence, with an existing s
 
 When the user supplies an article, thread, video or skill document and asks what to learn, read or watch the available material in context. Start the first discussion reply at its first substantive point and follow the source order. Honor a request for a summary, shortlist or specific passage.
 
-Use the smallest complete idea the user can judge on its own. Split claims the user could accept separately, even within one sentence. Keep conditions, reasons, examples and demonstrations with the claim they explain, including when a video moves from speech to an on-screen example.
+Use the smallest complete idea the user can judge on its own. Split claims the user could accept separately, even within one sentence. Discuss each relevant idea from a linked source as its own point when the user could accept or decline it independently. Keep conditions, reasons, examples and demonstrations with the claim they explain, including examples from linked sources and on-screen demonstrations in a video.
 
 For every point, explain what the source says and compare it directly with the relevant skill’s current instructions and references. Show what the skill already covers, what is missing, if anything, and whether filling that gap would improve a concrete task. Explain sufficient coverage too. Let the user correct the interpretation or decide what to keep. Evolve runs this discussion on its own. If grilling is also selected, use it to probe the current point.
 

@@ -369,14 +369,16 @@ Start with an agreed outcome, scope and acceptance conditions in a record, issue
 For basic implementation with inline review, install:
 
 ```bash
-npx skills@latest add SaKaNa-Y/skills --skill implement-change assess-findings investigate-with-evidence
+npx skills@latest add SaKaNa-Y/skills --skill implement-change write-pr assess-findings investigate-with-evidence
 ```
 
 For independent Standards and Spec review, install the combination that includes Review Change:
 
 ```bash
-npx skills@latest add SaKaNa-Y/skills --skill implement-change assess-findings investigate-with-evidence review-change
+npx skills@latest add SaKaNa-Y/skills --skill implement-change write-pr assess-findings investigate-with-evidence review-change
 ```
+
+For a PR title or description, `implement-change` reads the [Write PR method](../skills/write-pr/references/pr-writing.md). Make the external `simple-english` skill readable to the agent. Select `$write-pr` directly to draft or revise the English text without publishing.
 
 `implement-change` implements and verifies the agreed outcome. `assess-findings` supplies assessment and shared record methods. `investigate-with-evidence` resolves factual gaps that affect the implementation.
 

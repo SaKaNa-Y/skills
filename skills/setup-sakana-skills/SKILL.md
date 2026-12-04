@@ -4,7 +4,7 @@ description: Configure global defaults and project conventions for change-risk r
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.11.13"
+  version: "2026.12.04"
 ---
 
 # Setup Sakana Skills

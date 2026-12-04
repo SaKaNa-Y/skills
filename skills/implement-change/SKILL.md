@@ -4,7 +4,7 @@ description: Implement an agreed change from findings, a spec, tickets or a conc
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.11.17"
+  version: "2026.12.04"
 ---
 
 # Implement Change
@@ -17,7 +17,8 @@ Use Assess Findings and its Investigate with Evidence dependency for shared reco
 
 ## English output
 
-`simple-english` is optional. If it is installed and readable, use it when
+For PR titles and descriptions, use the required writing method in [step 5](#5-deliver-and-write-back).
+For other English prose, `simple-english` is optional. If it is installed and readable, use it when
 writing or revising English prose. Reuse instructions already loaded.
 If it is unavailable, write clear English and complete the task normally.
 Its absence does not require installation, an exception, or draft-only delivery.
@@ -90,7 +91,9 @@ For follow-up reviews, use [Review Change's revision method](../review-change/SK
 
 ## 5. Deliver and write back
 
-Inspect the final diff, repository commit/PR conventions, target branch and existing PR before publishing. Prepare an accurate description of the scenario, trigger, impact, change value, evidence and limits. Include an issue or PR reference when it directly concerns this problem, is a necessary dependency, or explains correctness or compatibility relevant to review. Retain useful adjacent work and excluded matches in authorized Working Records; each published reference should have a clear role in assessing this change. Preserve that scenario account when producing a shorter author explanation; describe supported use without inventing personal experience. Under the user's implementation request and applicable authorization, commit and create a Draft PR, or update the matching PR without creating a duplicate. Preserve an existing PR's draft/ready state unless a change is authorized. Attach the PR to the current task when the host requires it. Never merge it as part of this skill.
+Inspect the final diff, target branch, existing PR and applicable commit conventions. Whenever drafting or revising a PR title or description, including direct follow-ups and single-field edits, read and apply the [Write PR method](../write-pr/references/pr-writing.md). Supply the agreed scope, base and head, current PR text, relevant issues and Working Records, verification evidence and the final patch risk. Apply its required English-writing dependency and its rules for incomplete evidence. If the method is unavailable, return the factual handoff and identify the pending writing step. A local or commit-only endpoint needs this method only when PR text is requested.
+
+Keep useful adjacent work and excluded matches in authorized Working Records. When shortening an account for the author, preserve the supported scenario and its limits. Under the user's implementation request and applicable authorization, commit and create a Draft PR, or update the matching PR without creating a duplicate. Preserve an existing PR's draft/ready state unless a change is authorized. Attach the PR to the current task when the host requires it. Never merge it as part of this skill.
 
 Report the actual patch's risk with its reason, the decisive checks and any gap that affects the requested endpoint. Reconcile differences from the initial estimate using evidence from the integrated change. For recorded work, include this judgment in the same writeback.
 

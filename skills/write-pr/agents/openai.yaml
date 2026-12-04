@@ -1,0 +1,6 @@
+interface:
+  display_name: "Write PR"
+  short_description: "Draft or revise an English pull request"
+  default_prompt: "Use $write-pr to draft or revise the English title and description for this pull request."
+policy:
+  allow_implicit_invocation: false

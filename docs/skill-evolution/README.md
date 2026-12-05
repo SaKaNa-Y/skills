@@ -33,3 +33,5 @@ See the [history policy](../agents/evolution-history.md) for selection and reten
 - [Tracing changed skill behavior](discussions/052-evolve-regression-history/record.md).
 
 - [Review findings and merge decisions](discussions/066-pr662-review-decisions/record.md).
+
+- [Review Change](skills/review-change/index.md) covers scope decisions on a first review.

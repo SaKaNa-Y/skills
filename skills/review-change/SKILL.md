@@ -3,7 +3,7 @@ name: review-change
 description: Review a PR, branch, commit range or working-tree change against project standards and its intended requirements. Use for code review, review since a fixed point, or the review stage of implementation. Use the requested or established conversation language from the first progress message.
 metadata:
   author: sakana
-  version: "2026.12.04"
+  version: "2026.12.05"
 ---
 
 # Review Change
@@ -47,7 +47,7 @@ For Spec, start with the user's agreement, specifications and project documentat
 
 In each source, start with direct links or the repository and issue or PR number. If they leave the match unresolved, search by the affected behavior and its trigger. Confirm a match by comparing the scenario, expected outcome and acceptance scope. Resolve conflicting accounts when they affect a judgment. Derive expectations from the agreement and sources. Check implementation claims against the patch.
 
-Check relevant issue and PR discussions for decisions that still apply to this change. Give reviewers the agreed behavior as a neutral acceptance condition. Keep unaccepted suggestions distinct from requirements and follow the reviewer input rules below for prior verdicts.
+Check relevant issue and PR discussions for decisions that still apply to this change. Before assigning a first review, distinguish the original problem and accepted requirements from behavior proposed by the patch. Give each reviewer the basis for an expectation when its status could affect the verdict. Pass the author's additional promises as proposals to examine. Keep tests written by the patch attached to the behavior they demonstrate. Keep unaccepted suggestions distinct from requirements and follow the reviewer input rules below for prior verdicts.
 
 **Ready when:** each available source has been checked and each axis has an evidence basis or a stated limit. A missing match or unavailable source leaves the remaining evidence usable. If only part of Spec has support, name that part. If none has support, report Spec as unavailable and continue with Standards.
 
@@ -71,12 +71,16 @@ Use the [change-risk criteria](../investigate-with-evidence/references/change-ri
 
 For changes with several behaviors or shared boundaries, organize inspection by observable outcomes, contracts and behavior that must remain intact. Connect each to changed code, necessary unchanged context and shared dependencies. Use failure consequences and unresolved questions to choose focused checks and review depth. Check interactions between these behaviors as well as each behavior itself. Keep the selected change covered by both axes. A small change can keep this reasoning inline.
 
+On the first review, compare the whole patch with that scope and the supported behavior it must preserve. If a finding concerns a proposed addition, consider both fixing the addition and omitting it. Explain which outcome each choice preserves or loses before making it a merge condition.
+
 Keep the two axes distinct while inspecting the same change:
 
-- **Standards:** identify violations of applicable rules and consequential design concerns. Cite the rule for a violation. Label design heuristics as judgments, with the concrete maintenance problem they could prevent.
-- **Spec:** identify missing or partial requirements, unrequested behavior, and implementations that appear to meet a requirement but fail under relevant conditions. Connect each finding to its supported expectation.
+- **Standards:** identify violations of applicable rules and consequential design concerns. Cite the rule for a violation. Label design heuristics as judgments, with the concrete maintenance problem they could prevent. Trace changes in public behavior, shared code, or dependencies to the affected callers and the layer that owns the behavior. Use the standards reference to compare a plausible caller-side or existing solution on the same task. For a new or changed commitment, identify what callers gain and what maintainers must support through a future change.
+- **Spec:** identify missing or partial requirements, unrequested behavior, and implementations that appear to meet a requirement but fail under relevant conditions. Connect each finding to its supported expectation. Check which parts of the patch the agreed outcome requires. When a part could be omitted, identify a supported scenario where keeping or removing it could change the result.
 
 Follow callers, configuration, state transitions and consumers when the change can affect them. Inspect unchanged code needed to judge the change; do not turn that trace into an unrelated audit. Security, performance, data integrity and documentation accuracy matter where they bear on these judgments. A test gap is material when it leaves a concrete promised behavior or preservation condition unsupported, not simply because a file lacks a test.
+
+To judge whether a particular change is needed, compare the full patch with an alternative that omits or replaces that part while keeping the rest of the repair. Use the same caller, input and agreed outcome. Trace where the alternatives would behave differently and whether the supported workflow reaches that condition. If source and contract settle it, use that evidence. If the recommendation still turns on runtime behavior, a supported platform or public types, run the smallest check that can distinguish those alternatives.
 
 When changed tests or a claimed coverage gap affect a finding, use the shared [test-value method](../investigate-with-evidence/references/test-value.md) within the selected review scope.
 
@@ -98,7 +102,7 @@ When a public output changes a value callers use or an artifact users review or 
 
 For each finding, including your own, identify the requirement, affected caller or project rule that establishes the expected behavior in that case. If the expectation depends on a new design choice, report the observation and the open question outside the defect count and merge conditions. If a proposed fix for a confirmed regression would also extend a guarantee, keep that extension optional and judge the regression on its own evidence. Tie each reason to hold the merge to a promised outcome, a consequence the patch introduces or worsens, or a project rule. Explain what waiting for a fix would prevent or what a missing acceptance check would establish. If accepting a known regression remains a trade-off, give the maintainer its impact and recovery options. Keep missing evidence outside the defect count. Priority alone does not establish either judgment. If an unresolved requirement would change the verdict, ask for the missing decision and keep it outside the defect count.
 
-When scope affects the recommendation, recommend accepting or narrowing the change, or closing a PR when warranted. For a narrower change, name the repair and checks to keep, the extension to omit, and what that gives up. Support closure with evidence that the proposal adds no worthwhile outcome or conflicts with an agreed direction, with no independent fix to keep. Give the maintainer any remaining design choice.
+Give a scope recommendation with the initial review, including when there are no defects. Recommend narrowing when it preserves the required outcome and existing supported behavior, and the benefit of removing a specific change justifies the lost behavior and rework. Name what to remove, the repair and checks to keep, and the deciding evidence. When both choices are sound, explain the trade-off and give the maintainer your recommendation. A brief reason to keep the patch is enough when no material alternative emerges. Support closure with evidence that the proposal adds no worthwhile outcome or conflicts with an agreed direction, with no independent fix to keep. Give the maintainer any remaining design choice.
 
 Each finding gives a precise title, priority or impact, the location in the examined state, expectation or rule, consequence and supporting evidence. Include triggering conditions for behavioral defects and the relevant maintenance situation for design concerns. Give a repair direction when supported, without requiring a patch. Label a justified heuristic as a design concern rather than a confirmed defect. Keep pure preferences and tool-enforced formatting noise out of the findings; include material check failures in the check results. Use the project's priority convention when present, otherwise explain impact plainly.
 

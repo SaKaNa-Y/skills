@@ -32,6 +32,10 @@
     {
       "name": "make-it-land",
       "status": "active"
+    },
+    {
+      "name": "review-change",
+      "status": "active"
     }
   ],
   "records": [
@@ -231,6 +235,15 @@
       "validation": "supported",
       "limitations": [
         "One historical review pair and one small control informed the source wording. The individual edits have no measured general success rate."
+      ]
+    },
+    {
+      "path": "skills/review-change/021-review-scope-comparison/record.md",
+      "status": "completed",
+      "adoption": "applied",
+      "validation": "supported",
+      "limitations": [
+        "One first review per version per case. Two cases informed the revision. The public option case also elicited a scope recommendation from the previous version."
       ]
     }
   ],

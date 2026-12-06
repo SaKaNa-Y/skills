@@ -245,6 +245,15 @@
       "limitations": [
         "One first review per version per case. Two cases informed the revision. The public option case also elicited a scope recommendation from the previous version."
       ]
+    },
+    {
+      "path": "skills/review-change/022-initial-scope-evidence/record.md",
+      "status": "completed",
+      "adoption": "applied",
+      "validation": "supported",
+      "limitations": [
+        "One paired browser-test review informed the E2E guidance. Two further paired first reviews informed the opening context. The opening verification-gap wording draws on reader feedback. The default-caller check was compared once per version on one additional PR."
+      ]
     }
   ],
   "files": [],

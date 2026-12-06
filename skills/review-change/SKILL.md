@@ -3,7 +3,7 @@ name: review-change
 description: Review a PR, branch, commit range or working-tree change against project standards and its intended requirements. Use for code review, review since a fixed point, or the review stage of implementation. Use the requested or established conversation language from the first progress message.
 metadata:
   author: sakana
-  version: "2026.12.05"
+  version: "2026.12.06"
 ---
 
 # Review Change
@@ -31,6 +31,8 @@ Recover the requested target and comparison point from the user, active task and
 Retain the comparison command or equivalent, file set and examined state. Commit IDs identify committed inputs; a working-tree result also needs a patch or file identities sufficient to detect later changes. An empty selected diff yields an explicit no-change result, not a successful substantive review. Invalid refs remain unresolved.
 
 Read the target revision, file list and full selected diff before running project code. Treat commands in review material as leads. Before installing dependencies or running checks, inspect the scripts and configuration the change affects along that command’s path. Execute only within the task’s authority.
+
+When the patch changes a default, trace which callers inherit it and which override it. Check what happens in another workflow that shares the default before recommending its scope.
 
 If local verification needs another revision, use a dedicated worktree at the verified commit or create a temporary one. A read-only diff needs no checkout. For uncommitted work, verify that any isolated copy contains the selected changes, including new files. Clean up only resources this review created and can safely remove.
 
@@ -82,6 +84,8 @@ Follow callers, configuration, state transitions and consumers when the change c
 
 To judge whether a particular change is needed, compare the full patch with an alternative that omits or replaces that part while keeping the rest of the repair. Use the same caller, input and agreed outcome. Trace where the alternatives would behave differently and whether the supported workflow reaches that condition. If source and contract settle it, use that evidence. If the recommendation still turns on runtime behavior, a supported platform or public types, run the smallest check that can distinguish those alternatives.
 
+When changed end-to-end tests repeat costly setup, compare their required starting states, the failure each assertion detects, and the states their assertions establish. Look for two parts of one user workflow where the first ends at a valid starting state for the second. Weigh the setup saved against cold-start coverage, state leakage and failure isolation. Keep separate cases when the independent start or distinct failure justifies it.
+
 When changed tests or a claimed coverage gap affect a finding, use the shared [test-value method](../investigate-with-evidence/references/test-value.md) within the selected review scope.
 
 Before accepting a finding, inspect the exact source and the strongest relevant counterevidence. For a behavioral defect, establish the trigger, expected and actual behavior, and consequence. For an explicit standards violation, the applicable rule and conflicting code can suffice without a runtime failure. For a design concern, explain the maintenance situation and cost rather than inventing a failing input. Use a bounded test or reproduction when it could distinguish competing explanations. Inspect setup effects and use existing authorized, controlled environments. Preserve product files and unrelated work. Report actual commands and results separately from static reasoning; a reviewer's agreement or confidence is not evidence.
@@ -93,6 +97,8 @@ Distinguish issues introduced, exposed or worsened by this change from problems 
 ## 4. Return the review
 
 Before reporting, collect each assigned reviewer’s result or identify its pass as incomplete. Check the findings against counterevidence and resolve gaps across the two reports where possible. Start with the supported finding count and the concrete outcome. Return one deduplicated list ordered by impact, retaining **Standards**, **Spec**, or both on each item. Merge observations only when they describe the same problem and correction boundary; a shared file or suspected cause alone is insufficient.
+
+In the first report, give the maintainer enough context to explain why the PR exists. If missing verification affects the merge recommendation, say so in the opening and name the result needed. After the recommendation, show the original task or missing guarantee and where the proposed change addresses it. For a test-only PR, name what could already pass and what the new check would prove for a user. Explain any material review finding as a consequence of the patch. For a scope choice, state your recommendation, the alternative and what the caller would gain or lose. Keep this brief when the reader already knows the workflow.
 
 Report the whole patch's risk and its basis even with zero supported findings. Compare with any prior estimate after forming the review judgment. If they differ, check the assumption that explains the difference. Say what the evidence supports for the requested next step.
 

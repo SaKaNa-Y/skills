@@ -254,6 +254,15 @@
       "limitations": [
         "One paired browser-test review informed the E2E guidance. Two further paired first reviews informed the opening context. The opening verification-gap wording draws on reader feedback. The default-caller check was compared once per version on one additional PR."
       ]
+    },
+    {
+      "path": "skills/review-change/023-pr520-scope-verdict/record.md",
+      "status": "completed",
+      "adoption": "applied",
+      "validation": "supported",
+      "limitations": [
+        "Two coordinator handoffs ran once each. One used a constructed control. No paired baseline or end-to-end review."
+      ]
     }
   ],
   "files": [],

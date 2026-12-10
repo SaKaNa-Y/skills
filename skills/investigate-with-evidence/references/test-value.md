@@ -17,6 +17,8 @@ Respect required repository gates. For the remaining question, choose among thes
 - Add a test when it protects a distinct outcome or boundary that existing tests cannot express clearly.
 - Use a one-time reproduction, inspection or manual check when it supplies sufficient evidence and a durable test would add disproportionate setup or maintenance cost. Preserve the result and its limits in the task's existing evidence account.
 
+Before grouping end-to-end cases, decide whether the project needs recurring end-to-end coverage for the workflow. Identify what users would lose if it broke and which failure a cheaper check would miss. A one-time run can verify the repair. Keep cases whose added protection justifies their ongoing cost.
+
 When a result depends on earlier operations, state what must hold at each observable checkpoint. Compare the operation orders covered by existing tests. Use a fixed sequence if it exposes the remaining failure. Consider generated sequences when several orders threaten the same property and fixed examples would leave relevant combinations untested. Keep separate assertions for guarantees the property cannot detect.
 
 Weigh the additional protection against fixtures, mocks, dependencies, runtime, flakiness and maintenance through valid changes. Required checks and material unsupported behavior still need resolution. An expensive harness is a reason to seek a cheaper valid check, not proof that the behavior works. Separate this repair's verification from a broader testing-infrastructure proposal.

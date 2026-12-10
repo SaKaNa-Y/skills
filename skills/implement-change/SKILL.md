@@ -4,7 +4,7 @@ description: Implement an agreed change from findings, a spec, tickets or a conc
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.04"
+  version: "2026.12.10"
 ---
 
 # Implement Change
@@ -37,7 +37,9 @@ After recovering the agreement, read the matched [project guidance](../assess-fi
 
 Before editing, apply [evidence freshness and target selection](../assess-findings/references/working-records.md#qualify-evidence-on-entry), including for direct repair requests without a Working Record. For prior findings, restore the scenario, impact, acceptance, related evidence and uncertainty, rejected explanations and existing work. State which evidence remains usable, what needs refresh and what this repair will validate. Load related records by demonstrated relevance rather than copying the entire history.
 
-Before editing, use the proposed mechanism to identify affected behavior. When changing a shared transformation, comparator, cache or derived state, trace how relevant inputs are created, transformed, updated and consumed again. Use those paths to identify preservation conditions and discriminating checks in the existing agreement. Stop at the paths needed to establish the change's impact; a local wording edit needs only proportionate inspection.
+Before editing, use the proposed mechanism to identify affected behavior. If the repair adds a declaration that others rely on, identify who reads it and what they can expect to observe. Include that consequence in acceptance. For example, when a panel declares itself modal, check what assistive technology can reach outside it while it is open and what becomes available again on close.
+
+When changing a shared transformation, comparator, cache or derived state, trace how relevant inputs are created, transformed, updated and consumed again. Use those paths to identify preservation conditions and discriminating checks in the existing agreement. Stop at the paths needed to establish the change's impact; a local wording edit needs only proportionate inspection.
 
 When the repair takes shape, use the [change-risk criteria](../investigate-with-evidence/references/change-risk.md) to choose checks before editing. Recheck the assumptions behind an earlier proposal rating or make the first assessment here. Identify a failure the checks must distinguish. If the criteria are unavailable, use an applicable project scale or explain the consequences and missing rating basis.
 

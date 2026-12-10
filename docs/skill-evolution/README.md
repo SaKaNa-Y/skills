@@ -35,3 +35,5 @@ See the [history policy](../agents/evolution-history.md) for selection and reten
 - [Review findings and merge decisions](discussions/066-pr662-review-decisions/record.md).
 
 - [Review Change](skills/review-change/index.md) covers scope decisions on a first review.
+
+- [End-to-end coverage and declared behavior](discussions/068-devtools-656-verification/record.md) covers decisions during implementation and review.

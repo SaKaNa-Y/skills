@@ -263,6 +263,15 @@
       "limitations": [
         "Two coordinator handoffs ran once each. One used a constructed control. No paired baseline or end-to-end review."
       ]
+    },
+    {
+      "path": "discussions/068-devtools-656-verification/record.md",
+      "status": "completed",
+      "adoption": "applied",
+      "validation": "supported",
+      "limitations": [
+        "Focused exercises with supplied inputs. Comparative effectiveness and CI cost were not measured."
+      ]
     }
   ],
   "files": [],

@@ -86,7 +86,7 @@ For a promise the patch adds, identify who relies on it and what that consumer c
 
 To judge whether a particular change is needed, compare the full patch with an alternative that omits or replaces that part while keeping the rest of the repair. Use the same caller, input and agreed outcome. Trace where the alternatives would behave differently and whether the supported workflow reaches that condition. If source and contract settle it, use that evidence. If the recommendation still turns on runtime behavior, a supported platform or public types, run the smallest check that can distinguish those alternatives.
 
-When changed tests or a claimed coverage gap affect a finding, use the shared [test-value method](../investigate-with-evidence/references/test-value.md) within the selected review scope.
+When reviewing changed tests or a claimed coverage gap, use the shared [test-value method](../investigate-with-evidence/references/test-value.md) within the selected scope.
 
 When changed end-to-end cases are worth keeping and repeat costly setup, compare their required starting states, the failure each assertion detects, and the states their assertions establish. Look for two parts of one user workflow where the first ends at a valid starting state for the second. Weigh the setup saved against cold-start coverage, state leakage and failure isolation. Keep separate cases when the independent start or distinct failure justifies it.
 
@@ -134,7 +134,9 @@ When challenged, check the reason that decided your recommendation against the s
 
 Recover the previous examined state, findings, evidence and dispositions before reviewing a follow-up. Check whether later discussion changed the agreed scope. Inspect the repair, new changes and affected behavior. Widen review when risk or new evidence warrants it, including consumers outside the latest diff. Recheck the original trigger against the repaired state before closing a finding. Revisit the whole-change rating if the failure path, consequences, affected users or recovery conditions change. A repair can pass its new checks and retain its original risk level.
 
-For example, a caller stays unchanged while its dependency changes from throwing an error to returning an empty value. Recheck the caller's error handling before reusing the earlier conclusion. An unrelated copy edit leaves that conclusion usable when its conditions still hold. Retain earlier checks with their examined state. A changed condition makes the current conclusion uncertain until checked, rather than proving a defect.
+Before reporting, the coordinator [reassesses trade-offs](#inspect-the-change) affected by this revision, even if no findings remain. Compare related changes across the selected patch, including tests for the same workflow.
+
+Retain earlier checks with their examined state. Reuse them while their conditions hold. If a condition changes, even in a dependency, check whether the earlier conclusion still applies. The change alone does not prove a defect.
 
 Preserve supported resolutions. Reopen a finding when new evidence changes its basis, rather than repeating an unchanged objection. Assess newly supported material problems even in unchanged code. Report resolved, remaining and new findings with their evidence changes; do not repeat the entire earlier report without a reason.
 

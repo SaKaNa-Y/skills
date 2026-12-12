@@ -4,7 +4,7 @@ description: Implement an agreed change from findings, a spec, tickets or a conc
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.10"
+  version: "2026.12.12"
 ---
 
 # Implement Change
@@ -101,8 +101,13 @@ For follow-up reviews, use [Review Change's revision method](../review-change/SK
 
 Inspect the final diff, target branch, existing PR and applicable commit conventions. Whenever drafting or revising a PR title or description, including direct follow-ups and single-field edits, read and apply the [Write PR method](../write-pr/references/pr-writing.md). Supply the agreed scope, base and head, current PR text, relevant issues and Working Records, verification evidence and the final patch risk. Apply its required English-writing dependency and its rules for incomplete evidence. If the method is unavailable, return the factual handoff and identify the pending writing step. A local or commit-only endpoint needs this method only when PR text is requested.
 
-Keep useful adjacent work and excluded matches in authorized Working Records. When shortening an account for the author, preserve the supported scenario and its limits. Under the user's implementation request and applicable authorization, commit and create a Draft PR, or update the matching PR without creating a duplicate. Preserve an existing PR's draft/ready state unless a change is authorized. For PRs with attachments, use the [publication checks](references/pr-publication.md)
-for upload, rendered verification and cleanup. For every published PR, check
+Keep useful adjacent work and excluded matches in authorized Working Records. When shortening an account for the author, preserve the supported scenario and its limits.
+
+For PRs with attachments, use the [publication guide](references/pr-publication.md)
+to choose the upload target before publishing and verify the result afterward.
+Within the user's implementation request and authorization, commit and create
+a Draft PR or update the matching PR without creating a duplicate. Preserve
+an existing PR's draft/ready state unless a change is authorized. For every published PR, check
 the actual title, base, head revision and rendered body against the handoff.
 Attach the PR to the current task when the host requires it. Never merge it as part of this skill.
 

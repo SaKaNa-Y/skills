@@ -207,3 +207,5 @@ title, description or revision and surface any material blocker separately.
 For local media, hand the publisher the files and their exact positions in
 the body (scenario and Before or After). Distinguish pending uploads from
 usable URLs. Keep needed copies available through publication and verification.
+If the caller is also authorized to publish attachments, point them to the
+[publication guide](../../implement-change/references/pr-publication.md).

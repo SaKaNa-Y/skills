@@ -3,7 +3,7 @@ name: review-change
 description: Review a PR, branch, commit range or working-tree change against project standards and its intended requirements. Use for code review, review since a fixed point, or the review stage of implementation. Use the requested or established conversation language from the first progress message.
 metadata:
   author: sakana
-  version: "2026.12.10"
+  version: "2026.12.12"
 ---
 
 # Review Change
@@ -102,6 +102,10 @@ Before reporting, collect each assigned reviewer’s result or identify its pass
 
 In the first report, give the maintainer enough context to explain why the PR exists. If missing verification affects the merge recommendation, say so in the opening and name the result needed. After the recommendation, show the original task or missing guarantee and where the proposed change addresses it. For a test-only PR, name what could already pass and what the new check would prove for a user. Explain any material review finding as a consequence of the patch. Keep this brief when the reader already knows the workflow.
 
+Before giving advice, compare the strongest viable options against the same goal. Test the deciding reason against each similar case. If you recommend different actions, explain which difference matters.
+
+Separate what must work before merge from where the fix should land. When both routes are viable, compare the same repair in this PR and separately. For each repair, what would still be worth keeping if the feature were withdrawn? Weigh that value and independent rollback against extra review and integration work.
+
 Report the whole patch's risk and its basis even with zero supported findings. Compare with any prior estimate after forming the review judgment. If they differ, check the assumption that explains the difference. Say what the evidence supports for the requested next step.
 
 When the known reach of a failure matters to a repair or merge recommendation, state it alongside the recommendation. Name the affected workflow if the evidence establishes one. If only a public API reproduction is known, say so. Distinguish downstream use that nobody checked from a search that found no caller in the sources examined. Use the evidence already available unless the decision depends on further investigation.
@@ -119,6 +123,10 @@ Conclude with the comparison and examined state, coverage of both axes, actual c
 When a matched issue, PR or primary record bears on a finding, link it and distinguish the previously established behavior from what this review verified at the examined revision.
 
 Return the result to the consuming workflow. It decides how to handle findings and performs final integrated-state acceptance checks. Review evidence does not replace that verification or grant publication authority.
+
+### Answer follow-up questions
+
+When challenged, check the reason that decided your recommendation against the strongest objection. Apply the same criteria to both options. If the reason holds, explain why. To revise the judgment, identify new evidence, a changed requirement or a specific mistake in the earlier reasoning. Explain why the original reason no longer decides the choice and what still holds. A question alone supplies no reason to switch. Respect an explicit choice without treating it as evidence about the patch. Answer ordinary questions directly without repeating the full report.
 
 ## 5. Review a revision
 

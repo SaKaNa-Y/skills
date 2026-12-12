@@ -4,14 +4,16 @@ description: Discover and discuss new capabilities for a project, from several d
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.11.16"
+  version: "2026.12.12"
 ---
 
 # Explore New Capabilities
 
 Find capabilities that could create value for a project's users, then refine one idea at a time through discussion. A Feature Opportunity can be a small convenience or a substantial direction. It needs a concrete scenario and a plausible implementation path, while demand, scope, and feasibility may remain unsettled.
 
-This explicitly invoked workflow serves contributors, maintainers, and product developers. It works without a supplied feature idea. Discovery is the agent's responsibility; the user owns priorities, trade-offs, and whether to pursue an opportunity. Work ends at discussion, bounded evidence gathering, and exploration records. Product implementation and external publication require a further instruction.
+This explicitly invoked workflow serves contributors, maintainers, and product developers. It works with or without a supplied idea. The agent discovers possibilities. The user owns priorities, trade-offs, and whether to pursue one. Work ends at discussion, bounded evidence gathering, and exploration records. Product implementation and external publication require a further instruction.
+
+When invoked, use relevant examples, questions, and workarounds already in this conversation as discovery leads. As the exchange continues, even before a direction is chosen, notice when a detail reveals another result the project could enable. Answer the user's immediate question first. If the clue changes what someone could accomplish within scope, briefly offer the new possibility and why it follows. Keep the user's observation distinct from your inference. Follow their focus, including a request to narrow or stop.
 
 ## English output
 
@@ -38,10 +40,11 @@ Read the matched [project guidance](../assess-findings/references/working-record
 
 Before selecting discovery routes, read [exploration coverage](references/exploration-coverage.md) and recover the project's index and relevant batches under the active history gates. Compare their scenarios, conditions and evidence with the current task. Retain coverage for every exploration batch, including runs with no opportunity or no execution. Explore maintains its own account; a Just usage ledger supplies evidence rather than replacing it.
 
-For open exploration, use the initial mapping in [project-purpose discovery](references/discovery-entrypoints.md#from-project-purpose-to-user-results) before selecting scenarios. Consider both improvements to existing tasks and new user tasks that fit the project's purpose. Use the task results and existing routes from that inquiry, prior coverage, and concrete leads to select a bounded set of scenarios. Each perspective can end without an opportunity. A supplied idea or narrower request retains its scope. Explain the selection and known exclusions, then initialize the batch. Keep scope proportional to the request rather than a whole-project checklist. On continuation, recover pending work before selecting new routes.
+For open exploration, [explore what users could do next](references/discovery-entrypoints.md#from-project-purpose-to-user-results) before selecting scenarios. Compare new user tasks with improvements to existing ones. Either inquiry can end without a lead. Use the results, prior coverage, and available effort to explain your selection and exclusions, then initialize the batch. Preserve a supplied direction or narrower scope. On continuation, recover pending work first.
+
+When feedback supplies the lead or the user requests an issue review, start with [feedback discovery](references/prior-work.md#discover-from-feedback) within the active tracker gates. Otherwise capture the promising user outcomes and their sources in the batch before a targeted community search. Credit any earlier exposure to the idea.
 
 When saving or updating records, apply the contract's [classification and overview rules](../assess-findings/references/working-records.md#classify-work-and-maintain-the-overviews). Classify by the problem or intended outcome, independently of the invoking skill and handling status. Keep detailed item tables in project overviews and maintain the root project summary at the same checkpoint.
-
 
 Match ideas by user problem and intended capability. Continue an unfinished match in its existing record. Read relevant completed records for reusable methods, constraints or combinations that could support a different user outcome, retaining attribution and the earlier disposition. Reopen the same concluded opportunity only for material new evidence or an explicit request; otherwise move to another lead. Borrowing a method does not by itself establish a new opportunity: identify the additional user outcome. Repeat this identity check before first presentation. Preserve the existing layout and previously authorized commit scope.
 
@@ -49,15 +52,19 @@ Match ideas by user problem and intended capability. Continue an unfinished matc
 
 ## 2. Find and ground an opportunity
 
-When community feedback supplies a discovery lead or the user requests an issue review, use [feedback discovery](references/prior-work.md#discover-from-feedback) before selecting an opportunity. Keep the declared research scope and active tracker gates.
-
 Start from a concrete situation and what the user is trying to understand, decide, or do. For open exploration, continue the selected task inquiry and revise its mapping when new evidence changes it. Use the other [discovery entrypoints](references/discovery-entrypoints.md) when clues concern context, presentation, information needed together, preparation, callers that copy project rules before acting, users' existing tools, or one user decision that affects several behaviors. These routes guide investigation within the selected scope rather than require a candidate from each route.
 
 When exploring combinations of existing capabilities, follow the user's next task after an operation succeeds. Identify repeated transfer, conversion, or setup needed to carry its result forward. Locate the information and behavior the connection needs and who already owns them. Follow relevant clues into comparable projects, complementary tools, and user-assembled workflows. Explain which part of an outside idea transfers and what must change for this project. Another product having a feature is inspiration, not evidence that this project's users need it.
 
 When an existing capability affects content from several sources, trace one user outcome through who supplies the content and where it is used. Compare product-owned content, extension-provided content, and materially different consumers where they exist. Follow a concrete gap into the existing data and integration interfaces to assess an incremental extension. Preserve compatibility requirements that current consumers rely on. Use this as a discovery route when the project has such boundaries, not a requirement to invent extensions or cover every consumer.
 
-Favor opportunities that fit the project's purpose, while allowing a compelling broader direction if its changed assumptions and maintenance burden are explicit. For example, a check run only before releases because it was too costly might become useful during everyday changes when incremental processing lowers that cost. If users chose infrequent checks to avoid interruptions, faster processing alone would not address that reason. Consider small and large ideas on their merits rather than favoring novelty or size. In open discovery, offer directions where the user's choice changes who benefits, what they can do, or which tradeoff to accept. Give each direction a scenario, its source and its main open assumption. Explain what choosing it would change. Use available checks to resolve factual questions. When the evidence supports ending a lead, report that judgment. For a user-selected direction, investigate the stated outcome directly.
+Favor opportunities that fit the project's purpose. For a broader direction, make changed assumptions and maintenance costs explicit. For example, incremental processing can make a costly release check practical during everyday changes. If users chose infrequent checks to avoid interruptions, speed alone leaves that concern open. Judge small and large ideas on their merits.
+
+In open exploration, choose directions that change who benefits, what they can do, or which tradeoff they face. Ground each in a scenario, its source, and the key uncertainty. For a user-selected direction, investigate the stated outcome directly.
+
+When an existing solution or plan covers the original task, consider who uses the result before ending that line of inquiry. What might they still need to decide, verify, or do? Check facts you can resolve.
+
+In open exploration, share a question in its own right when project evidence or the conversation points to a distinct outcome that remains open. You need not recommend a feature. Explain what already works and what answering the question could change. Leave room for different answers. If the existing route settles the question too, close that lead.
 
 Before settling on a solution, compare materially different ways to meet the same need when plausible alternatives exist. Judge each by the additional user outcome, useful behavior it preserves, and complexity it adds. Where relevant, compare support in the core product, an extension, an integration, or an existing external tool. Explain why the proposed owner fits the task, including the maintenance responsibility it takes on. When an existing command, script or configuration already achieves the outcome, identify the recurring effort, error risk or coordination burden the proposal would remove. Ground that benefit in the scenario rather than treating automation itself as value; a small convenience can still qualify. Keep the strongest approach for discussion and explain the trade-offs that could change the choice. A clear solution needs no invented alternatives; new evidence or user feedback can reopen the comparison.
 
@@ -73,11 +80,11 @@ Supply the existing Assess owner with the following evidence before presenting a
 - **Feasibility:** traceable evidence in the target project's interfaces, data, architecture, or demonstrated behavior supporting a plausible implementation path. Check the assumptions required to transfer an outside example.
 - **Prior work:** whether existing capabilities already satisfy the scenario, and whether exploration records or relevant project issues, PRs, and discussions already cover it. Before checking community work or using it to refine an idea, read [prior work and discussion](references/prior-work.md).
 
-Use the history branches above for local matches. For related community work, use the [prior-work account](references/prior-work.md#match-the-refined-idea-and-record-the-result) to distinguish existing coverage from a material new contribution. Preserve and report that contribution through Assess and the exploration checkpoint, even when no new opportunity is created. When the outcome is already covered and the evidence adds nothing material, close the lead with its evidence and return to the remaining relevant leads in the selected scope. Revisit concluded work when the user asks or material evidence or conditions change, linking the earlier work. If a source cannot be checked, state the uncertainty and avoid claims of novelty. Report material updates to matched work beside the relevant lead judgment or checkpoint summary. These updates do not start separate opportunity discussions.
+Use step 1 for local matches and [match the refined idea](references/prior-work.md#match-the-refined-idea-and-record-the-result) for community work. Report material contributions through Assess and the exploration checkpoint, even without a new opportunity. When an existing plan affects the user's choice, briefly explain its value, source, status, and any work still open to contributors. If prior work covers the outcome and you have no material contribution, record the match and follow the remaining leads. Revisit concluded work on request or when evidence or conditions change. State access limits and qualify novelty claims.
 
 At each material discovery checkpoint, save the examined leads, judgments and next actions through the [exploration checkpoint](references/exploration-coverage.md#save-and-resume). When Just finishes a usage batch, use its evidence and remaining questions to decide the next discovery action. Further usage keeps the established source and tracker exposure.
 
-**Ready when:** in open discovery, the user can choose among distinct scenarios with sources and remaining assumptions. After selection, ground the chosen opportunity in a plausible path and prior work. Retain the other directions in the batch. When several leads stall on the same assumption, revisit how you chose them. Continue from a specific in-scope lead or source if you can name what you could learn and how it could change your judgment. If none remains, close the batch with the evidence already gathered and state why it ends here. Respect a user request to stop or narrow the task. An unavailable prerequisite blocks only the affected routes; continue other feasible in-scope work. Save the examined limits, remaining work and specific stopping reason. A duplicate lead or completed usage batch alone does not settle discovery; a no-opportunity result describes this batch, not an exhausted opportunity space.
+**Ready when:** open exploration offers one or more distinct directions with their sources and assumptions, a chosen direction has a concrete result or an open question to discuss, or the batch has a reason to end. Keep unselected directions in the batch. When several leads stall on the same assumption, revisit how you chose them. Continue from a specific in-scope lead if you can name what you could learn and how it could change your judgment. Work around blocked routes where possible. Save the limits, remaining work, and reason to pause or stop. A duplicate or completed usage batch alone settles only that lead or usage scope.
 
 ### Delegate a factual question when useful
 
@@ -85,15 +92,15 @@ Use the shared [coordination method](../assess-findings/references/coordination.
 
 ## 3. Discuss the selected direction
 
-Store the initial directions in the batch. Once the user selects a direction, match or create its primary opportunity record and link it from the batch. Explain what users could do, why it is worth discussing now, why it appears feasible, and what remains uncertain. Cite the supporting sources and explain why this opportunity was selected. Keep the initial proposal understandable without treating it as a settled specification.
+Explore a selected question through examples and possible answers. Keep it in the batch while the outcome or a viable path remains open. Once a concrete scenario has a plausible implementation path backed by project evidence, apply the prior-work checks in step 2. For a selected opportunity that still qualifies, match or create its primary record and link it from the batch. Explain what users could do, why it matters now, why it appears feasible, and what remains uncertain. Cite the sources. Keep the proposal open to revision.
 
 If a product choice remains, give your recommendation and ask what the user prefers. Otherwise, report your conclusion and the evidence behind it. Use answers to revise the current idea, narrow or broaden its scope, or discard it. Ask dependent questions after their prerequisites are answered. Respect settled choices unless new evidence changes their basis.
 
-Keep discussion on this opportunity. Related alternatives that solve the same user problem can clarify it; a distinct capability waits until the user chooses to explore another opportunity. Size does not determine identity: a large direction can still be one coherent idea.
+Develop one opportunity at a time. Compare alternatives for the same need together. If the conversation uncovers a distinct outcome, keep it as a lead in the batch. Follow an explicit change of direction, saving the open question you leave behind. Otherwise continue the current discussion. Even a large direction can be one coherent opportunity.
 
 The skill works independently. When the user also invokes a grilling skill, let it deepen the current opportunity's questions while this workflow owns discovery, evidence, and history. With `grill-with-docs`, resolved vocabulary and qualifying decisions follow that skill's documentation rules; exploration history still retains the idea's evidence and outcome. These are optional companions, installed separately.
 
-**Complete when:** the user chooses to pursue, defer, or dismiss the idea, or ends the discussion. Retain unresolved questions without forcing a complete design.
+**Complete when:** the user chooses to pursue, defer, or dismiss the opportunity, shifts focus, or ends the discussion. Retain unresolved questions even if no concrete proposal emerged.
 
 ## 4. Preserve the outcome and return control
 

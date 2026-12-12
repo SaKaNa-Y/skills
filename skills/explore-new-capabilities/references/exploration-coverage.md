@@ -66,4 +66,4 @@ Execute the shared [save checkpoint](../../assess-findings/references/working-re
 
 On resumption, recover the saved scope, pending checks and actual history exposure. Use the [discovery decision](../SKILL.md#2-find-and-ground-an-opportunity) to choose the next action, then retain that decision and its evidence in the batch.
 
-Give each unselected direction one self-contained user scenario in the batch, with a stable heading when another record cites it. Link its inspiration and state the remaining assumption. Preserve the current judgment, evidence that changed it and conditions for reconsideration. A choice without a reason has no effect on later reading priority.
+Keep directions without a primary record in the batch, including open questions and leads that emerge during discussion. Give each a self-contained scenario and a stable heading when another record cites it. Capture the relevant clue, who supplied it, what remains open, and what could change the judgment. A short account of the outcome and its source is enough to recover how the idea arose. A choice without a reason has no effect on later reading priority.

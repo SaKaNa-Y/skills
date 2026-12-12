@@ -4,14 +4,13 @@ The main workflow selects the exploration scope. For open exploration, use the p
 
 ## From project purpose to user results
 
-Before selecting scenarios, use the permitted project grounding to describe relevant user tasks by their intended results. Identify known support and unresolved results across those tasks, including results outside current feature shapes. Keep this initial mapping provisional. Return it to scope selection before deeper investigation or trying to map every possible stage.
+Start with a situation supported by project guidance, examples, actual use, or the conversation. Imagine the current experience works perfectly. What would someone still have to know, arrange, or do elsewhere to reach their goal? Look before the first step or beyond the last. If a capability already serves one group, consider who else could benefit or supply what is missing.
 
-After initializing the batch, investigate the selected results. Map the project's capabilities, external tools, and manual work back to them. Follow a concrete result that remains unsupported, requires users to assemble several solutions, or becomes plausible under changed assumptions. A new useful result can merit investigation without a reported complaint. Keep inferred needs distinct from observed demand.
+Follow the strongest clue. Identify what the project already knows or can do that puts it in a good position to help. Try connecting that to something another person, tool, or part of the project provides. Describe the new result before choosing a feature. Compare it with what improving the current operation alone would achieve. Use the difference to choose what to investigate.
 
-Use this mapping to choose the next question or evidence source. Describe the result missing from the closest existing route before choosing a feature shape. For transfers after a successful operation, reuse the main workflow's next-task route. Return promising leads to its alternative comparison and feasibility checks. A result outside current coverage is a lead, not proof that this project must implement it.
+After selecting a scenario, check the closest route across the project, external tools, and manual work. Follow a missing result, a costly handoff, or a change that makes a new task possible. Separate inferred needs from observed demand. Return to the main workflow for deeper investigation of providers, next tasks, alternatives, and feasibility.
 
-For example, a tool can explain one result without helping a user determine whether a later intervention worked. Investigate how users make that decision today before proposing history storage or a comparison interface. If an existing workflow already supports the decision well, retain that evidence and follow another relevant lead.
-
+For example, a scheduling tool can show every available appointment perfectly and still assume the caller knows which service to book. Who knows which services fit a particular situation? Could someone start with their need and reach a suitable appointment? Check how people make that choice today and whether the project can help.
 
 ## One decision that affects several behaviors
 

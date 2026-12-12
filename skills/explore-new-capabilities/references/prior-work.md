@@ -40,7 +40,7 @@ Use concrete material to refine the opportunity: a reported user task, a reusabl
 
 ## Match the refined idea and record the result
 
-If the discussion changes the problem, capability, or scope, match the revised opportunity against local records and community work before presenting it. Reuse evidence that still applies and investigate the new gaps. A different title, UI entry point, or combination of existing proposals does not by itself establish an additional capability. Apply the local and community outcome branches in the main workflow.
+When a conversation or a source changes the problem, outcome, or scope, match the revised idea against records and community work before presenting it as a new opportunity. Reuse evidence that still applies. Distinguish what you inferred before the search, what the conversation or prior work supplied, and what the combination adds for users. A different title or entry point alone adds no outcome. Apply the main workflow's local and community branches.
 
 A material contribution can be new independent demand evidence, a supported relationship, a remaining outcome or a consolidation recommendation. Update a matched primary record when its evidence or judgment changes under the working-record contract. An external issue match does not by itself require a new local opportunity record; use the existing eligibility and identity rules. Preserve pure duplication as a coverage result. Where an opportunity record exists, retain its borrowed approach and incremental outcome there.
 

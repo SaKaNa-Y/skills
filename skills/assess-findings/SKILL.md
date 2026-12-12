@@ -3,7 +3,7 @@ name: assess-findings
 description: Assess Findings, Improvements and Explorations, preserve evidence and decisions, and recommend scoped next actions. Use for Just, Yak or Explore handoffs, reassessing a specified records folder, and decisions about whether an observed finding warrants a fix, improvement or PR.
 metadata:
   author: sakana
-  version: "2026.12.10"
+  version: "2026.12.12"
 ---
 
 # Assess Findings
@@ -123,9 +123,9 @@ This step is complete when each observation has an evidence-supported identity o
 
 ## 4. Recommend a response
 
-Keep reachability, observed occurrence and response value separate: a supported path establishes that a failure can occur, while claims about frequency need their own evidence. Unknown usage frequency leaves the supported behavior intact; judge the response from the affected task, consequences and trade-offs.
+A supported path shows that a failure can occur. Frequency claims need separate evidence. Before recommending a fix or improvement, explain what users gain for the effort involved. A small patch can lower costs without proving a benefit.
 
-Fix the response goal before evaluating a remedy. Connect a proposed change to that goal, its evidence-backed benefit, the responsible consumer or repository, and meaningful costs or existing alternatives. Separate independent goals and remedies: explaining an empty view and correcting a library calculation may each have value without either requiring the other.
+Set the response goal before comparing remedies. Identify the evidence for each benefit, the responsible consumer or repository, relevant costs and alternatives. Separate independent goals. Explaining an empty view and correcting a library calculation can each have value on their own.
 
 If a remedy could change what a result means or whether users can still complete a task that works today, identify one such task. Compare the current and proposed behavior on the same inputs. When assessing the proposed remedy, explain what users gain, what they could lose or have to do manually, and whether a narrower fix would address the original finding. Recommend the next step based on this assessment. The user or the responsible project maintainer decides which product change to adopt.
 
@@ -139,11 +139,15 @@ When a dependency boundary affects the remedy, distinguish the evidence-supporte
 
 Before recommending that a consumer infer missing information, trace its input through the relevant libraries. Check what the producer already knows and what it exposes to the consumer. When users need different details at different steps, compare the smallest fact the producer could share for each step with what the consumer would still check locally. If sharing that fact requires an upstream change, ask whether the local solution would be worth building and maintaining if the interface stayed as it is. Use that answer to recommend starting with an upstream discussion or with the local implementation.
 
-A positive PR recommendation needs a concrete scenario and goal, a supported defect or reasoned practical improvement value, a plausible change that achieves that goal in the appropriate owner, relevant tracker reconciliation, and no outstanding factual uncertainty that could overturn the recommendation. State reasoned benefits as reasoning when they have not been directly observed. Necessity is a stronger claim than worthwhile improvement; assess it only when the decision requires it. When a finding summary or the requested decision calls for priority, assess it using the method below. Yak requests this assessment by default for confirmed findings; other callers retain their reporting scope.
+A positive PR recommendation needs a concrete scenario and goal, a practical benefit from fixing a supported defect or making an improvement, a plausible change that achieves that goal in the appropriate owner, relevant tracker reconciliation, and no outstanding factual uncertainty that could overturn the recommendation. State reasoned benefits as reasoning when they have not been directly observed. Necessity is a stronger claim than worthwhile improvement; assess it only when the decision requires it. When a finding summary or the requested decision calls for priority, assess it using the method below. Yak requests this assessment by default for confirmed findings; other callers retain their reporting scope.
 
 When a concrete repair is proposed, apply the [change-risk criteria](../investigate-with-evidence/references/change-risk.md). Compare alternatives separately when risk affects the choice. With only an observed problem, leave repair risk open until a proposal exists. Carry the selected proposal, level, failure path and material assumptions into the handoff and any eligible primary record. If the shared reference is unavailable, use an applicable project scale or describe the consequences and identify the missing rating basis.
 
-Recommend the useful next action: a scoped independent PR, contribution to existing work, a specific further check, deferral with its reason, or no change under the assessed conditions. Use the related-work account to justify the contribution route, cite decisive discussion where related work exists, and carry unresolved conditions into the handoff. Distinguish recommending an approach from validating a patch: inspect an actual proposal before claiming its implementation correct. Missing evidence should narrow the recommendation to what is supported, not erase established facts or imply the opposite conclusion.
+Choose the next action separately from priority. Recommend a scoped independent PR, a contribution to existing work, a specific check, a reasoned deferral or no change under the assessed conditions.
+
+For an unusual trigger, say in the next action whether a realistic task brings those conditions together. Weigh what users lose, when they would notice and how they could recover. Serious consequences or a credible specialist need can justify action even when frequency is unknown. If the reproduction is the only evidence for that combination and the effect is minor and easily corrected, recommend no repair and name the evidence that would change that decision. Keep possible remedies separate from this next action. You may suggest archiving the finding. The user decides.
+
+Use the related-work account to justify the contribution route, cite decisive discussion where related work exists, and carry unresolved conditions into the handoff. Distinguish recommending an approach from validating a patch: inspect an actual proposal before claiming its implementation correct. Missing evidence should narrow the recommendation to what is supported, not erase established facts or imply the opposite conclusion.
 
 ### Assess suggested priority
 

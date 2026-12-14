@@ -3,7 +3,7 @@ name: review-change
 description: Review a PR, branch, commit range or working-tree change against project standards and its intended requirements. Use for code review, review since a fixed point, or the review stage of implementation. Use the requested or established conversation language from the first progress message.
 metadata:
   author: sakana
-  version: "2026.12.12"
+  version: "2026.12.14"
 ---
 
 # Review Change
@@ -81,6 +81,8 @@ Keep the two axes distinct while inspecting the same change:
 - **Spec:** identify missing or partial requirements, unrequested behavior, and implementations that appear to meet a requirement but fail under relevant conditions. Connect each finding to its supported expectation. Check which parts of the patch the agreed outcome requires. When a part could be omitted, identify a supported scenario where keeping or removing it could change the result.
 
 Follow callers, configuration, state transitions and consumers when the change can affect them. Inspect unchanged code needed to judge the change; do not turn that trace into an unrelated audit. Security, performance, data integrity and documentation accuracy matter where they bear on these judgments. A test gap is material when it leaves a concrete promised behavior or preservation condition unsupported, not simply because a file lacks a test.
+
+Even if the patch meets the stated requirements and passes its tests, check whether users can complete the original task. When a condition changes the right action or result, vary it across two supported cases that look similar to users. Trace what users can see and do in each case. Before recommending a specific fix, check it against the cases that exposed the problem. If the evidence falls short, state what the fix needs to achieve and leave the implementation open.
 
 For a promise the patch adds, identify who relies on it and what that consumer can observe. Compare that outcome with what the supplied checks actually observe. If the diff, a dependency default or a documented contract gives a concrete way the promise could fail while those checks pass, inspect the difference when it could change the recommendation. If the evidence is unavailable, hand off the specific question and the observation that would settle it.
 

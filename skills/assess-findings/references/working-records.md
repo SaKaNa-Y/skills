@@ -46,11 +46,27 @@ Use verified repository identity (including upstream and fork when relevant) or 
 
 When project history is available under the consuming workflow's access gates, read the root overview and project README, then list the project directory before matching records. For usage work, also read the project coverage index and relevant linked batch evidence under the same gates; [coverage records](coverage-records.md) defines its content, history and version comparisons. Compare record files with index entries to find missing entries, broken links and conflicting statuses. Read related active and archived records when their problem, prior decision or reusable approach matters; refresh remote state for records involved in this task. The project README identifies the project and links primary records through the classification and overview rules below.
 
-Match by user problem and acceptance boundary before creating an indexed record. When independent-audit gates prohibit historical matching, preserve a uniquely named provisional capture in an authorized task-owned location without reading old records; defer index registration and identity reconciliation until the gate opens. Report that pending state and retain the evidence before cleanup. Recheck the index immediately before allocating a new identifier; concurrent changes require reconciliation, not overwrite. Keep each identifier and short name through reclassification and archival. Allocate new numbers across all primary records in a project, regardless of classification or lifecycle. Preserve existing duplicate numbers and use full titles or paths to distinguish them. Routine capture does not authorize a repository-wide migration.
+Before creating an indexed record, [match the observation](#match-an-observation-before-registration).
 
-Maintain one current primary record and one current navigation entry for each established Problem Identity, across discovery methods and configured stores. Each independently resolvable problem or opportunity has its own primary file. One audit can support several primary records, and one primary record can cite several audits. Use the project overview template for each active item. Keep detailed evidence dates and supporting observations in the primary record. Keep independent problems distinct even when one repair can address them together. Reuse the primary record through discussion, assessment, implementation and verification. Audit reports can retain unique observations and coverage while linking to the primary record for current decisions. Follow the same identity when its classification or workflow changes.
+Immediately before assigning a number, recheck the project index for concurrent changes. Reserve active, archived and consolidated numbers. Keep identifiers and short names through reclassification and archival. Distinguish historical number collisions by full title or path.
 
-When observations match an existing identity, add materially useful evidence or link its existing location. Preserve unique reproduction paths, versions and prior decisions. If duplicate current entries already exist, select the established or better-supported entry as the current destination and leave explicit links from the others. Reconcile conflicting judgments before presenting one current status; unresolved conflicts remain visible. Read relevant cross-project records for shared upstream identities without expanding the requested assessment to unrelated problems. Preserve stable links and existing reports instead of requiring a full migration.
+Keep one primary record and one current index entry per outcome across workflows and stores. Preserve the evidence, priority, acceptance and delivery state of each case. Link the dated audit evidence wherever it applies.
+
+### Match an observation before registration
+
+**History closed.** Save the evidence in an authorized, uniquely named provisional capture before cleanup. Report registration pending. Wait for history access before reading earlier results or updating shared indexes.
+
+1. **Search before numbering.** Once history opens, [query links and text](#use-the-relationship-map) by user task, symptom and known operation or state. Check active and archived records, earlier decisions and relevant batches. Follow a shared upstream path across projects when the evidence warrants it.
+2. **Compare the matches.** Read the goal, acceptance and actual coverage of each plausible candidate. [Decide which cases belong together](../SKILL.md#decide-problem-identities). Repeat the search when a deeper cause, new entry point or revised goal changes the leads.
+3. **Account for each observation.** Use the first matching action below. For an archived match, apply the [lifecycle decision](#archive-reopen-or-delete) to the existing record.
+
+| Evidence | Action |
+| --- | --- |
+| A required case or a deeper explanation of the same failure | Extend the original record. Retain the symptom, revised cause, evidence and remaining checks. |
+| The evidence cannot distinguish the outcomes | Save an unnumbered observation and the next comparison. Assign a number only after the comparison establishes a separate outcome. |
+| A distinct outcome or no plausible match after the search | Create a primary record if [eligible](#establish-record-eligibility). Link any related source and explain the independent result. |
+
+**Existing duplicates.** Consolidate only within migration authority. Keep the established or better-supported account. Retain former identifiers, dates, evidence and decisions. Explain conflicting judgments and any unresolved differences. Repair incoming links and map old paths to their cases. Check that each former identifier reaches the surviving record and that the overviews count it once. Outside migration scope, link the established account and report the remaining duplicates.
 
 ### Classify work and maintain the overviews
 
@@ -60,7 +76,7 @@ Classify each item by the current problem or intended outcome, not by its source
 - **Improvements** address concrete friction in an existing capability. For example, a working API can be hard to discover. Identify what the change would improve for its users.
 - **Explorations** cover proposed capabilities, workflows or extended uses whose value, scope or design is being considered. They keep their identity when selected work proceeds to implementation.
 
-Classification is separate from assessment confidence, user handling decisions, delivery status and lifecycle. Any category can be pending discussion, deferred, in progress or archived. A new-capability proposal remains an Exploration when Assess reviews it; a defect found by Explore is a Finding. When the evidence changes the category, record the reason in the same primary record. Independently resolvable problems retain separate identities.
+Classification is separate from assessment confidence, user handling decisions, delivery status and lifecycle. Any category can be pending discussion, deferred, in progress or archived. A new-capability proposal remains an Exploration when Assess reviews it; a defect found by Explore is a Finding. When the evidence changes the category, record the reason in the same primary record. Independent user outcomes retain separate identities.
 
 Create a category directory when it receives its first item. Keep the primary account in `<number>-<short-name>/record.md`. Place a reproduction, draft or verification packet owned by that item under its `attachments/` directory when needed. Keep shared packets and independent audit batches in project `evidence/`, including batches with no items. A coverage link can point to a dedicated attachment. Keep usage and exploration indexes at project level. When an active item changes category, move its whole directory to the new category. For each move, update current incoming and outgoing links and the project and root overviews. Record the old and new paths of the primary file and moved attachments in searchable migration history so earlier references can reach the current files. Respect explicit project layout overrides while preserving separate problem identities and dated evidence.
 
@@ -68,13 +84,13 @@ The root README is the repository directory: its purpose, reading order, and pro
 
 Additional affected locations, evidence or classification changes do not create another identity. A repair group can contain several independent identities. Reconcile project entries when adding or splitting an identity, then derive the aggregate counts. Explain material count changes in the primary records.
 
-Use the [record presentation templates](record-presentation.md) when creating or updating a root or project README, evidence guide, current summary or archive entry. They define the shared section order, table columns, delivery notation and archive explanation. Index each independently resolvable item at its primary record. Deferral leaves an item active, and a merged PR alone does not establish complete acceptance.
+Use the [record presentation templates](record-presentation.md) when creating or updating a root or project README, evidence guide, current summary or archive entry. They define the shared section order, table columns, delivery notation and archive explanation. Index each independent outcome once at its primary record. Deferral leaves an item active, and a merged PR alone does not establish complete acceptance.
 
 Link the project coverage index from its README. Coverage indexes and batch observations are supporting evidence. Only independent primary items count toward category totals. A project may contain coverage without any problems. The Coverage and supporting material section lists additional audits, reproductions and drafts with their purpose and related primary records when applicable. Do not repeat the primary-record inventory. An audit can supply evidence for several items and also contain independent findings; index each independent problem at its own primary record without copying the full audit.
 
 Write everyday overviews around current use and terminology. Keep repository-reorganization provenance and original-source mappings in retained history rather than introductory prose or source-origin columns. Preserve substantive product scenarios that happen to concern migration. At each substantive checkpoint, reconcile the primary record, affected project entries and root project summary. Preserve an overview unchanged when its current content remains correct. An overview edit does not refresh evidence or reassess unrelated projects. Missing dates and unresolved judgments stay explicit in the primary record.
 
-When consolidating existing stores, map each old path and identity to its current primary record. Qualify colliding historical numbers by origin or full path, and allocate unused numbers for new records. Keep original evidence and dated decisions; reconcile competing current judgments before choosing one next action. Follow the user's migration and history authority rather than treating record maintenance as permission to rewrite or delete repositories.
+For a store migration, [reconcile existing duplicates](#match-an-observation-before-registration) and preserve repository history. Rewriting or deleting a repository needs separate authority.
 
 One coordinator owns writes for the current task. Workers return evidence and proposed updates; the coordinator rereads current contents and integrates changes at coherent checkpoints. Detect concurrent edits before saving. A local writer or Work Claim is advisory, not cross-chat locking.
 
@@ -82,7 +98,7 @@ One coordinator owns writes for the current task. Workers return evidence and pr
 
 A primary record follows one problem or opportunity across observations, decisions and delivery. An audit report describes one bounded investigation and its conditions. Store audit reports with their support packet, including successful, partial and blocked batches without findings. A report links each observed problem to its primary record. Each primary record links the relevant report sections.
 
-Create a provisional primary record when a concrete scenario, observation and next factual check are known. Mark uncertainty explicitly. Keep vague suspicions and unfinished batch checks in the report until they identify a trackable problem. A shared repair or PR does not merge independently assessable acceptance boundaries.
+Once [matching](#match-an-observation-before-registration) establishes a distinct outcome, a provisional primary record can hold an unconfirmed diagnosis. Record the concrete scenario, observation, uncertainty and next factual check. Keep vague suspicions and unfinished batch checks in the report until they identify a trackable problem.
 
 Support packets can include execution evidence, source assessments, historical handoffs and unpublished drafts. Label each material's role and provenance. Placement under `evidence/` establishes neither execution nor publication. Keep current handling in the primary record. Reports retain dated observations. Correct a mistaken claim with a dated explanation and evidence; a later product fix belongs to a new observation.
 
@@ -164,9 +180,20 @@ Completion writeback and ordinary agent-entrypoint guidance reduce missing links
 
 ## Archive, reopen or delete
 
-Keep a record active while useful work or a decision remains, including partial fixes. A merged PR supports archiving as resolved only with evidence covering the accepted outcome; existing verification may suffice when it applies to the merged change. Closed-unmerged work is not a fix. A user decision not to proceed or replacement by another record may also support archive, with that distinct reason.
+Follow transferred work to the surviving record. Recover the [agreed outcome and any scope changes](scope-comparison.md#establish-the-comparison). For every required case, cite the applicable verification or state the gap. Apply the latest user decision first.
 
-Move the whole item directory to `<project>/archive/<number>-<short-name>/`. Record its category at the time of archival. Apply the [move and navigation rules](#classify-work-and-maintain-the-overviews). Use the presentation contract's archive explanation to state whether the problem was resolved and why active follow-up ended. Insufficient evidence remains pending unless a decision archives it. When a regression, revert, new evidence or explicit user request reopens the item, record the reason and return its directory to the applicable active category. Apply the same move rules on reopening. Deletion is an explicit action under the user's instruction, not a lifecycle value to maintain or a default consequence of merge. Before an authorized deletion, check inbound references and preserve or update needed links without deleting unrelated evidence.
+| Condition | Action |
+| --- | --- |
+| The user asks to resume the outcome | Reopen the record and state the requested scope and next check. |
+| The user explicitly stopped pursuing the outcome | Archive with the decision, reason and remaining failures. A repeat of a known failure leaves that decision in force. |
+| A required case still fails or lacks verification | Update the original and name the next check. Reopen it if it was archived as resolved. A closed PR, rejected design or deferral leaves the goal open. |
+| Every required case passes | Archive as resolved after accounting for any independent follow-up. A merge or a warning alone supplies no verification. |
+
+**Independent follow-up.** Reuse the related account or capture the lead under the workflow’s eligibility rules. An unselected idea can stay in its batch. Explain why the original outcome holds without that work. Verify links in both directions and [record each borrowing decision once](#use-the-relationship-map).
+
+**Move or reopen.** Record the reason and category. Move the whole directory to `<project>/archive/<number>-<short-name>/` or back to the active category. Apply the [navigation rules](#classify-work-and-maintain-the-overviews) and [archive presentation](record-presentation.md#current-summary). Record a user request, regression, revert or new evidence that prompted reopening.
+
+**Delete only on explicit instruction.** Check inbound references and repair links needed by other records before deletion.
 
 ## Save and commit a checkpoint
 
@@ -182,9 +209,12 @@ When applicable guidance explicitly authorizes local commits for this record kin
 
 ## Use the relationship map
 
-On each record-backed invocation, consult the configured repository’s relationship index at the first stage that permits history. Determine the user outcome, known record paths, candidate evidence and applicable feedback condition from the task. For the reference layout, open RELATIONSHIPS.md and use the repository’s query command with the task, related records and candidate sources in their ordinary reading order. Read the first relevant result. Search across project overviews, archived records and batches when links do not cover the task.
+When history opens, consult the relationship index for each record-backed task. During independent assessment, the coordinator screens excerpts under the [independent input rules](coordination.md#independent-assessment-inputs).
 
-A receipt identifies the task, history permission, graph revision, candidate sources before and after ranking, applicable feedback and the source actually read. Reuse it across coordinated skills only for the same task, scope, permitted evidence, candidates and current graph revision. Otherwise query again. A closed independent history gate travels with the handoff. Save provisional observations first and reconcile after it opens. If the map is missing or stale, recover from the original relation entries or regenerate it within existing authority. Report incomplete coverage when recovery fails.
+1. In the reference layout, read `RELATIONSHIPS.md`. Query with the task, relevant records and ordered candidates. Apply feedback only when its reason fits. Read the first relevant source.
+2. Before registration, a first recommendation or a revised explanation, inspect body hits alongside the links. Try distinctive terms separately with repeated `--text` options. Search the Markdown directly if the query lacks text search. Check overviews and coverage for leads outside the map. Read the cited sections before deciding. An empty query alone cannot rule out a match.
+
+A receipt identifies the task, history permission, graph revision, search phrases and text revision when available, candidate sources before and after ranking, applicable feedback and the source actually read. Reuse it across coordinated skills only for the same task, scope, permitted evidence, candidates and current graph and text revisions. Without a text revision, recheck relevant sources before reusing a match. Otherwise query again. A closed independent history gate travels with the handoff. Save provisional observations first and reconcile after it opens. If the map is missing or stale, recover from the original relation entries or regenerate it within existing authority. Report incomplete coverage when recovery fails.
 
 Store a relationship once in the borrowing record or batch section when its source inspired a different outcome, changed a judgment or ruled out duplicate work. Include the source, the effect and the reason. Preserve who made the decision and its scope in the record. Reasoned feedback can promote an applicable evidence role for the next task. Choosing or skipping an idea alone has no ranking effect. Keep the current judgment, evidence and remaining question readable.
 

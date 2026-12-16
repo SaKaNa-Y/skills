@@ -44,9 +44,11 @@ For work without a PR, state the actual route: a linked commit, local implementa
 
 ## Current summary
 
-Keep one top-level Current summary for the single problem or opportunity in each primary record. Include its next action and applicable evidence links. For each archived item, explain:
+Keep one top-level Current summary for the single problem or opportunity in each primary record. Include the next action and applicable evidence links. For multiple cases, name the common outcome and what remains for each case. Preserve former identifiers as search terms. Use one project row and state the remaining gap even when some cases passed.
 
-- **Outcome and reason:** whether it was resolved, satisfied by an existing alternative, left unimplemented by decision, excluded after assessment, duplicated or superseded; explain why active follow-up ended.
+For each archived item, explain:
+
+- **Outcome and reason:** whether it was resolved, satisfied by an existing alternative, left unimplemented by decision, excluded after assessment, duplicated or superseded (link the surviving account and any open work); explain why active follow-up ended.
 - **Decision basis and date:** the user decision or acceptance evidence supporting archival, with its recorded date. The editor is not automatically the decision owner.
 - **Delivery and verification:** linked PRs or other changes, each covered scope, and decisive evidence. Existing applicable verification may suffice.
 - **Remaining scope and limits:** unverified claims, excluded scope and links to independent remaining problems.

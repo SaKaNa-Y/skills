@@ -3,7 +3,7 @@ name: yak-shaving-triage
 description: Guard engineering tasks against yak shaving. Capture independent observations in configured working records, assess related findings, and reconcile formal tracker work without diverting the active task.
 metadata:
   author: sakana
-  version: "2026.11.15"
+  version: "2026.12.16"
 ---
 
 # Yak Shaving Triage
@@ -35,7 +35,7 @@ When triaging a concrete project clue, consult the matched [project guidance](..
 
 Compare each concrete clue or contemplated task switch with the User Problem. With Just, use its declared batch: retain necessary investigation in that batch and save independent new outcomes for future work. Remaining side findings do not extend the batch or prevent its closure. Necessary investigation or repair remains with the main workflow at whatever depth it needs. Independent observations can be captured before final assessment; a suspicion without concrete evidence remains a note, not a confirmed finding. Use [discovery lenses](references/discovery-lenses.md) for a bounded check of an unresolved clue, or exploration explicitly requested by the user. Reuse already sufficient evidence.
 
-At a coherent checkpoint, save independent observations and their evidence in the configured record, or return an update to its coordinator. Keep separate facts, hypotheses, current assessment and implementation progress. Persist essential evidence before disposable cleanup. A working record is not a formal issue: [issue capture](references/issue-capture.md) governs issue readiness, canonical reconciliation and tracker publication.
+Once history opens, [match the observation](../assess-findings/references/working-records.md#match-an-observation-before-registration) before assigning a number. Return deeper causes and missing cases to the original problem. At a coherent checkpoint, save independent observations and their evidence in the configured record, or return an update to its coordinator. Keep separate facts, hypotheses, current assessment and implementation progress. Persist essential evidence before disposable cleanup. A working record is not a formal issue: [issue capture](references/issue-capture.md) governs issue readiness, canonical reconciliation and tracker publication.
 
 **Complete when:** each branch belongs to the main task, has a saved or explicitly pending observation, or is excluded for a stated evidence-based reason. Continue the main task.
 

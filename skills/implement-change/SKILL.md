@@ -4,7 +4,7 @@ description: Implement an agreed change from findings, a spec, tickets or a conc
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.12"
+  version: "2026.12.16"
 ---
 
 # Implement Change
@@ -73,7 +73,7 @@ Workers return changes, inspected code state, actual checks, new evidence and re
 
 When the repair changes mechanism or intervention layer, revisit the affected paths and preservation checks. Update the rating and validation plan when their assumptions change.
 
-Handle in-scope defects discovered during implementation. Preserve independently actionable side findings through co-active Yak or the authorized working-record method without silently adding their repair to the task. A deeper cause can change the proposed repair unit; keep separate acceptance boundaries and return genuinely new product scope to the user.
+Handle in-scope defects discovered during implementation. Preserve independently actionable side findings through co-active Yak or the authorized working-record method without silently adding their repair to the task. For record-backed work, when a deeper cause changes the repair, [match the observation](../assess-findings/references/working-records.md#match-an-observation-before-registration) again. Update the original record for every unmet case. Return genuinely new product scope to the user.
 
 **Complete when:** the agreed implementation is integrated, affected assumptions are reconciled, and remaining limitations or blockers are explicit.
 
@@ -113,6 +113,6 @@ Attach the PR to the current task when the host requires it. Never merge it as p
 
 Report the actual patch's risk with its reason, the decisive checks and any gap that affects the requested endpoint. Reconcile differences from the initial estimate using evidence from the integrated change. For recorded work, include this judgment in the same writeback.
 
-Write the actual PR link, provenance, coverage, checked state/date, final-state verification evidence, changed relationships or affected conclusions, and remaining work to each affected existing Working Record under its recording authority. Changes to a formal issue or spec follow that source's own authorization; a direct implementation request does not require creating a Working Record. Update claims and next actions: waiting for review is not resolved acceptance. Complete authorized record commits under the shared contract; code commits and record commits belong to their respective repositories. Keep publishing and local writeback as separate outcomes. A failed writeback does not undo a successful publish. When the external result is uncertain, use [external-action recovery](references/external-action-recovery.md) to reconcile it before retrying; retain the specific pending action and its evidence.
+Write the actual PR link, provenance, coverage, checked state/date, final-state verification evidence, changed relationships or affected conclusions, and remaining work to each affected existing Working Record under its recording authority. Changes to a formal issue or spec follow that source's own authorization; a direct implementation request does not require creating a Working Record. Update claims and next actions for each required case. Apply the [archive criteria](../assess-findings/references/working-records.md#archive-reopen-or-delete) before closing follow-up. Complete authorized record commits under the shared contract; code commits and record commits belong to their respective repositories. Keep publishing and local writeback as separate outcomes. A failed writeback does not undo a successful publish. When the external result is uncertain, use [external-action recovery](references/external-action-recovery.md) to reconcile it before retrying; retain the specific pending action and its evidence.
 
 Clean or transfer only task-owned resources, preserving required evidence and unfinished work. Return the actual delivery link or local result, relevant verification, record paths and any blockers. Do not mark the change fully delivered while a required PR or record update remains pending.

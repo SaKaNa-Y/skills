@@ -4,7 +4,7 @@ description: Browse working records, their recorded status, and the evidence beh
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.11.13"
+  version: "2026.12.16"
 ---
 
 # Browse Records
@@ -32,7 +32,7 @@ Read the applicable overview and compare its entries with the project record fil
 
 ## Preserve record meaning
 
-A Problem Identity is the recorded problem or opportunity and its acceptance boundary. One file may contain several identities; several files, locations or PRs may concern one identity. Count distinct identities, not files, evidence artifacts or repair-group names. Use established links and recorded relationships; show ambiguous identity or a broken primary link as a limitation instead of silently merging or dropping it.
+A Problem Identity is the recorded problem or opportunity and its acceptance boundary. One file may contain several identities; several files, locations or PRs may concern one identity. Follow former identifiers to the surviving record and count it once. Show its recorded cases and any unmet conditions. A shared PR alone does not combine independent outcomes. Use established links and recorded relationships; show ambiguous identity or a broken primary link as a limitation instead of silently merging or dropping it.
 
 Keep these dimensions separate:
 

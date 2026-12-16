@@ -4,7 +4,7 @@ description: Discover and discuss new capabilities for a project, from several d
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.12"
+  version: "2026.12.16"
 ---
 
 # Explore New Capabilities
@@ -28,13 +28,13 @@ identifiers, commands, original quotations, and historical evidence.
 
 ## 1. Establish the project and history
 
-Before choosing discovery routes, query by user scenario across projects, including archived work. Follow a real downstream consumer when available. Otherwise look for the same task, a complementary tool or a comparable workflow elsewhere. Also search project indexes and batch notes for leads with no recorded links. Follow the shared [relationship lookup, handoff and save rules](../assess-findings/references/working-records.md#use-the-relationship-map).
+When history access permits, query by user scenario across projects before choosing discovery routes. Include archived work. If another workflow keeps history closed, defer both searches and index reconciliation until its gate opens. Follow a real downstream consumer when available. Otherwise look for the same task, a complementary tool or a comparable workflow elsewhere. Also search project indexes and batch notes for leads with no recorded links. Follow the shared [relationship lookup, handoff and save rules](../assess-findings/references/working-records.md#use-the-relationship-map).
 
 Use the permitted project guidance, examples, and public capabilities to identify users, their situations, intended results, and the part the project serves. Treat this task understanding as provisional and revise it when later evidence conflicts. Establish enough context to choose useful tasks before tracing their implementation. Use the user's supplied direction, role, and available effort. Ask only for missing context that changes the exploration scope.
 
 When the user also selects Just Use It, follow its [outcome scope](../just-use-it/SKILL.md#establish-the-outcome-scope) before usage and preserve its source and tracker gates. Just owns usage completion; Explore owns the discovery decision that follows. Otherwise, read relevant source as part of project grounding.
 
-Use [Assess Findings](../assess-findings/SKILL.md), installed with `investigate-with-evidence`, for common evidence, relationship and action judgment. Read its [working-record contract](../assess-findings/references/working-records.md) on project entry to resolve configured history, reconcile the root overview, project overview and relevant primary records, qualify current evidence, and handle saves, delivery and lifecycle. Reuse configured paths without another question; when unavailable, continue project grounding but defer presenting a new opportunity until its history can be checked and saved. Missing assessment support leaves the judgment pending rather than claimed complete.
+Use [Assess Findings](../assess-findings/SKILL.md), installed with `investigate-with-evidence`, for common evidence, relationship and action judgment. Read its [working-record contract](../assess-findings/references/working-records.md) on project entry to resolve configured history. Within the active history limits, reconcile the root overview, project overview and relevant primary records, qualify current evidence, and handle saves, delivery and lifecycle. Reuse configured paths without another question; when unavailable, continue project grounding but defer presenting a new opportunity until its history can be checked and saved. Missing assessment support leaves the judgment pending rather than claimed complete.
 
 Read the matched [project guidance](../assess-findings/references/working-records.md#read-project-guidance) before choosing discovery scenarios, within the active history limits.
 
@@ -46,7 +46,7 @@ When feedback supplies the lead or the user requests an issue review, start with
 
 When saving or updating records, apply the contract's [classification and overview rules](../assess-findings/references/working-records.md#classify-work-and-maintain-the-overviews). Classify by the problem or intended outcome, independently of the invoking skill and handling status. Keep detailed item tables in project overviews and maintain the root project summary at the same checkpoint.
 
-Match ideas by user problem and intended capability. Continue an unfinished match in its existing record. Read relevant completed records for reusable methods, constraints or combinations that could support a different user outcome, retaining attribution and the earlier disposition. Reopen the same concluded opportunity only for material new evidence or an explicit request; otherwise move to another lead. Borrowing a method does not by itself establish a new opportunity: identify the additional user outcome. Repeat this identity check before first presentation. Preserve the existing layout and previously authorized commit scope.
+Before first presentation and whenever the explanation changes, [match the idea](../assess-findings/references/working-records.md#match-an-observation-before-registration) by user problem and intended capability. Continue unfinished work in its existing record. For a concluded match, check [why follow-up ended](../assess-findings/references/working-records.md#archive-reopen-or-delete) before reopening. When borrowing a method, credit the source, retain its disposition and specify the additional user outcome. Preserve the existing layout and authorized commit scope.
 
 **Ready when:** project identity, record authority, history gates and relevant prior work are established; the batch has a bounded discovery scope, selection rationale and pending routes; and any supplied idea has been matched to its history. Record any persistence blocker while continuing independent grounding.
 

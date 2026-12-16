@@ -29,7 +29,7 @@ The mandatory act of checking every Issue-ready Problem against the canonical tr
 _Avoid_: Duplicate issue, unconditional comment
 
 **Problem Identity**:
-The reconciliation boundary between one specific failure or unmet outcome expressed through multiple observations and independently valuable problem outcomes. Finding Packets share an identity when evidence supports one coherent correction and acceptance boundary. Different symptoms, entry points, reproduction paths or separate code edits alone do not split them. Independently violated conditions can belong to one broader contract without being duplicate observations. A combined correction or shared work item does not establish identity. Fixing only some entry points of the same failure is partial coverage.
+The boundary of one concrete user outcome and the conditions required to meet it. One **Problem Identity** can cover several symptoms, failure modes or entry points with separate checks. Independent outcomes can share a repair or PR.
 _Avoid_: Title match, shared-component bucket, suspected-root-cause merge
 
 **Audit Reconciliation Gate**:
@@ -445,7 +445,7 @@ A visible statement of responsibility for an active implementation, with enough 
 _Avoid_: Distributed lock, permanent ownership, permission to overwrite
 
 **Archived Working Record**:
-A Working Record that no longer needs active attention but retains its outcome, reason and relevant evidence for later reference or reopening. Its outcome states whether the accepted problem was resolved and why active follow-up ended. Archival can reflect resolution, an existing alternative, a decision not to proceed, exclusion after assessment or replacement by other work; it does not itself establish that a defect was fixed.
+A **Working Record** that no longer needs active attention. It retains the outcome, the reason follow-up ended and the evidence for resolution, a decision to stop or a transfer to another record.
 _Avoid_: Deleted record, merged PR, confirmed resolution
 
 **Explore New Capabilities**:

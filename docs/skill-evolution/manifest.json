@@ -272,6 +272,15 @@
       "limitations": [
         "Focused exercises with supplied inputs. Comparative effectiveness and CI cost were not measured."
       ]
+    },
+    {
+      "path": "discussions/074-working-record-problem-identity/record.md",
+      "status": "completed",
+      "adoption": "applied",
+      "validation": "supported",
+      "limitations": [
+        "The exercises cover specific historical examples. General matching accuracy remains unmeasured."
+      ]
     }
   ],
   "files": [],

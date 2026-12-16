@@ -37,3 +37,5 @@ See the [history policy](../agents/evolution-history.md) for selection and reten
 - [Review Change](skills/review-change/index.md) covers scope decisions on a first review.
 
 - [End-to-end coverage and declared behavior](discussions/068-devtools-656-verification/record.md) covers decisions during implementation and review.
+
+- [One working record for the same outcome](discussions/074-working-record-problem-identity/record.md) explains when to extend a record, separate a follow-up and close the original.

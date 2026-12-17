@@ -4,7 +4,7 @@ description: Implement an agreed change from findings, a spec, tickets or a conc
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.16"
+  version: "2026.12.17"
 ---
 
 # Implement Change
@@ -103,12 +103,18 @@ Inspect the final diff, target branch, existing PR and applicable commit convent
 
 Keep useful adjacent work and excluded matches in authorized Working Records. When shortening an account for the author, preserve the supported scenario and its limits.
 
-For PRs with attachments, use the [publication guide](references/pr-publication.md)
-to choose the upload target before publishing and verify the result afterward.
 Within the user's implementation request and authorization, commit and create
 a Draft PR or update the matching PR without creating a duplicate. Preserve
-an existing PR's draft/ready state unless a change is authorized. For every published PR, check
-the actual title, base, head revision and rendered body against the handoff.
+an existing PR's draft/ready state unless a change is authorized.
+
+Create GitHub PRs only with `gh pr create --draft`, with or without attachments.
+Never use a GitHub connector to create a PR, even as a fallback.
+If `gh` is unavailable or lacks PR creation permission, report the blocker and leave creation pending.
+
+For PRs with attachments, use the [publication guide](references/pr-publication.md)
+to choose the upload target before publishing and verify the result afterward.
+For every published PR, check the actual title, base, head revision and
+rendered body against the handoff.
 Attach the PR to the current task when the host requires it. Never merge it as part of this skill.
 
 Report the actual patch's risk with its reason, the decisive checks and any gap that affects the requested endpoint. Reconcile differences from the initial estimate using evidence from the integrated change. For recorded work, include this judgment in the same writeback.

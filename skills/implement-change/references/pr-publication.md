@@ -6,9 +6,11 @@ audience. Reuse approved links the intended readers can open. Anyone with
 a public repository's attachment URL can view the file. If authorization is
 unclear, withhold the affected files and ask only about the missing permission.
 
-Use `gh` on GitHub.com and the host's supported method elsewhere. Reserve
-browser uploads for an explicit user choice. Browsers can still capture
-evidence and verify the published result.
+To create a GitHub PR, follow [step 5](../SKILL.md#5-deliver-and-write-back).
+On non-GitHub platforms, use the host's supported method to create PRs.
+For uploads and edits, use `gh` on GitHub.com and the host's supported method
+elsewhere. Reserve browser uploads for an explicit user choice. Browsers can
+still capture evidence and verify the published result.
 
 ## Choose the GitHub.com upload target
 
@@ -61,7 +63,7 @@ the base repository without `--attach`.
 If no authorized method works, keep the files and report the missing step.
 A command can fail after creating a PR or uploading some files.
 [Reconcile partial or uncertain results](external-action-recovery.md)
-before retrying or switching methods. Complete only the missing work on the same PR.
+before retrying or switching upload methods. Complete only the missing work on the same PR.
 
 Open the actual PR. Match its title, base and head (including revision) to
 the handoff. Inspect any rendered tables and diagrams. Check that each image

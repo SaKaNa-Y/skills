@@ -4,16 +4,16 @@ description: Implement an agreed change from findings, a spec, tickets or a conc
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.17"
+  version: "2026.12.19"
 ---
 
 # Implement Change
 
 Use this skill only when the user explicitly selects it by name. A request to implement, verify or deliver a change does not activate it by itself. Once selected, keep it active for the same implementation task and its direct follow-ups. A separate task requires a new explicit selection.
 
-Deliver the selected outcome through code, evidence and a Draft PR, with progress written back to existing authorized Working Records. Honor a narrower requested endpoint such as local changes or a commit. Merging PRs, deploying and releasing are outside this workflow.
+Deliver the selected outcome through code, evidence and a Draft PR, with progress written back to existing authorized Records. Honor a narrower requested endpoint such as local changes or a commit. Merging PRs, deploying and releasing are outside this workflow.
 
-Use Assess Findings and its Investigate with Evidence dependency for shared records and decision-changing factual gaps. Reuse an existing assessment; implementing an agreed request does not require running discovery first. Read the [working-record contract](../assess-findings/references/working-records.md) when source records or configured history exist and [coordination](../assess-findings/references/coordination.md) before assigning work. If a dependency is unavailable, report the missing method and continue only work whose scope and evidence remain supported; do not claim its checks occurred.
+Use Assess Findings and its Investigate with Evidence dependency for shared records and decision-changing factual gaps. Reuse an existing assessment; implementing an agreed request does not require running discovery first. Read the [records contract](../assess-findings/references/records.md) when source records or configured history exist and [coordination](../assess-findings/references/coordination.md) before assigning work. If a dependency is unavailable, report the missing method and continue only work whose scope and evidence remain supported; do not claim its checks occurred.
 
 ## English output
 
@@ -29,13 +29,13 @@ identifiers, commands, original quotations, and historical evidence.
 
 ## 1. Recover the agreement and current work
 
-Query when recovering a record-backed agreement to identify shared repairs and independent acceptance conditions. At delivery recheck changed scope, evidence or graph state and write back each verified outcome. Follow the shared [relationship lookup, handoff and save rules](../assess-findings/references/working-records.md#use-the-relationship-map).
+Query when recovering a record-backed agreement to identify shared repairs and independent acceptance conditions. At delivery recheck changed scope, evidence or graph state and write back each verified outcome. Follow the shared [relationship lookup, handoff and save rules](../assess-findings/references/records.md#use-the-relationship-map).
 
 Read applicable repository instructions, the requested record/issue/spec and relevant decisions. Inspect current code, worktree changes and related PR state. Reuse sufficient prior research, checking its revision and material assumptions. The Implementation Agreement states the selected outcome, scope, preserved behavior, observable acceptance and remaining decisions. A small fix may need only its reproduction, expected result and regression boundary; link a larger spec rather than copying it.
 
-After recovering the agreement, read the matched [project guidance](../assess-findings/references/working-records.md#read-project-guidance) before choosing verification scenarios. This also applies to direct repair requests.
+After recovering the agreement, read the matched [project guidance](../assess-findings/references/records.md#read-project-guidance) before choosing verification scenarios. This also applies to direct repair requests.
 
-Before editing, apply [evidence freshness and target selection](../assess-findings/references/working-records.md#qualify-evidence-on-entry), including for direct repair requests without a Working Record. For prior findings, restore the scenario, impact, acceptance, related evidence and uncertainty, rejected explanations and existing work. State which evidence remains usable, what needs refresh and what this repair will validate. Load related records by demonstrated relevance rather than copying the entire history.
+Before editing, apply [evidence freshness and target selection](../assess-findings/references/records.md#qualify-evidence-on-entry), including for direct repair requests without a record. For prior findings, restore the scenario, impact, acceptance, related evidence and uncertainty, rejected explanations and existing work. State which evidence remains usable, what needs refresh and what this repair will validate. Load related records by demonstrated relevance rather than copying the entire history.
 
 Before editing, use the proposed mechanism to identify affected behavior. If the repair adds a declaration that others rely on, identify who reads it and what they can expect to observe. Include that consequence in acceptance. For example, when a panel declares itself modal, check what assistive technology can reach outside it while it is open and what becomes available again on close.
 
@@ -43,7 +43,7 @@ When changing a shared transformation, comparator, cache or derived state, trace
 
 When the repair takes shape, use the [change-risk criteria](../investigate-with-evidence/references/change-risk.md) to choose checks before editing. Recheck the assumptions behind an earlier proposal rating or make the first assessment here. Identify a failure the checks must distinguish. If the criteria are unavailable, use an applicable project scale or explain the consequences and missing rating basis.
 
-Investigate factual gaps. Ask the user only about unresolved behavior or scope decisions that block correct implementation. A positive Assess recommendation alone is not authorization to select new product behavior. A direct, sufficiently clear implementation request can supply the agreement without a Working Record or a new spec.
+Investigate factual gaps. Ask the user only about unresolved behavior or scope decisions that block correct implementation. A positive Assess recommendation alone is not authorization to select new product behavior. A direct, sufficiently clear implementation request can supply the agreement without a record or a new spec.
 
 Check relevant claims, branches, commits and PRs before starting duplicate work. If a matching PR already exists, reconcile its coverage and continue the authorized work there when appropriate. Distinguish others' related work from this task's deliverables. Keep unavailable remote evidence explicit.
 
@@ -51,7 +51,7 @@ Check relevant claims, branches, commits and PRs before starting duplicate work.
 
 ## 2. Claim and plan proportionately
 
-For recorded work, save the owner, execution location/branch, last known progress and next action under existing record authority. Reread before writing the claim. If another owner is active or its state is uncertain, resolve continuation, collaboration or handoff before overlapping edits. Age alone does not release ownership. Inspect available task/process/branch state; ask for direction only when the conflict cannot be resolved from evidence and existing authority. Claims are advisory, not a distributed lock.
+For a v1 handoff, use the [shared summary rules](../assess-findings/references/records.md#edit-the-current-summary) at start, transfer and delivery. For recorded work, save the owner, execution location/branch, last known progress and next action under existing record authority. Reread before writing the claim. If another owner is active or its state is uncertain, resolve continuation, collaboration or handoff before overlapping edits. Age alone does not release ownership. Inspect available task/process/branch state; ask for direction only when the conflict cannot be resolved from evidence and existing authority. Claims are advisory, not a distributed lock.
 
 For an interrupted task, recover the last action, evidence, pending checks and owned resources; confirm the former executor stopped affected actions before transfer. If a side-effecting request has no reliable result, use [external-action recovery](references/external-action-recovery.md) before repeating it, including when the current session continues after a timeout. Preserve unrelated user changes. Use an isolated checkout when needed for parallel writable work, following repository and host rules; do not reset or clean an existing checkout to obtain isolation.
 
@@ -73,7 +73,7 @@ Workers return changes, inspected code state, actual checks, new evidence and re
 
 When the repair changes mechanism or intervention layer, revisit the affected paths and preservation checks. Update the rating and validation plan when their assumptions change.
 
-Handle in-scope defects discovered during implementation. Preserve independently actionable side findings through co-active Yak or the authorized working-record method without silently adding their repair to the task. For record-backed work, when a deeper cause changes the repair, [match the observation](../assess-findings/references/working-records.md#match-an-observation-before-registration) again. Update the original record for every unmet case. Return genuinely new product scope to the user.
+Handle in-scope defects discovered during implementation. Preserve independently actionable side findings through co-active Yak or the authorized working-record method without silently adding their repair to the task. For record-backed work, when a deeper cause changes the repair, [match the observation](../assess-findings/references/records.md#match-an-observation-before-registration) again. Update the original record for every unmet case. Return genuinely new product scope to the user.
 
 **Complete when:** the agreed implementation is integrated, affected assumptions are reconciled, and remaining limitations or blockers are explicit.
 
@@ -99,9 +99,9 @@ For follow-up reviews, use [Review Change's revision method](../review-change/SK
 
 ## 5. Deliver and write back
 
-Inspect the final diff, target branch, existing PR and applicable commit conventions. Whenever drafting or revising a PR title or description, including direct follow-ups and single-field edits, read and apply the [Write PR method](../write-pr/references/pr-writing.md). Supply the agreed scope, base and head, current PR text, relevant issues and Working Records, verification evidence and the final patch risk. Apply its required English-writing dependency and its rules for incomplete evidence. If the method is unavailable, return the factual handoff and identify the pending writing step. A local or commit-only endpoint needs this method only when PR text is requested.
+Inspect the final diff, target branch, existing PR and applicable commit conventions. Whenever drafting or revising a PR title or description, including direct follow-ups and single-field edits, read and apply the [Write PR method](../write-pr/references/pr-writing.md). Supply the agreed scope, base and head, current PR text, relevant issues and Records, verification evidence and the final patch risk. Apply its required English-writing dependency and its rules for incomplete evidence. If the method is unavailable, return the factual handoff and identify the pending writing step. A local or commit-only endpoint needs this method only when PR text is requested.
 
-Keep useful adjacent work and excluded matches in authorized Working Records. When shortening an account for the author, preserve the supported scenario and its limits.
+Keep useful adjacent work and excluded matches in authorized Records. When shortening an account for the author, preserve the supported scenario and its limits.
 
 Within the user's implementation request and authorization, commit and create
 a Draft PR or update the matching PR without creating a duplicate. Preserve
@@ -119,6 +119,6 @@ Attach the PR to the current task when the host requires it. Never merge it as p
 
 Report the actual patch's risk with its reason, the decisive checks and any gap that affects the requested endpoint. Reconcile differences from the initial estimate using evidence from the integrated change. For recorded work, include this judgment in the same writeback.
 
-Write the actual PR link, provenance, coverage, checked state/date, final-state verification evidence, changed relationships or affected conclusions, and remaining work to each affected existing Working Record under its recording authority. Changes to a formal issue or spec follow that source's own authorization; a direct implementation request does not require creating a Working Record. Update claims and next actions for each required case. Apply the [archive criteria](../assess-findings/references/working-records.md#archive-reopen-or-delete) before closing follow-up. Complete authorized record commits under the shared contract; code commits and record commits belong to their respective repositories. Keep publishing and local writeback as separate outcomes. A failed writeback does not undo a successful publish. When the external result is uncertain, use [external-action recovery](references/external-action-recovery.md) to reconcile it before retrying; retain the specific pending action and its evidence.
+Write the actual PR link, provenance, coverage, checked state/date, final-state verification evidence, changed relationships or affected conclusions, and remaining work to each affected existing record under its recording authority. Changes to a formal issue or spec follow that source's own authorization; a direct implementation request does not require creating a record. Update claims and next actions for each required case. Apply the [archive criteria](../assess-findings/references/records.md#archive-reopen-or-delete) before closing follow-up. Complete authorized record commits under the shared contract; code commits and record commits belong to their respective repositories. Keep publishing and local writeback as separate outcomes. A failed writeback does not undo a successful publish. When the external result is uncertain, use [external-action recovery](references/external-action-recovery.md) to reconcile it before retrying; retain the specific pending action and its evidence.
 
 Clean or transfer only task-owned resources, preserving required evidence and unfinished work. Return the actual delivery link or local result, relevant verification, record paths and any blockers. Do not mark the change fully delivered while a required PR or record update remains pending.

@@ -4,7 +4,7 @@ description: Discover and discuss new capabilities for a project, from several d
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.16"
+  version: "2026.12.19"
 ---
 
 # Explore New Capabilities
@@ -28,15 +28,15 @@ identifiers, commands, original quotations, and historical evidence.
 
 ## 1. Establish the project and history
 
-When history access permits, query by user scenario across projects before choosing discovery routes. Include archived work. If another workflow keeps history closed, defer both searches and index reconciliation until its gate opens. Follow a real downstream consumer when available. Otherwise look for the same task, a complementary tool or a comparable workflow elsewhere. Also search project indexes and batch notes for leads with no recorded links. Follow the shared [relationship lookup, handoff and save rules](../assess-findings/references/working-records.md#use-the-relationship-map).
+When history access permits, query by user scenario across projects before choosing discovery routes. Include archived work. If another workflow keeps history closed, defer both searches and index reconciliation until its gate opens. Follow a real downstream consumer when available. Otherwise look for the same task, a complementary tool or a comparable workflow elsewhere. Also search project indexes and batch notes for leads with no recorded links. Follow the shared [relationship lookup, handoff and save rules](../assess-findings/references/records.md#use-the-relationship-map).
 
 Use the permitted project guidance, examples, and public capabilities to identify users, their situations, intended results, and the part the project serves. Treat this task understanding as provisional and revise it when later evidence conflicts. Establish enough context to choose useful tasks before tracing their implementation. Use the user's supplied direction, role, and available effort. Ask only for missing context that changes the exploration scope.
 
 When the user also selects Just Use It, follow its [outcome scope](../just-use-it/SKILL.md#establish-the-outcome-scope) before usage and preserve its source and tracker gates. Just owns usage completion; Explore owns the discovery decision that follows. Otherwise, read relevant source as part of project grounding.
 
-Use [Assess Findings](../assess-findings/SKILL.md), installed with `investigate-with-evidence`, for common evidence, relationship and action judgment. Read its [working-record contract](../assess-findings/references/working-records.md) on project entry to resolve configured history. Within the active history limits, reconcile the root overview, project overview and relevant primary records, qualify current evidence, and handle saves, delivery and lifecycle. Reuse configured paths without another question; when unavailable, continue project grounding but defer presenting a new opportunity until its history can be checked and saved. Missing assessment support leaves the judgment pending rather than claimed complete.
+Use [Assess Findings](../assess-findings/SKILL.md), installed with `investigate-with-evidence`, for common evidence, relationship and action judgment. Read its [records contract](../assess-findings/references/records.md) on project entry to resolve configured history. Within the active history limits, reconcile the root overview, project overview and relevant primary records, qualify current evidence, and handle saves, delivery and lifecycle. Reuse configured paths without another question; when unavailable, continue project grounding but defer presenting a new opportunity until its history can be checked and saved. Missing assessment support leaves the judgment pending rather than claimed complete.
 
-Read the matched [project guidance](../assess-findings/references/working-records.md#read-project-guidance) before choosing discovery scenarios, within the active history limits.
+Read the matched [project guidance](../assess-findings/references/records.md#read-project-guidance) before choosing discovery scenarios, within the active history limits.
 
 Before selecting discovery routes, read [exploration coverage](references/exploration-coverage.md) and recover the project's index and relevant batches under the active history gates. Compare their scenarios, conditions and evidence with the current task. Retain coverage for every exploration batch, including runs with no opportunity or no execution. Explore maintains its own account; a Just usage ledger supplies evidence rather than replacing it.
 
@@ -44,9 +44,9 @@ For open exploration, [explore what users could do next](references/discovery-en
 
 When feedback supplies the lead or the user requests an issue review, start with [feedback discovery](references/prior-work.md#discover-from-feedback) within the active tracker gates. Otherwise capture the promising user outcomes and their sources in the batch before a targeted community search. Credit any earlier exposure to the idea.
 
-When saving or updating records, apply the contract's [classification and overview rules](../assess-findings/references/working-records.md#classify-work-and-maintain-the-overviews). Classify by the problem or intended outcome, independently of the invoking skill and handling status. Keep detailed item tables in project overviews and maintain the root project summary at the same checkpoint.
+When saving or updating records, apply the contract's [classification and overview rules](../assess-findings/references/records.md#classify-work-and-maintain-the-overviews). Classify by the problem or intended outcome, independently of the invoking skill and handling status. Keep detailed item tables in project overviews and maintain the root project summary at the same checkpoint.
 
-Before first presentation and whenever the explanation changes, [match the idea](../assess-findings/references/working-records.md#match-an-observation-before-registration) by user problem and intended capability. Continue unfinished work in its existing record. For a concluded match, check [why follow-up ended](../assess-findings/references/working-records.md#archive-reopen-or-delete) before reopening. When borrowing a method, credit the source, retain its disposition and specify the additional user outcome. Preserve the existing layout and authorized commit scope.
+Before first presentation and whenever the explanation changes, [match the idea](../assess-findings/references/records.md#match-an-observation-before-registration) by user problem and intended capability. Continue unfinished work in its existing record. For a concluded match, check [why follow-up ended](../assess-findings/references/records.md#archive-reopen-or-delete) before reopening. When borrowing a method, credit the source, retain its disposition and specify the additional user outcome. Preserve the existing layout and authorized commit scope.
 
 **Ready when:** project identity, record authority, history gates and relevant prior work are established; the batch has a bounded discovery scope, selection rationale and pending routes; and any supplied idea has been matched to its history. Record any persistence blocker while continuing independent grounding.
 
@@ -106,7 +106,7 @@ The skill works independently. When the user also invokes a grilling skill, let 
 
 At meaningful discussion boundaries and before closing, save the exploration batch and index through the [exploration checkpoint](references/exploration-coverage.md#save-and-resume). A batch with no opportunity retains the examined scope, judgments, evidence, limits and next action described there.
 
-When an opportunity record exists, update it at the same checkpoint. Keep its current account and dated material changes, preserving why earlier judgments changed. Apply the shared [handoff-quality check](../assess-findings/references/working-records.md#check-handoff-quality) so a later conversation can recover:
+When an opportunity record exists, update it at the same checkpoint. Keep its current account and dated material changes, preserving why earlier judgments changed. Apply the shared [handoff-quality check](../assess-findings/references/records.md#check-handoff-quality) so a later conversation can recover:
 
 - The project identity, idea, user scenario, and intended capability.
 - Inspiration and evidence, with source links or code references, checked revisions or dates where useful, and what each source actually establishes.

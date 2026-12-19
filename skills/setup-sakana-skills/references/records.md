@@ -1,6 +1,8 @@
-# Configure Working Records
+# Configure Records
 
-Use when a supported consumer needs persistent observations, opportunities, assessments or implementation progress. Install Assess Findings with Investigate with Evidence for those consumers. The authoritative runtime contract is [Working Records](../../assess-findings/references/working-records.md); Setup does not duplicate its algorithms.
+Use when a supported consumer needs persistent observations, opportunities, assessments or implementation progress. Install Assess Findings with Investigate with Evidence for those consumers. The authoritative runtime contract is [Records](../../assess-findings/references/records.md); Setup does not duplicate its algorithms.
+
+Follow the [format selection rules](../../assess-findings/references/records.md#select-the-record-format) when history access permits. Identify the version and validator in the selected checkout. Confirm that installed consumers can open the same shared procedure. Keep the existing format until the source and writer can switch together.
 
 Prepare a guidance document with the exact choices the user has made:
 
@@ -17,9 +19,9 @@ Put reusable defaults in the approved user-level guidance, project-specific iden
 An entrypoint can use this form after substituting the approved guidance path:
 
 ```markdown
-### Working records
+### Records
 
-Before capturing findings, resuming recorded work, starting implementation or preparing a PR, read the working-record guidance at <approved guidance path>. Reuse relevant records and check existing ownership and delivery state within the task's history-access boundaries. After material decisions or delivery, update the original record with evidence and PR coverage under its save and commit authority. Independent audits defer historical findings until their gate opens.
+Before capturing findings, resuming recorded work, starting implementation or preparing a PR, read the records guidance at <approved guidance path>. Reuse relevant records and check existing ownership and delivery state within the task's history-access boundaries. After material decisions or delivery, update the original record with evidence and PR coverage under its save and commit authority. Independent audits defer historical findings until their gate opens.
 ```
 
 Resolve the actual path in the proposed text; do not leave the placeholder in user configuration. One pointer may serve ordinary chats without requiring an explicit skill invocation, but it is guidance rather than a guaranteed event hook. No background synchronization is configured.

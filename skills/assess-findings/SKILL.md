@@ -3,7 +3,7 @@ name: assess-findings
 description: Assess Findings, Improvements and Explorations, preserve evidence and decisions, and recommend scoped next actions. Use for Just, Yak or Explore handoffs, reassessing a specified records folder, and decisions about whether an observed finding warrants a fix, improvement or PR.
 metadata:
   author: sakana
-  version: "2026.12.16"
+  version: "2026.12.19"
 ---
 
 # Assess Findings
@@ -31,11 +31,11 @@ Keep one accountable assessment owner for a bounded set of related findings or o
 
 Use an independent assessment when the user requests it, the evaluator chose the remedy, material counterevidence remains unexplained or competing interpretations change classification or scope. Name the judgment to recheck. The coordinator screens query results and guidance under the [independent input rules](references/coordination.md#independent-assessment-inputs) until the assessor records a first judgment. Ordinary evidence updates stay with the existing owner.
 
-When history permits, [query related work](references/working-records.md#use-the-relationship-map) before choosing decisive evidence. Check supplied diagnoses and remedies against contrary observations, alternatives and separate acceptance conditions. Use ranking feedback only to order reads. Before choosing scope or reproduction conditions, read the applicable [project guidance](references/working-records.md#read-project-guidance).
+When history permits, [query related work](references/records.md#use-the-relationship-map) before choosing decisive evidence. Check supplied diagnoses and remedies against contrary observations, alternatives and separate acceptance conditions. Use ranking feedback only to order reads. Before choosing scope or reproduction conditions, read the applicable [project guidance](references/records.md#read-project-guidance).
 
-Before persistent capture, apply [record eligibility](references/working-records.md#establish-record-eligibility). An assessment can remain in the conversation when no persistent capture is requested or required. For eligible work, [match the observation](references/working-records.md#match-an-observation-before-registration) before you assign a number. Keep the observation and prior decisions even when the assessment is provisional. Establish missing destination or save authority while continuing permitted analysis; retain unsaved evidence explicitly.
+Before persistent capture, apply [record eligibility](references/records.md#establish-record-eligibility). An assessment can remain in the conversation when no persistent capture is requested or required. For eligible work, [match the observation](references/records.md#match-an-observation-before-registration) before you assign a number. Keep the observation and prior decisions even when the assessment is provisional. Establish missing destination or save authority while continuing permitted analysis; retain unsaved evidence explicitly.
 
-For a request to reassess a records folder or collection, read the [batch assessment procedure](references/working-records.md#reassess-a-records-folder) before selecting checks. A request to arrange fixes or commits also requires the [scope check](#establish-the-affected-scope) and [identity decision](#decide-problem-identities) before choosing delivery groups. Use this same assessment workflow for each distinct problem and its relationships, in the current conversation or a later one. A batch request does not require a separate skill or defer an individually ready finding.
+For a request to reassess a records folder or collection, read the [batch assessment procedure](references/records.md#reassess-a-records-folder) before selecting checks. A request to arrange fixes or commits also requires the [scope check](#establish-the-affected-scope) and [identity decision](#decide-problem-identities) before choosing delivery groups. Use this same assessment workflow for each distinct problem and its relationships, in the current conversation or a later one. A batch request does not require a separate skill or defer an individually ready finding.
 
 Identify the scenario, affected version and environment, inspectable evidence, expectation basis, demonstrated or proposed value, current response goal, material unknowns and source/history permissions. For an opportunity, a concrete desired outcome takes the place of a claimed behavioral failure.
 
@@ -108,7 +108,7 @@ For an idea, evaluate its concrete user situation, incremental value over the cl
 
 ### Decide problem identities
 
-Before registration or the first recommendation, [check links and text](references/working-records.md#use-the-relationship-map) for active and archived matches, even for a single observation. For a batch, reuse the worklist to compare cases within and across records. Explain what the earlier evidence changes or rules out.
+Before registration or the first recommendation, [check links and text](references/records.md#use-the-relationship-map) for active and archived matches, even for a single observation. For a batch, reuse the worklist to compare cases within and across records. Explain what the earlier evidence changes or rules out.
 
 1. **Recover the outcome.** Trace each trigger, state change and consequence to the expected result. Check the original decision and the [affected entry points](#establish-the-affected-scope). The first report may name only the first control tested.
 2. **Test the boundary.** If this case remained broken, would the promised result still hold? Keep all required cases together, even when each needs its own fix and test. Separate outcomes that still matter after the promise holds. Record the evidence for each decision.
@@ -157,9 +157,9 @@ Proceed when the recommendation follows from the assessed goal and evidence, wit
 
 Reconcile outcomes against the original questions and current worklist: evidence-supported judgments, judgments bounded by genuine limitations, and work interrupted before its checks. For repair scope or grouping, include the [affected-scope check](#establish-the-affected-scope). Worker agreement and a full set of status labels do not establish completion.
 
-When persistent capture applies, the coordinator carries these outcomes through the [save checkpoint](references/working-records.md#save-and-commit-a-checkpoint): primary assessments first, affected overview fields from those saved assessments, then coverage of the actual changed files. Preserve decisive evidence, relationships, accepted goal and scope, acceptance conditions, user decisions and next action; link existing discussion or specs. Readiness to discuss a finding and readiness to implement it remain separate.
+When persistent capture applies, [select the record format](references/records.md#select-the-record-format). The coordinator carries these outcomes through the [save checkpoint](references/records.md#save-and-commit-a-checkpoint): primary assessments first, affected overview fields from those saved assessments, then coverage of the actual changed files. Preserve decisive evidence, relationships, accepted goal and scope, acceptance conditions, user decisions and next action; link existing discussion or specs. Readiness to discuss a finding and readiness to implement it remain separate.
 
-In the primary record, group material options by the question they answer. Keep each reason beside the recommendation or owner decision it explains. Mark choices still open and apply the [handoff check](references/working-records.md#check-handoff-quality).
+In the primary record, group material options by the question they answer. Keep each reason beside the recommendation or owner decision it explains. Mark choices still open and apply the [handoff check](references/records.md#check-handoff-quality).
 
 Build the return from that reconciled state: scenario, disposition and expectation basis, decisive evidence, response rationale, assessed priority and remaining dependency. When reachability affects the judgment, retain in the existing scenario account the conditions and evidence that establish reachability or exclude the claimed path, with material occurrence or frequency limits. A brief explanation or precise evidence pointer is enough. Account for every original in-scope question, including duplicate links and bounded unresolved outcomes. Report the actual saved/committed state separately from the assessment. The coordinator owns the consuming task's final synthesis.
 

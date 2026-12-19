@@ -1,6 +1,6 @@
 # Issue Capture
 
-Use this reference to qualify and reconcile formal tracker records for problems distinct from the User Problem. Unassessed observations may already be saved under the separate [working-record contract](../../assess-findings/references/working-records.md); this reference does not impose tracker publication approval on those authorized working notes.
+Use this reference to qualify and reconcile formal tracker records for problems distinct from the User Problem. Unassessed observations may already be saved under the separate [records contract](../../assess-findings/references/records.md); this reference does not impose tracker publication approval on those authorized working notes.
 
 ## Qualify the Problem
 
@@ -93,7 +93,7 @@ The main agent performs this step after the User Problem completes and eligible 
 
 Present the batch as `Reused`, `Proposed Update`, `Proposed New`, or `Reconciliation Blocked`. Reused results need no approval; include their title, identifier, and link. For every Proposed Update or Proposed New, show the exact destination, action, title, body or patch, and tracker metadata, then request Tracker Write Approval so the user can approve any subset. Apply labels only when Tracker Guidance defines their use.
 
-Perform only approved mutations. Skill invocation, urgency, a writable tool, and prior approval for a different batch are not Tracker Write Approval. Read-only search and reuse need no write approval; creating an issue, adding a comment, reactivating or closing a record, editing tracker metadata or state, and changing a canonical repository Markdown issue all do. Ordinary authorized Working Records follow their separate save contract.
+Perform only approved mutations. Skill invocation, urgency, a writable tool, and prior approval for a different batch are not Tracker Write Approval. Read-only search and reuse need no write approval; creating an issue, adding a comment, reactivating or closing a record, editing tracker metadata or state, and changing a canonical repository Markdown issue all do. Ordinary authorized Records follow their separate save contract.
 
 If an approved repository-file mutation would change the checkout that an active workflow is still auditing or validating, retain the exact approved patch and apply it only after that workflow finishes its integrity check and cleanup. Request approval again if the proposed patch changes before it is applied.
 

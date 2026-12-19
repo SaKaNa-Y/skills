@@ -408,6 +408,10 @@ _Avoid_: Exhausted idea space, usage verification, feature count
 One bounded investigation of selected scenarios, retaining its selection rationale, examined leads, evidence, limits and decision to continue, discuss an opportunity or stop. Its completion describes the investigation rather than the absence of further possible opportunities.
 _Avoid_: Opportunity record, full-project audit, quota of ideas
 
+**Records**:
+A collection of primary records and their supporting evidence. A declared collection uses `records.json` to identify the source, format version and project directories. A legacy collection keeps its existing layout.
+_Avoid_: Issue tracker, skill evolution archive
+
 **Working Record**:
 A persistent account of a concrete engineering problem or improvement, including a Feature Opportunity, its evidence, assessment, user decisions and related implementation and verification work. One current primary record follows each problem or opportunity across discovery methods and work stages; supporting audit records retain separate evidence and refer to that account for current decisions. It may preserve an unconfirmed observation and is distinct from general research notes, a published tracker issue or an accepted specification.
 _Avoid_: Confirmed bug, canonical issue, implementation authorization

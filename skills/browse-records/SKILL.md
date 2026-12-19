@@ -4,12 +4,12 @@ description: Browse working records, their recorded status, and the evidence beh
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.16"
+  version: "2026.12.19"
 ---
 
 # Browse Records
 
-Show a read-only view of the configured current Working Records when the user explicitly invokes this viewer. A general status question or another workflow finishing does not activate it. The records remain authoritative; this view helps the user locate and understand them without reassessing or maintaining them.
+Show a read-only view of the current records at the configured root when the user explicitly invokes this viewer. A general status question or another workflow finishing does not activate it. The records remain authoritative; this view helps the user locate and understand them without reassessing or maintaining them.
 
 ## English output
 
@@ -29,6 +29,14 @@ Use the current explicit instruction, applicable project guidance, then global c
 Default to the current or clearly identified project. When no project is identified, show the root's project directory and recorded summaries instead of expanding every project. Within a project, show active Findings, Improvements and Explorations separately, with archived counts and a link to archived records. Honor explicit category, item, group and lifecycle scope; “only Improvements” selects the recorded Improvements. Keep lifecycle scope separate: a category or keyword filter retains the active-only default unless the user asks to include archived items. On follow-up, retain applicable scope and replace only the dimensions the user changes; an explicit whole-group request selects its recorded members.
 
 Read the applicable overview and compare its entries with the project record files. Follow primary-record sections for the requested items, displayed status and relevant filter fields. Inspect enough of unindexed candidate records to distinguish an omitted identity from supporting material. Evidence files and audit reports are not automatically additional items. Read lengthy evidence and history only when requested or needed to explain a material conflict.
+
+## Read the selected format
+
+If the root has `records.json`, read its type, integer version, source ID and declared project IDs and paths. For `records` version 1, match the project identity and resolve its path inside the root. Identify a primary record by source ID and record UUID. If the declaration is invalid or unsupported, report the gap. Never guess a different source. Without a declaration, use v1 only for explicitly selected files in an isolated pilot. Keep the legacy view and wording everywhere else. Do not infer pilot membership from a label or heading.
+
+For v1, use `Current summary` for the assessment, handoff, delivery links and explicit plans. Resolve `replaces` before following a check's `for` and `covers` references. Report unknown or conflicting links. A result and its disposition apply only to their recorded target and action. A shared PR cannot transfer acceptance to another record.
+
+Show `Work` as last reported progress. Keep `Next action` instructions marked `now` separate from `after-merge` plans. Only a confirmed merge of the relevant delivery makes a retest due. If the delivery is ambiguous, report that gap. Preserve explicit holds. Show missing instructions as unknown. A routine suggestion to await review cannot fill the recorded next action column. Read only the saved evidence. Never run a validator, synchronize a PR or write a file while browsing.
 
 ## Preserve record meaning
 

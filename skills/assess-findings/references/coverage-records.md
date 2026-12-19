@@ -1,6 +1,6 @@
 # Coverage Records
 
-Use this contract when a workflow records actual engineering usage, including successful use without findings. The [working-record contract](working-records.md) owns destination, authority, project identity, concurrency and saved-state checks. The consuming usage workflow owns completing this record loop; a triage workflow is not required.
+Use this contract when a workflow records actual engineering usage, including successful use without findings. The [records contract](records.md) owns destination, authority, project identity, concurrency and saved-state checks. The consuming usage workflow owns completing this record loop; a triage workflow is not required.
 
 ## Project navigation and batch evidence
 
@@ -79,7 +79,7 @@ For example, A verifies ESM and CJS; B verifies only ESM; C's source comparison 
 
 While an independent history gate is closed, save only the unique provisional batch and its evidence; defer result-bearing index reads, merges and navigation updates until the gate opens. Mark that reconciliation gate-pending, not a failed write.
 
-Initialize the active batch after target/scope selection; save each completed group or material observation, pause and final result through the [save checkpoint](working-records.md#save-and-commit-a-checkpoint).
+Initialize the active batch after target/scope selection; save each completed group or material observation, pause and final result through the [save checkpoint](records.md#save-and-commit-a-checkpoint).
 
 Once the history gate permits index reconciliation, verify the saved checkpoint from the reader's entrypoint:
 

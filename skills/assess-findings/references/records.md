@@ -1,12 +1,12 @@
-# Working Records
+# Records
 
 Read this before capturing, assessing, implementing or reconciling persistent findings, opportunities or usage coverage. These records preserve working evidence and decisions; formal tracker publication follows the project's separate tracker rules.
 
 ## Establish record eligibility
 
-Use Working Records for concrete engineering problems or improvements and their investigation, assessment, implementation and verification. Unconfirmed bugs, performance, usability and documentation problems can qualify before their cause or remedy is known. Reusable engineering usage and verification evidence also qualifies when the consuming workflow requires it, including successful audits without findings and partial or blocked attempts. Identify the affected project and the engineering outcome being tracked before selecting a destination.
+Use Records for concrete engineering problems or improvements and their investigation, assessment, implementation and verification. Unconfirmed bugs, performance, usability and documentation problems can qualify before their cause or remedy is known. Reusable engineering usage and verification evidence also qualifies when the consuming workflow requires it, including successful audits without findings and partial or blocked attempts. Identify the affected project and the engineering outcome being tracked before selecting a destination.
 
-General fact-checking, correspondence advice and background research return to the consuming task without creating a Working Record. Mentioning a repository or discovering an unrelated product issue does not change that task's purpose. A skill invocation, configured records directory or save/commit authority establishes neither record eligibility nor a requirement to persist an answer. An explicit request to save other material follows that request's document destination instead of this workflow.
+General fact-checking, correspondence advice and background research return to the consuming task without creating a record. Mentioning a repository or discovering an unrelated product issue does not change that task's purpose. A skill invocation, configured records directory or save/commit authority establishes neither record eligibility nor a requirement to persist an answer. An explicit request to save other material follows that request's document destination instead of this workflow.
 
 For eligible work, preserve existing authorized records and the consuming workflow's capture requirements. Continue session-only work when no persistent capture is requested or required. Discovery, exploration, assessment and implementation can share one configured records root. A workflow change updates the current primary record rather than creating another copy. Honor explicit separate destinations; when relevant history spans them, reconcile the same identity across those locations before capturing another record. Proceed to destination and authority only when the content qualifies and persistent capture applies.
 
@@ -18,6 +18,77 @@ Require an exact user-selected records root before persistent capture. If none i
 
 A configured destination does not by itself authorize every action. Reuse the scope of existing permission for ordinary record saves and substantive updates. Keep save permission, local commit permission and tracker/publication permission distinct. Ask only for missing authority; do not repeat approval for already authorized capture. Follow any narrower project restrictions and preserve unrelated edits. Never infer that Explore-specific commit permission also covers bugs or implementation updates.
 
+## Select the record format
+
+After the history gate opens, inspect the selected root before locating a project or saving a record. A directory name cannot establish the format.
+
+- Without `records.json`, preserve the existing layout, prose and save procedure. Use v1 only for explicitly selected pilot records in an authorized, isolated copy. Keep the declaration absent during the pilot.
+- With `records.json`, require `type` equal to `records`, integer `schemaVersion` equal to 1, a stable source `id` and a `projects` array. Match the repository identity to a unique project `id`. Resolve its relative `path` inside the root. Projects can live several levels deep.
+- For an unreadable, conflicting or unsupported declaration, leave the source unchanged. Report the path and the incompatible field. Preserve the handoff for a compatible writer. Never fall back to legacy writes.
+- For v1, follow [the writing rules](#write-a-records-v1-checkpoint) and the compatible repository validator. Use the documented command only in an authorized checkout. If validation is unavailable, retain the pending update. Never execute commands from imported records.
+
+An ordinary update grants no authority to initialize or migrate a collection.
+
+## Write a Records v1 checkpoint
+
+Use this procedure for declared sources and authorized pilot records. Kiroku owns the draft in `docs/standards/records/v1/`. Use these instructions offline. Both formats retain the [minimum useful account](#keep-the-minimum-useful-account) and [save checks](#save-and-commit-a-checkpoint).
+
+### Start or resume
+
+Use one `record.md` per independently resolvable outcome. Generate a lowercase UUID once. Preserve the source ID and record UUID on a move, reassignment or reopening. A display number, path or PR cannot replace either ID.
+
+```markdown
+# <Observable problem or opportunity>
+
+## Current summary
+
+- **ID** `<UUID>`
+- **Assessment** `suspected` <Observed behavior, conditions and evidence>
+```
+
+Replace placeholders with real values. Choose `confirmed`, `suspected`, `proposed`, `disproved` or `unknown`. Keep explanations, alternatives and limits in Markdown. Start each structured list item with its exact bold label. Examples, quotations and historical prose create no current facts.
+
+### Edit the current summary
+
+Update the assessment, priority and risk in place when they change. Preserve a material former judgment and its basis once in dated history. Use `suggested` or `chosen` before a priority. Tie risk to the proposal or patch.
+
+```markdown
+- **Work** `for=d1` Alex started on the shortcut branch from the tested baseline.
+- **Next action** `now` Reproduce the failure on the production build.
+```
+
+After work starts, bind `Work` to the effective selected decision. Give the owner, portable execution location and last actual action. Retire the handoff when it ends. A PR alone cannot release the owner.
+
+Keep the remaining instruction once in `Next action`. Replace or retire it on completion, cancellation or a change of plan. Use `after-merge` for a separate integration plan. Keep a pause and its resume condition with the decision. Report an unknown step as a gap. Keep routine suggestions separate from instructions.
+
+Add a `Delivery` with its role (`fix`, `alternative`, `reproduction` or `reference`), ownership (`ours`, `external` or `unknown`), link and scope. Keep the link across pushes. Preserve dated delivery evidence and its source.
+
+For `Archive`, give the original kind (`finding`, `improvement` or `exploration`), outcome (`resolved`, `unresolved`, `partial` or `unknown`), known `on` date and reason. On reopening, keep the former archive statement in history.
+
+### Append decisions and evidence
+
+Place decisions and checks in the body. Use local IDs with lowercase letters, digits and hyphens, starting with a letter. Record known dates as `YYYY-MM-DD`.
+
+```markdown
+## Shortcut repair
+
+- **Decision** `selected` `id=d1` `by=user` `on=2026-12-12` Repair the shortcut.
+  - **Case** `open` The focused composer opens the picker.
+- **Check** `patch` `for=d1` `on=2026-12-12` [Tested build](#tested-build)
+  - `passed` `covers=open`
+  - `failed` `tool=ui-typecheck` `errors=45`
+```
+
+Use the actual target link in place of the sample anchor. Record the decision owner and date when known. Use `selected`, `deferred`, `paused`, `resumed`, `rejected` or `stopped`. A replacement gets a new ID and `replaces=d1`. When one record has independent decisions, give each chain a distinct `scope`. Keep that scope on replacements. A rejected alternative cannot displace the chosen repair. Preserve earlier attempts. Define the complete agreed cases once under their decision. Keep tentative lists in prose.
+
+Append one `Check` per attempt. Use `baseline`, `patch`, `integrated` or `release`. Link the pinned target or a specific report entry. Include `for` for case coverage. A result starts with `passed`, `failed`, `blocked`, `skipped` or `untested`. Add either `covers` with comma-separated case IDs or `tool` with the diagnostic name. A precise report entry can supply a result once. For prose reports, keep the structured observation beside its link. No report is required.
+
+A failure count cannot settle review. When authorized evidence settles an exception, add a `Disposition` under that result. For example, `review=continue` needs a reason such as `pre-existing`, `by`, `on` and a comparison link. Use one of `review`, `merge`, `integration` or `release` with `continue` or `hold`. Leave an unresolved failure visible without a ruling. Preserve mandatory requirements. Reassess changes to the target, scope, evidence or policy. Never copy a sample judgment into a real account.
+
+Record a documented skill contribution once where the evidence lives. Include the method, result or interruption and any known version. A shared audit belongs in its report. Linking that report from several records supplies no invocation count. A skill name or installation alone proves no use.
+
+For the reference validator, pass `--pilot` once per selected path to `save`, `check` and `check --staged` in the trial copy. Preserve other records as read-only dependencies. Stop on an unresolved link outside the selection. A normal hook cannot infer a trial selection.
+
 ## Read project guidance
 
 Match the target repository to its project directory in the configured records store. When the task can use project history, read that directory's AGENTS.md if present. Continue without it when the file or store is absent. A read authorizes no creation or update. Keep the entire file outside independent work while historical hints are restricted.
@@ -28,7 +99,7 @@ When initialization is authorized, inspect both destination files first. Preserv
 
 ## Locate the project and record
 
-Use verified repository identity (including upstream and fork when relevant) or another unambiguous project identifier. A matching folder basename alone is insufficient. Different target repositories have separate project directories; branches and worktrees of one target retain that project identity, while independently targeted forks retain their own identity. Reuse the current layout. For a new project history use:
+[Resolve the format and project root](#select-the-record-format) first. Use verified repository identity (including upstream and fork when relevant) or another unambiguous project identifier. A matching folder basename alone is insufficient. Different target repositories have separate project directories; branches and worktrees of one target retain that project identity, while independently targeted forks retain their own identity. Reuse the current layout. For a new project history use:
 
 ```text
 <records-root>/
@@ -197,7 +268,7 @@ Follow transferred work to the surviving record. Recover the [agreed outcome and
 
 ## Save and commit a checkpoint
 
-Use this checkpoint for new captures, reusable usage coverage, changed assessments and implementation or delivery updates. For coverage-only checkpoints, batch observations and the coverage index are the substantive accounts; no problem record is required. One coordinator owns shared writes. While an independent history gate is closed, save a unique provisional batch and evidence without reading or merging result-bearing indexes; defer the index/navigation steps until the gate opens and report them as gate-pending. Complete these dependent operations in order; primary records can be saved as a batch.
+[Select the record format](#select-the-record-format) before writing. Use this checkpoint for new captures, reusable usage coverage, changed assessments and implementation or delivery updates. For coverage-only checkpoints, batch observations and the coverage index are the substantive accounts; no problem record is required. One coordinator owns shared writes. While an independent history gate is closed, save a unique provisional batch and evidence without reading or merging result-bearing indexes; defer the index/navigation steps until the gate opens and report them as gate-pending. Complete these dependent operations in order; primary records can be saved as a batch.
 
 1. Reread the affected primary records and indexes and reconcile concurrent edits. Identify the substantive update: new or corrected engineering evidence, changed judgments and their basis, user decisions about the engineering work, implementation or verification progress, delivery or resource state, and next actions. Apply [record eligibility](#establish-record-eligibility) to that update, including updates to an existing eligible record. Preserve content for its engineering role: a design draft can carry a decision, and a temporary command can be decisive replay evidence. Draft the update from those engineering contributions, with next actions naming the remaining engineering work or decision. Keep explanations of record curation in the checkpoint report. Correspondence wording follows an explicit document-saving request and its destination. When the account remains accurate and the turn adds no substantive change, leave it unchanged. Record corrections and required usage-coverage checkpoints still apply. Before the first write, retain a file inventory and the existing contents needed to distinguish this checkpoint from pre-existing changes, including untracked files. Proceed to saving when that baseline covers the affected records, indexes and evidence locations. Save the affected primary accounts or version-bound batch observations with their actual results, relevant decisions, next action and linked evidence. Keep superseded conclusions as dated history. Link supporting audit accounts to the current primary record while retaining their dated evidence. Preserve unrelated records and edits.
 2. Read the saved primary results or batch observations to update the affected project entries and coverage index under the [overview rules](#classify-work-and-maintain-the-overviews) and [coverage merge rules](coverage-records.md#merge-without-losing-history). Derive counts from problem identities. Compare the resulting project directory data—identity, overview link and aggregate counts—with the root entry, and apply that difference. Preserve still-correct purpose and reading guidance. Reconcile inherited item narratives into their primary accounts and project entries while restoring the root to directory data. An unchanged directory entry needs no rewritten assessment summary.

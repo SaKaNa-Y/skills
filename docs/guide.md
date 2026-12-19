@@ -12,7 +12,7 @@ Install from this GitHub repository:
 npx skills@latest add SaKaNa-Y/skills
 ```
 
-The interactive installer discovers the available skills and lets you choose which ones and which detected agents to use. Installation is project-scoped by default. Select `investigate-with-evidence` alongside `assess-findings`, `review-change`, `expand-the-frame` or `challenge-the-claim`. These skills use it for factual investigation. Select `assess-findings` and `investigate-with-evidence` alongside `just-use-it`, `yak-shaving-triage`, `explore-new-capabilities` or `implement-change` for shared assessment, investigation and record methods. Setup also uses these dependencies for working records. For ordinary change-risk review alone, install Setup with Investigate. These declared dependencies must be installed separately; the workflows do not install them at runtime.
+The interactive installer discovers the available skills and lets you choose which ones and which detected agents to use. Installation is project-scoped by default. Select `investigate-with-evidence` alongside `assess-findings`, `review-change`, `expand-the-frame` or `challenge-the-claim`. These skills use it for factual investigation. Select `assess-findings` and `investigate-with-evidence` alongside `just-use-it`, `yak-shaving-triage`, `explore-new-capabilities` or `implement-change` for shared assessment, investigation and record methods. Setup also uses these dependencies for records. For ordinary change-risk review alone, install Setup with Investigate. These declared dependencies must be installed separately; the workflows do not install them at runtime.
 
 Preview the available skills without installing anything:
 
@@ -53,7 +53,7 @@ You can invoke compatible skills together. Each remains responsible for its own 
 Invoke [`setup-sakana-skills`](../skills/setup-sakana-skills/SKILL.md) to configure a records destination, save and local-commit authority, project identity, canonical tracker and selected agent entrypoints. Settings resolve as **current explicit instruction > project override > global default**. Setup shows exact paths, text and effective values before applying configuration. Existing sufficient guidance works without setup.
 
 ```text
-$setup-sakana-skills Configure a global default for working records, then show any overrides this project needs. Include ordinary-chat guidance for checking existing work and recording PR results. Show the save and local-commit policy separately from tracker publication.
+$setup-sakana-skills Configure a global default for records, then show any overrides this project needs. Include ordinary-chat guidance for checking existing work and recording PR results. Show the save and local-commit policy separately from tracker publication.
 ```
 
 To apply review preferences to ordinary repairs, install `setup-sakana-skills` with `investigate-with-evidence`. For example:
@@ -96,7 +96,7 @@ $prune-the-tree Build this feature. Investigate factual questions, use safe loca
 
 **Use it when:** Starting implementation, debugging, refactoring, or a developer-tool audit where independent findings should be preserved without diverting the task. The model can select it, and you can still invoke it directly.
 
-**You get:** Silent scope checks, reused or automatically assigned finding assessments, and bounded read-only issue/PR reconciliation while the main task continues. Assess and search workers share evidence through the coordinator. Without workers, the main agent performs the methods at safe boundaries. Final reports separate the finding judgment, tracker disposition and supported next action; unassessed observations can be saved in authorized Working Records, while formal tracker mutations retain their separate approval.
+**You get:** Silent scope checks, reused or automatically assigned finding assessments, and bounded read-only issue/PR reconciliation while the main task continues. Assess and search workers share evidence through the coordinator. Without workers, the main agent performs the methods at safe boundaries. Final reports separate the finding judgment, tracker disposition and supported next action; unassessed observations can be saved in authorized Records, while formal tracker mutations retain their separate approval.
 
 **Boundary:** It delegates only decision-relevant investigation to Assess, preserves the active workflow and its source/tracker gates, and leaves repair and tracker writes to their authorization checkpoints. Urgent security or data-loss risks are surfaced immediately but still do not bypass reconciliation or write approval.
 
@@ -315,7 +315,7 @@ flowchart TD
 - **Fix a problem directly.** The agent follows the request and applicable project and personal instructions. A plain repair request does not activate Implement Change. The user can ask for local changes and verification.
 - **Start with evidence.** Just saves coverage even when it finds no problems. Yak handles separate findings. Explore investigates possible improvements. Assess can work from the evidence as it arrives or reassess existing records.
 - **Implement agreed work.** Explicitly select Implement Change and state the delivery endpoint. The default is an authorized Draft PR. Ask for local changes only when you want to inspect the result before a commit or push. It accepts a direct request or a selected finding. It uses Review Change when available and verifies the integrated behavior.
-- **Ask for review only.** Give Review Change a comparison point and the intended behavior. It returns supported findings and coverage limits to the requester. A prior assessment and a Working Record are optional.
+- **Ask for review only.** Give Review Change a comparison point and the intended behavior. It returns supported findings and coverage limits to the requester. A prior assessment and a record are optional.
 - **Prepare an issue or inspect prior work.** Select [Issue Writing](../skills/issue-writing/SKILL.md) to prepare a draft for you to submit. Select [Browse Records](../skills/browse-records/SKILL.md) to inspect recorded status and evidence. You can then decide whether to request a fresh assessment.
 
 ### Follow change risk from a proposal to a repair
@@ -324,9 +324,9 @@ Assess can rate the first concrete fix in an assessment. For a direct implementa
 
 For example, a proposed download retry might only touch temporary files. If the patch also deletes files from the installation directory, check whether a failed retry can leave the application unable to start. Implement uses that consequence to choose a recovery check. Review independently checks the actual patch. After a repair, repeat checks whose assumptions changed. Identify the revision and platform for any result you reuse.
 
-If a Working Record exists, keep the proposal, current patch rating and reason for a material change in the same primary record. The review report names the supported findings, change risk, evidence and gaps that affect the next authorized step. A missing platform check can leave a release decision open while a Draft PR gathers CI evidence.
+If a record exists, keep the proposal, current patch rating and reason for a material change in the same primary record. The review report names the supported findings, change risk, evidence and gaps that affect the next authorized step. A missing platform check can leave a release decision open while a Draft PR gathers CI evidence.
 
-For ordinary repairs, a user can put a pointer to the installed change-risk guide in their personal agent instructions. The user can specify when to use an independent AI reviewer and what to report. This route works without invoking Implement Change or creating a Working Record.
+For ordinary repairs, a user can put a pointer to the installed change-risk guide in their personal agent instructions. The user can specify when to use an independent AI reviewer and what to report. This route works without invoking Implement Change or creating a record.
 
 ### Find a problem through actual use
 
@@ -364,7 +364,7 @@ Assess can compare buffered observations without requiring a known root cause fo
 
 ### Implement selected work through a Draft PR
 
-Start with an agreed outcome, scope and acceptance conditions in a record, issue or direct request. If you use working records, reuse the configured directory or provide one when asked. [Setup](#configure-defaults-and-projects) is optional for reusable defaults. Directory selection does not grant commit or publication permission.
+Start with an agreed outcome, scope and acceptance conditions in a record, issue or direct request. If you use records, reuse the configured directory or provide one when asked. [Setup](#configure-defaults-and-projects) is optional for reusable defaults. Directory selection does not grant commit or publication permission.
 
 For basic implementation with inline review, install:
 
@@ -453,6 +453,12 @@ Add future combinations here with their intended outcome, division of responsibi
 - **Bounded exploration:** Broad research has an explicit stopping condition and returns control at a named checkpoint.
 - **No change is valid:** An audit may conclude that the current scope, tool, or approach is stronger than the alternatives.
 - **Approval remains explicit:** Installing, purchasing, publishing, mutating external systems, or performing irreversible work requires the authority already expected by the active task.
+
+## Records compatibility
+
+The [shared procedure](../skills/assess-findings/references/records.md#select-the-record-format) supports existing records and the Records v1 pilot. Use the [setup template](../skills/setup-sakana-skills/references/records.md) to point a client at its installed copy. Update references to both documents together. Existing collections keep their current format until an authorized migration.
+
+For v1, the root manifest is `records.json`. Each primary account stays in `record.md`. Browsing reads the saved account offline and leaves the source unchanged.
 
 ## Update Installed Skills
 

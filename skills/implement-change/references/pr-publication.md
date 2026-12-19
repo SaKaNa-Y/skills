@@ -75,6 +75,6 @@ the unchecked item and the remaining verification to the caller.
 
 After those checks succeed, remove only disposable copies created for this
 task. Retain originals, files needed for a pending handoff or retry, and any
-durable evidence required by the Working Record. For an authorized follow-up
+durable evidence required by the record. For an authorized follow-up
 that changes a claim, give the writer the new revision and evidence before
 updating the same PR.

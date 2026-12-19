@@ -46,7 +46,7 @@ Describe concrete user impact. Preserve isolated-environment scope and any known
 
 ## Preserve and refresh shared evidence
 
-When a record destination and save authority are configured, the coordinator saves the packet under the [working-record contract](../../assess-findings/references/working-records.md), reusing the same identity as Yak and Assess. Historical matching waits for the active gate: retain an unmatched observation until matching is eligible rather than reading old findings early or claiming uniqueness. Copy essential evidence before temporary resources are removed.
+When a record destination and save authority are configured, the coordinator saves the packet under the [records contract](../../assess-findings/references/records.md), reusing the same identity as Yak and Assess. Historical matching waits for the active gate: retain an unmatched observation until matching is eligible rather than reading old findings early or claiming uniqueness. Copy essential evidence before temporary resources are removed.
 
 If Assess returns a causal, blocking or masking relationship, retain its confidence and supporting evidence, revisit affected coverage above, and update the relevant executor through the coordinator. A relation alone does not merge findings or expand the authorized repair scope.
 

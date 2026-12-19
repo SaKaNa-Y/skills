@@ -1,6 +1,8 @@
-# Working record presentation
+# Record presentation
 
-Use these templates when creating or updating working-record navigation and current summaries. The [working-record contract](working-records.md) owns identity, evidence, lifecycle and checkpoint rules. Apply one template per directory role; retain historical evidence and test fixtures as evidence rather than rewriting them to match navigation.
+Use these templates when creating or updating record navigation and current summaries. The [records contract](records.md) owns identity, evidence, lifecycle and checkpoint rules. Apply one template per directory role; retain historical evidence and test fixtures as evidence rather than rewriting them to match navigation.
+
+For declared v1 data and selected pilot records, follow the [shared writing rules](records.md#write-a-records-v1-checkpoint). Project the recorded next step from the summary. Keep any suggestion separate. Preserve legacy summaries and overview conventions for other records.
 
 ## Root overview
 

@@ -2,7 +2,7 @@
 
 Use when configuring Evolve Skills. Setup owns the configuration; Evolve owns [retrieval and maintenance](../../evolve-skills/references/history-reuse.md). Setup can configure an existing installation without running that workflow.
 
-Inspect the selected client's effective user and project instructions. Reuse an existing evolution-specific setting, whether inline or reached through a pointer. Ordinary Working Records roots and commit authority remain separate.
+Inspect the selected client's effective user and project instructions. Reuse an existing evolution-specific setting, whether inline or reached through a pointer. Ordinary Records roots and commit authority remain separate.
 
 Resolve these values from current instructions, applicable project overrides, then global defaults:
 
@@ -19,7 +19,7 @@ Show the exact existing entrypoint, proposed text and effective values before wr
 When using Evolve Skills, use <central history root> for detailed evolution
 history, including when the working project is elsewhere. Read <archive policy>
 and <history README>. Record the project's identity as evidence provenance.
-Keep Working Records locations and commit authority separate. If this archive
+Keep Records locations and commit authority separate. If this archive
 is unavailable, report the limit and retain pending updates without creating
 a substitute archive in the working project.
 ```

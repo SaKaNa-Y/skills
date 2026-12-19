@@ -4,7 +4,7 @@ description: Experience a source-accessible library or developer tool through ou
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.16"
+  version: "2026.12.19"
 ---
 
 # Just Use It
@@ -30,15 +30,15 @@ identifiers, commands, original quotations, and historical evidence.
 
 ## 1. Frame and Isolate
 
-Query before selecting a usage route when history is open. During independent experience, keep both the graph and record text closed. Save provisional observations first. Once history opens, [match the observation](../assess-findings/references/working-records.md#match-an-observation-before-registration) before registration. Pass the receipt or the pending history gate to Yak and Assess. Follow the shared [relationship lookup, handoff and save rules](../assess-findings/references/working-records.md#use-the-relationship-map).
+Query before selecting a usage route when history is open. During independent experience, keep both the graph and record text closed. Save provisional observations first. Once history opens, [match the observation](../assess-findings/references/records.md#match-an-observation-before-registration) before registration. Pass the receipt or the pending history gate to Yak and Assess. Follow the shared [relationship lookup, handoff and save rules](../assess-findings/references/records.md#use-the-relationship-map).
 
 Identify the target, its intended user, its user-facing documentation, and the environment needed to exercise it. Infer these from the request and workspace; ask only when more than one materially different target remains.
 
 ### Establish the outcome scope
 
-At entry, resolve the configured records destination, save authority and target repository through the [record contract](../assess-findings/references/working-records.md). Read [coverage records](../assess-findings/references/coverage-records.md) before selecting routes or creating the batch. Reuse known settings; a missing destination or permission leaves persistence pending while independent usage can proceed.
+At entry, resolve the configured records destination, save authority and target repository through the [record contract](../assess-findings/references/records.md). Read [coverage records](../assess-findings/references/coverage-records.md) before selecting routes or creating the batch. Reuse known settings; a missing destination or permission leaves persistence pending while independent usage can proceed.
 
-For ordinary usage, read the matched [project guidance](../assess-findings/references/working-records.md#read-project-guidance) before choosing routes. For independent discovery, defer the whole file until the Audit Reconciliation Gate opens. Apply that limit to workers too.
+For ordinary usage, read the matched [project guidance](../assess-findings/references/records.md#read-project-guidance) before choosing routes. For independent discovery, defer the whole file until the Audit Reconciliation Gate opens. Apply that limit to workers too.
 
 Under the established history gates, read the project's coverage index and relevant batch evidence before choosing routes. Compare actual execution identity and prior depth to select new use, deeper coverage or affected revalidation. When old reports exist without an index, reconstruct only relevant historical coverage with its original identities and limits; this is record import, not fresh execution. For explicitly independent experience, defer result-bearing indexes as well as finding history, save provisional observations, and reconcile them after the gate opens.
 
@@ -50,7 +50,7 @@ A user-directed scope change retains earlier coverage and source/tracker exposur
 
 ### Establish the artifact and entry phase
 
-At entry or resumption, resolve the selected target through [evidence freshness and target selection](../assess-findings/references/working-records.md#qualify-evidence-on-entry). For an explicitly selected installed instance, release or artifact digest, establish that identity directly. For a source target, use its documented build rather than an unrelated installed release.
+At entry or resumption, resolve the selected target through [evidence freshness and target selection](../assess-findings/references/records.md#qualify-evidence-on-entry). For an explicitly selected installed instance, release or artifact digest, establish that identity directly. For a source target, use its documented build rather than an unrelated installed release.
 
 Before starting a slice, use launch and build metadata to establish which artifact will execute and its correspondence to the selected target. Include the delegated engine when it owns the outcome; a fresh wrapper alone is insufficient. Keep behavioral source closed under the current audit phase.
 

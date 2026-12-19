@@ -115,7 +115,7 @@ Before registration or the first recommendation, [check links and text](referenc
 3. **Resolve uncertainty.** For a plausible shared cause, ask what still fails when you bypass it. If the answer could change scope, ownership or grouping, use Investigate for the smallest distinguishing comparison. A shared file, symptom, combined fix or PR alone cannot establish identity. Keep an uncertain match provisional with its next check.
 4. **Record the scope.** Update the primary scope and acceptance checks. Link any causal, blocking or masking relationships. Notify affected owners when their scope changes. When planning delivery, explain which outcomes belong in each PR and why. Distinguish delivery from a mention.
 
-For example, adding a name to Zoom can leave Collapse unnamed. The shared toolbar requires every icon button to identify its action even when the tooltip replaces its title. Extend the first report and test both controls. A panel that opens correctly while the launcher image fails has met the panel access requirement. Track the image separately.
+In a fictional seed catalog, a filter must update both the list and the packet count. If the count stays wrong, extend the original report and test both results. Track a missing seed photo separately. The filter can work even when a photo fails to load.
 
 Finish when each observation has a supported identity or an unresolved match with a next check. Account for every lead that could change the decision with a result or a specific limitation. Distinguish screened candidates from verified links. An unrelated uncertainty leaves other recommendations ready.
 

@@ -52,8 +52,8 @@ subject with a lowercase imperative verb, omit the final period and aim for
 
 For a behavior change, name the observable result and the triggering action
 when it distinguishes this change. A fix that requires a larger refactor
-still takes `fix` when the fix is the main reason to merge it. For example:
-`fix(shortcuts): preserve other bindings when editing in settings`.
+still takes `fix` when the fix is the main reason to merge it. A fictional seed catalog uses
+`fix(catalog): keep packet weights when editing a seed name`.
 
 ## Description template
 
@@ -122,8 +122,8 @@ Evidence and rollback conditions in Door.
 Keep one bullet per comparison, with After on the continuation line under
 Before as shown in the template. Describe the operation, when or where the result
 was observed, and the actual result. Compare the same input and operation
-when possible. For example, state which shortcuts the test read back after
-saving. A passing assertion about saved data supports that behavior only.
+when possible. For example, state which packet weight the test read back after
+saving the new name. A passing assertion about saved data supports that behavior only.
 
 If only the new version was tested, identify the source of the old behavior
 and say that the baseline was not run. If the prior behavior has no verified

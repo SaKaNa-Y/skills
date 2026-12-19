@@ -6,7 +6,7 @@ Just Use It now makes target preparation the next task before starting the affec
 
 A blocker identifies the next required action and the evidence that prevents it. User restrictions and actual access denials remain boundaries. Explicitly selected releases still qualify through their own identities. The change adds no installation authority and requires no new tool.
 
-Validation used a fresh execution against Vite+ source. Starting from an offline failure on an uncached dependency, the agent fetched dependencies, completed new native/core/CLI builds, and exercised formatting and selective lint diagnostics. A separate controlled HTTP 403 case retained the source target as blocked while an explicitly selected release passed its own CLI checks.
+A source trial recovered from an uncached dependency. The agent fetched the dependency, built the target and exercised it. A controlled access denial kept the source target blocked even when a separate release passed its own checks.
 
 The real trial starts at the failed preparation transition. It is not a controlled comparison of overall reliability. Its initial preparation also had a pnpm storage-isolation deviation. A corrected child-install replay used a private store and preserved the sampled host-cache metadata and tested artifact hashes. The initial shared-cache footprint cannot be fully reconstructed without a pre-run baseline. Detailed execution evidence and exact reversal inputs remain in the local archive. Structural checks and a scoped forward/reverse patch check passed. Separate installed copies are unchanged.
 

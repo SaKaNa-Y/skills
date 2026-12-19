@@ -22,20 +22,20 @@ See the [history policy](../agents/evolution-history.md) for selection and reten
 
 - [Make It Land](skills/make-it-land/index.md): understanding before dependent design choices.
 
-- [Working record categories](discussions/047-vite-plus-record-organization/record.md): category selection, archive moves and submission relationships.
+- [Working record categories](discussions/047-record-categories/record.md): category selection, archive moves and submission relationships.
 
 - [Change risk and verification](discussions/049-risk-based-human-review/record.md) covers proposed repairs, independent review and evidence after a revision.
 
-- [Priority and change risk in project overviews](discussions/050-pr484-review-and-record-grades/record.md).
+- [Priority and change risk in project overviews](discussions/050-overview-ratings/record.md).
 
-- [Scope of a PR assessment](discussions/051-pr3378-assess-and-review/record.md).
+- [Scope of a PR assessment](discussions/051-assessment-scope/record.md).
 
 - [Tracing changed skill behavior](discussions/052-evolve-regression-history/record.md).
 
-- [Review findings and merge decisions](discussions/066-pr662-review-decisions/record.md).
+- [Review findings and merge decisions](discussions/066-review-decisions/record.md).
 
 - [Review Change](skills/review-change/index.md) covers scope decisions on a first review.
 
-- [End-to-end coverage and declared behavior](discussions/068-devtools-656-verification/record.md) covers decisions during implementation and review.
+- [End-to-end coverage and declared behavior](discussions/068-coverage-and-verification/record.md) covers decisions during implementation and review.
 
 - [One working record for the same outcome](discussions/074-working-record-problem-identity/record.md) explains when to extend a record, separate a follow-up and close the original.

@@ -4,4 +4,4 @@ Before grouping end-to-end tests, identify the project workflow worth protecting
 
 When a repair adds a declaration, identify who reads it and what they should observe. A table can sort rows correctly yet report the wrong direction to a screen reader. Review the evidence for each promised outcome. If a concrete failure could escape the submitted checks and affect the recommendation, inspect the distinguishing result or tell the coordinator what to check.
 
-Focused exercises covered production bundle startup, localized label wrapping, a sortable table and a nonmodal inspector. A replay of the original dialog patch missed background exposure with the first review draft. A fresh reviewer using the revised draft identified it as an open question. Each draft ran once. The exercises evaluated decisions on supplied cases. They did not measure changes in CI time or overall review quality.
+Focused exercises covered startup, layout and accessibility. In a replay, the first draft missed a possible gap in behavior. A fresh reviewer using the revised draft raised the question. Each draft ran once. The exercises did not measure CI time or overall review quality.

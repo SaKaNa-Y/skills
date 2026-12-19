@@ -37,7 +37,7 @@ After recovering the agreement, read the matched [project guidance](../assess-fi
 
 Before editing, apply [evidence freshness and target selection](../assess-findings/references/records.md#qualify-evidence-on-entry), including for direct repair requests without a record. For prior findings, restore the scenario, impact, acceptance, related evidence and uncertainty, rejected explanations and existing work. State which evidence remains usable, what needs refresh and what this repair will validate. Load related records by demonstrated relevance rather than copying the entire history.
 
-Before editing, use the proposed mechanism to identify affected behavior. If the repair adds a declaration that others rely on, identify who reads it and what they can expect to observe. Include that consequence in acceptance. For example, when a panel declares itself modal, check what assistive technology can reach outside it while it is open and what becomes available again on close.
+Before editing, use the proposed mechanism to identify affected behavior. If the repair adds a declaration that others rely on, identify who reads it and what they can expect to observe. Include that consequence in acceptance. In a fictional seed catalog, a filter button reports whether a filter is active. Check what a screen reader announces after the user applies and clears the filter.
 
 When changing a shared transformation, comparator, cache or derived state, trace how relevant inputs are created, transformed, updated and consumed again. Use those paths to identify preservation conditions and discriminating checks in the existing agreement. Stop at the paths needed to establish the change's impact; a local wording edit needs only proportionate inspection.
 

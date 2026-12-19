@@ -4,7 +4,7 @@ description: Draft or revise an English pull request title and description when 
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.12"
+  version: "2026.12.19"
 ---
 
 # Write PR

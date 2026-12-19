@@ -135,7 +135,7 @@
       "adoption": "applied",
       "validation": "supported",
       "limitations": [
-        "Bounded real Vite+ recovery and controlled access/release checks; no general reliability gain. Initial pnpm cache isolation deviated; corrected child-install replay preserved observed metadata and artifact hashes. Source only; exact reversal evidence retained privately."
+        "Bounded source recovery and controlled access/release checks; no general reliability gain. Initial pnpm cache isolation deviated; corrected child-install replay preserved observed metadata and artifact hashes. Source only; exact reversal evidence retained privately."
       ]
     },
     {
@@ -175,7 +175,7 @@
       ]
     },
     {
-      "path": "discussions/047-vite-plus-record-organization/record.md",
+      "path": "discussions/047-record-categories/record.md",
       "status": "completed",
       "adoption": "applied",
       "validation": "supported",
@@ -193,16 +193,16 @@
       ]
     },
     {
-      "path": "discussions/050-pr484-review-and-record-grades/record.md",
+      "path": "discussions/050-overview-ratings/record.md",
       "status": "completed",
       "adoption": "applied",
       "validation": "supported",
       "limitations": [
-        "The table trial used copies of project records. The two review cases do not establish a general detection rate. Exact recovery is held in the private archive."
+        "The table trial covered selected ratings. The two review cases do not establish a general detection rate. Exact recovery is held in the private archive."
       ]
     },
     {
-      "path": "discussions/051-pr3378-assess-and-review/record.md",
+      "path": "discussions/051-assessment-scope/record.md",
       "status": "completed",
       "adoption": "applied",
       "validation": "supported",
@@ -229,7 +229,7 @@
       ]
     },
     {
-      "path": "discussions/066-pr662-review-decisions/record.md",
+      "path": "discussions/066-review-decisions/record.md",
       "status": "completed",
       "adoption": "applied",
       "validation": "supported",
@@ -256,7 +256,7 @@
       ]
     },
     {
-      "path": "skills/review-change/023-pr520-scope-verdict/record.md",
+      "path": "skills/review-change/023-scope-verdict/record.md",
       "status": "completed",
       "adoption": "applied",
       "validation": "supported",
@@ -265,7 +265,7 @@
       ]
     },
     {
-      "path": "discussions/068-devtools-656-verification/record.md",
+      "path": "discussions/068-coverage-and-verification/record.md",
       "status": "completed",
       "adoption": "applied",
       "validation": "supported",

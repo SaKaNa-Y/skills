@@ -12,7 +12,7 @@ For eligible work, preserve existing authorized records and the consuming workfl
 
 ## Resolve the destination and authority
 
-Read applicable user and project agent instructions and their record-guidance pointers. Resolve each setting from the current explicit instruction, then project guidance, then global defaults. Reuse known values without asking again. Keep personal paths out of reusable skill instructions. Setup can configure these conventions but is not a prerequisite.
+Read applicable user and project agent instructions and their record-guidance pointers. Resolve each setting from the current explicit instruction, then project guidance, then global defaults. Reuse known values without asking again. Keep personal paths out of reusable skill instructions. Invent examples for public skills from scratch. Omit real records, evidence and migration counts from those examples. Setup can configure these conventions but is not a prerequisite.
 
 Require an exact user-selected records root before persistent capture. If none is known, ask once for the destination while continuing independent work. If it is inaccessible, retain the unsaved packet and report the exact limit; do not invent a replacement or claim it was saved. Creating a missing root requires authorization. Reading guidance need not read historical findings: respect the consuming task's source and history gates, including through indexes and delegated searches.
 
@@ -53,8 +53,8 @@ Replace placeholders with real values. Choose `confirmed`, `suspected`, `propose
 Update the assessment, priority and risk in place when they change. Preserve a material former judgment and its basis once in dated history. Use `suggested` or `chosen` before a priority. Tie risk to the proposal or patch.
 
 ```markdown
-- **Work** `for=d1` Alex started on the shortcut branch from the tested baseline.
-- **Next action** `now` Reproduce the failure on the production build.
+- **Work** `for=d1` Sam created branch `seed-sort` from the tested baseline in the fictional Seed Shelf app.
+- **Next action** `now` Test the sort order in the release build.
 ```
 
 After work starts, bind `Work` to the effective selected decision. Give the owner, portable execution location and last actual action. Retire the handoff when it ends. A PR alone cannot release the owner.
@@ -70,13 +70,13 @@ For `Archive`, give the original kind (`finding`, `improvement` or `exploration`
 Place decisions and checks in the body. Use local IDs with lowercase letters, digits and hyphens, starting with a letter. Record known dates as `YYYY-MM-DD`.
 
 ```markdown
-## Shortcut repair
+## Sort seed packets
 
-- **Decision** `selected` `id=d1` `by=user` `on=2026-12-12` Repair the shortcut.
-  - **Case** `open` The focused composer opens the picker.
-- **Check** `patch` `for=d1` `on=2026-12-12` [Tested build](#tested-build)
-  - `passed` `covers=open`
-  - `failed` `tool=ui-typecheck` `errors=45`
+- **Decision** `selected` `id=d1` `by=user` `on=2001-04-09` Sort seed packets by sowing month.
+  - **Case** `month` The list shows April before May.
+- **Check** `patch` `for=d1` `on=2001-04-10` [Tested build](#tested-build)
+  - `passed` `covers=month`
+  - `failed` `tool=label-lint` `errors=2`
 ```
 
 Use the actual target link in place of the sample anchor. Record the decision owner and date when known. Use `selected`, `deferred`, `paused`, `resumed`, `rejected` or `stopped`. A replacement gets a new ID and `replaces=d1`. When one record has independent decisions, give each chain a distinct `scope`. Keep that scope on replacements. A rejected alternative cannot displace the chosen repair. Preserve earlier attempts. Define the complete agreed cases once under their decision. Keep tentative lists in prose.

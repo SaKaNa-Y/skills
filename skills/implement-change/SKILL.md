@@ -4,7 +4,7 @@ description: Implement an agreed change from findings, a spec, tickets or a conc
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.19"
+  version: "2026.12.20"
 ---
 
 # Implement Change
@@ -118,6 +118,8 @@ rendered body against the handoff.
 Attach the PR to the current task when the host requires it. Never merge it as part of this skill.
 
 Report the actual patch's risk with its reason, the decisive checks and any gap that affects the requested endpoint. Reconcile differences from the initial estimate using evidence from the integrated change. For recorded work, include this judgment in the same writeback.
+
+For a v1 record, [append each verification attempt](../assess-findings/references/records.md#append-decisions-and-evidence) before saving. Keep the target, covered cases and unresolved failures with that attempt.
 
 Write the actual PR link, provenance, coverage, checked state/date, final-state verification evidence, changed relationships or affected conclusions, and remaining work to each affected existing record under its recording authority. Changes to a formal issue or spec follow that source's own authorization; a direct implementation request does not require creating a record. Update claims and next actions for each required case. Apply the [archive criteria](../assess-findings/references/records.md#archive-reopen-or-delete) before closing follow-up. Complete authorized record commits under the shared contract; code commits and record commits belong to their respective repositories. Keep publishing and local writeback as separate outcomes. A failed writeback does not undo a successful publish. When the external result is uncertain, use [external-action recovery](references/external-action-recovery.md) to reconcile it before retrying; retain the specific pending action and its evidence.
 

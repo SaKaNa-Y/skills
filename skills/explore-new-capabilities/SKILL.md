@@ -4,7 +4,7 @@ description: Discover and discuss new capabilities for a project, from several d
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.19"
+  version: "2026.12.20"
 ---
 
 # Explore New Capabilities

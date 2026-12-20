@@ -4,7 +4,7 @@ description: Browse working records, their recorded status, and the evidence beh
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.19"
+  version: "2026.12.20"
 ---
 
 # Browse Records
@@ -34,7 +34,9 @@ Read the applicable overview and compare its entries with the project record fil
 
 If the root has `records.json`, read its type, integer version, source ID and declared project IDs and paths. For `records` version 1, match the project identity and resolve its path inside the root. Identify a primary record by source ID and record UUID. If the declaration is invalid or unsupported, report the gap. Never guess a different source. Without a declaration, use v1 only for explicitly selected files in an isolated pilot. Keep the legacy view and wording everywhere else. Do not infer pilot membership from a label or heading.
 
-For v1, use `Current summary` for the assessment, handoff, delivery links and explicit plans. Resolve `replaces` before following a check's `for` and `covers` references. Report unknown or conflicting links. A result and its disposition apply only to their recorded target and action. A shared PR cannot transfer acceptance to another record.
+For v1, read `Current summary` for the assessment, options, handoff, deliveries and plans. Resolve `replaces` within each decision scope. Keep pending questions, recommendations and explicit limits separate. A paused delivery does not pause unrelated work.
+
+Read the event date from the level-two `YYYY-MM-DD` heading. `Undated` means unknown. Flag structured decisions outside those sections and exclude them from current decisions. For each `Check`, read the phase, optional `for` decision and optional pinned commit from the current level-three heading. A new heading at the same or higher level ends that context. Ignore examples and quotes. Count only the inline results under that attempt. Follow `covers` to the agreed cases of that decision. Keep `tool` diagnostics separate. A report, shared result or shared PR adds no case credit. A `Disposition` applies only to its result, stage and target. Report missing or conflicting references. An unpinned attempt cannot establish coverage on the current head.
 
 Show `Work` as last reported progress. Keep `Next action` instructions marked `now` separate from `after-merge` plans. Only a confirmed merge of the relevant delivery makes a retest due. If the delivery is ambiguous, report that gap. Preserve explicit holds. Show missing instructions as unknown. A routine suggestion to await review cannot fill the recorded next action column. Read only the saved evidence. Never run a validator, synchronize a PR or write a file while browsing.
 

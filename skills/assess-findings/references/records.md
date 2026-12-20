@@ -46,7 +46,7 @@ Use one `record.md` per independently resolvable outcome. Generate a lowercase U
 - **Assessment** `suspected` <Observed behavior, conditions and evidence>
 ```
 
-Replace placeholders with real values. Choose `confirmed`, `suspected`, `proposed`, `disproved` or `unknown`. Keep explanations, alternatives and limits in Markdown. Start each structured list item with its exact bold label. Examples, quotations and historical prose create no current facts.
+Replace placeholders with real values. Choose `confirmed`, `suspected`, `proposed`, `disproved` or `unknown`. Keep explanations, alternatives and limits in Markdown. Start each structured field with its exact bold label. Use one paragraph per summary field or decision. Options can use a nested list. Move superseded instructions into history. Examples, quotations and historical prose create no current facts.
 
 ### Edit the current summary
 
@@ -59,29 +59,55 @@ Update the assessment, priority and risk in place when they change. Preserve a m
 
 After work starts, bind `Work` to the effective selected decision. Give the owner, portable execution location and last actual action. Retire the handoff when it ends. A PR alone cannot release the owner.
 
-Keep the remaining instruction once in `Next action`. Replace or retire it on completion, cancellation or a change of plan. Use `after-merge` for a separate integration plan. Keep a pause and its resume condition with the decision. Report an unknown step as a gap. Keep routine suggestions separate from instructions.
+Use `Options` for actual alternatives in the summary. Add `recommend=no-change` to `Assessment` only for an explicit recommendation. Use `recommend-scope` to limit it to one scope. A recommendation leaves the decision open.
 
-Add a `Delivery` with its role (`fix`, `alternative`, `reproduction` or `reference`), ownership (`ours`, `external` or `unknown`), link and scope. Keep the link across pushes. Preserve dated delivery evidence and its source.
+Keep the remaining instruction once in `Next action`. Omit it when a pending decision or the review state supplies the whole next step. Replace or retire it on completion, cancellation or a change of plan. Use `after-merge` for a separate integration plan. Keep a pause and its resume condition with the decision. Report an unknown step as a gap. Keep routine suggestions separate from instructions.
+
+Add a `Delivery` with its role (`fix`, `alternative`, `reproduction` or `reference`), ownership (`ours`, `external` or `unknown`), link and scope. Put the target link first. Use separate items for different PRs. Keep the link across pushes. Preserve dated delivery evidence and its source.
 
 For `Archive`, give the original kind (`finding`, `improvement` or `exploration`), outcome (`resolved`, `unresolved`, `partial` or `unknown`), known `on` date and reason. On reopening, keep the former archive statement in history.
 
 ### Append decisions and evidence
 
-Place decisions and checks in the body. Use local IDs with lowercase letters, digits and hyphens, starting with a letter. Record known dates as `YYYY-MM-DD`.
+Keep the summary above the event history. Use a level-two heading for each actual decision or execution day. If the day is unknown, use `## Undated`. Never infer the day from a commit or a file time. A new level-two heading ends the date and the group.
+
+Give each decision a local ID. Start with a lowercase letter. Use lowercase letters, digits and hyphens. Record the decision owner when known. Use `pending` for an open question without cases. Other choices are `selected`, `deferred`, `paused`, `resumed`, `rejected` and `stopped`. A replacement gets a new ID and names its predecessor with `replaces`. Give independent decisions distinct `scope` values. Keep the same scope on replacements. A rejected alternative cannot displace the selected change.
+
+Define the complete agreed cases once under the decision. Keep tentative lists in prose. For a user limit, record a separate `paused` decision without cases. Use `scope=product-delivery` to keep changes local and uncommitted, `scope=product-commit` to withhold a commit or `scope=pr-changes` to protect a PR. For the last scope, link the same PR as its Delivery. A `resumed` decision replaces that hold without granting new authority.
+
+Start a level-three heading with the phase in a code span. Use `baseline`, `patch`, `integrated` or `release`. For case coverage, add `for=<decision-id>` in a second code span. If a verified GitHub commit identifies the build, link the exact commit once in that heading. Use the full SHA in the URL. Otherwise, omit the commit and link the specific evidence in each Check. A moving branch or an old report cannot establish current coverage. Start a new group when the phase, decision or target changes. A new level-three heading ends the previous group.
+
+Append one `Check` per attempt. Under each Check, write at least one inline result. Start with `passed`, `failed`, `blocked`, `skipped` or `untested`. Add either `covers` with comma-separated case IDs or `tool` with the diagnostic name. Keep earlier attempts when retesting. Save original reports as optional attachments. Where the repository reserves `raw/`, use `attachments/raw/` or the shared packet’s `raw/` directory. Link the relevant run, line range or entry. Never generate a second results file for Records or derive a missing result from an attachment.
+
+This fictional example works without a report. Replace its identifiers and observations before use.
 
 ```markdown
-## Sort seed packets
+# Seed packets appear in the wrong order
 
-- **Decision** `selected` `id=d1` `by=user` `on=2001-04-09` Sort seed packets by sowing month.
+## Current summary
+
+- **ID** `3ad6c55f-9e72-4caf-81fb-11d14ec1115c`
+- **Assessment** `confirmed` The calendar lists May before April.
+
+## 2001-04-09
+
+- **Decision** `selected` `id=d1` `by=user` Sort seed packets by sowing month.
   - **Case** `month` The list shows April before May.
-- **Check** `patch` `for=d1` `on=2001-04-10` [Tested build](#tested-build)
+
+## 2001-04-10
+
+### `patch` `for=d1`
+
+- **Check** [Local preview](#preview)
   - `passed` `covers=month`
   - `failed` `tool=label-lint` `errors=2`
+
+## Preview
+
+The offline calendar showed April first. Two packet labels lacked a unit.
 ```
 
-Use the actual target link in place of the sample anchor. Record the decision owner and date when known. Use `selected`, `deferred`, `paused`, `resumed`, `rejected` or `stopped`. A replacement gets a new ID and `replaces=d1`. When one record has independent decisions, give each chain a distinct `scope`. Keep that scope on replacements. A rejected alternative cannot displace the chosen repair. Preserve earlier attempts. Define the complete agreed cases once under their decision. Keep tentative lists in prose.
-
-Append one `Check` per attempt. Use `baseline`, `patch`, `integrated` or `release`. Link the pinned target or a specific report entry. Include `for` for case coverage. A result starts with `passed`, `failed`, `blocked`, `skipped` or `untested`. Add either `covers` with comma-separated case IDs or `tool` with the diagnostic name. A precise report entry can supply a result once. For prose reports, keep the structured observation beside its link. No report is required.
+For a shared diagnostic from the same execution, keep the result under one Check. Add `share=<name>` to its `tool` row. In another record in that project, use a top-level `Shared result` item with the name in a code span. Add `for` only for a decision in the receiving record. A reference supplies context only. Never transfer case coverage or authorization. Similar dates, counts or tool names alone cannot establish a shared execution.
 
 A failure count cannot settle review. When authorized evidence settles an exception, add a `Disposition` under that result. For example, `review=continue` needs a reason such as `pre-existing`, `by`, `on` and a comparison link. Use one of `review`, `merge`, `integration` or `release` with `continue` or `hold`. Leave an unresolved failure visible without a ruling. Preserve mandatory requirements. Reassess changes to the target, scope, evidence or policy. Never copy a sample judgment into a real account.
 
@@ -245,7 +271,7 @@ Before cleaning owned temporary files, retain replayable inputs, conditions, dec
 
 When resuming a relevant record, recommending new implementation or updating delivery, check known PR links against current remote state when access is permitted. If links are missing, perform a bounded search using verified project identity, issue references, distinctive behavior and known branches/commits or configured author identity. Inspect plausible matches for actual scope. Reuse fresh evidence from the current task instead of repeating searches.
 
-Distinguish our linked implementation from third-party prior work. Authorship alone does not establish that a PR implements this record; a related third-party fix can resolve the behavior without becoming our contribution. Store the link, provenance, draft/open/merged/closed state, check date and coverage. An issue closure, PR merge and verified user outcome are different facts. Report no match only within the checked scope; unavailable access leaves status unknown or last-known, never permanently 'not submitted'.
+Distinguish our linked implementation from third-party prior work. Authorship alone does not establish that a PR implements this record; a related third-party fix can resolve the behavior without becoming our contribution. Keep the link, role and coverage. For v1, use a fresh provider observation or an authorized dated snapshot for remote state. Keep dated evidence distinct from live status. Follow the existing recording policy for legacy sources. An issue closure, PR merge and verified user outcome are different facts. Report no match only within the checked scope; unavailable access leaves status unknown or last-known, never permanently 'not submitted'.
 
 Completion writeback and ordinary agent-entrypoint guidance reduce missing links; neither guarantees that every unrelated chat updates them. Reconcile on next access. This contract creates no background monitor.
 

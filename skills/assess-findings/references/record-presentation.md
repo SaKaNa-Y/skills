@@ -1,10 +1,8 @@
 # Record presentation
 
-Use these templates when creating or updating record navigation and current summaries. The [records contract](records.md) owns identity, evidence, lifecycle and checkpoint rules. Apply one template per directory role; retain historical evidence and test fixtures as evidence rather than rewriting them to match navigation.
+Use the [field reference](record-fields.md) for primary records. Use the [checkpoint procedure](records.md#save-and-commit-a-checkpoint) to save them. Where the repository generates overviews, change their sources and inspect the result. The layouts below guide manually maintained views.
 
-For declared v1 data and selected pilot records, follow the [shared writing rules](records.md#write-a-records-v1-checkpoint). Project the recorded next step from the summary. Keep any suggestion separate. Preserve legacy summaries and overview conventions for other records.
-
-If the repository generates overviews, edit the primary record and the relevant `README.md.in` for authored notes. Run the documented save command. Inspect the generated rows and counts. Apply the layouts below to manually maintained views.
+Keep recorded instructions separate from suggestions. Missing information stays unknown or unrecorded. Preserve explicit history links and original evidence. Never fill an empty cell with a generic link to a previous account.
 
 ## Root overview
 
@@ -12,7 +10,7 @@ Keep the repository purpose, reading instructions and a Projects table:
 
 `Project | Findings | Improvements | Explorations | Archived records`
 
-Link each project name to its README. Each category column counts its active items, including deferred work. Archived records count all archived items. Count each indexed identity once. In a legacy store with several items in one file, use their individual entries. Keep item-level conclusions in the project overview and primary record.
+Link each project name to its README. Each category column counts its active items, including deferred work. Archived records count all archived items. Count each indexed identity once. Keep item-level conclusions in the project overview and primary record.
 
 ## Project overview
 
@@ -36,9 +34,9 @@ Archived records use:
 
 `Item | Type | Outcome and reason | Related delivery`
 
-Link each Item to the current summary of its independent primary record. Type is the item’s category at archival. State whether the accepted problem or outcome is resolved and why the item was archived in Outcome and reason. Use a concrete explanation such as `Resolved: first migration preserves workspace membership; applicable verification covers the accepted scope.` or `Not implemented: user chose the existing manual workflow.` A bare `Archived`, `Done` or `See record` leaves the reason missing. Keep detailed dates, acceptance evidence, limitations and reopening conditions in the primary record.
+Link each Item to the current summary of its independent primary record. Type is the item’s category at archival. State whether the accepted problem or outcome is resolved and why the item was archived in Outcome and reason. For example, `Both ordering cases passed on the integrated calendar.` or `The owner chose to keep the manual workflow.` A bare `Archived`, `Done` or `See record` leaves the reason missing. Keep detailed dates, acceptance evidence, limitations and reopening conditions in the primary record.
 
-Coverage and supporting material links the existing usage and exploration indexes. Link a support packet here only when it supplies a distinct navigation need. Primary records and coverage indexes own their detailed evidence links. Keep batch narratives, assessment history and repeated aggregate counts out of the project introduction. A coverage index is optional when no coverage account exists. The project README owns the item inventory.
+Coverage and supporting material links the existing usage and exploration indexes. Link the evidence directory when present. Primary records and coverage indexes own their detailed evidence links. Keep batch narratives, assessment history and repeated aggregate counts out of the project introduction. A coverage index is optional when no coverage account exists. The project README owns the item inventory.
 
 ## Delivery notation
 
@@ -48,7 +46,7 @@ For work without a PR, state the actual route: a linked commit, local implementa
 
 ## Current summary
 
-Keep one top-level Current summary for the single problem or opportunity in each primary record. Include the next action and applicable evidence links. For multiple cases, name the common outcome and what remains for each case. Preserve former identifiers as search terms. Use one project row and state the remaining gap even when some cases passed.
+Keep one top-level Current summary for the single problem or opportunity in each primary record. Include any recorded next action and applicable evidence links. For multiple cases, name the common outcome and what remains for each case. Preserve former identifiers as search terms. Use one project row and state the remaining gap even when some cases passed.
 
 For each archived item, explain:
 

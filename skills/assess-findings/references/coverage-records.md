@@ -83,7 +83,7 @@ Initialize the active batch after target/scope selection; save each completed gr
 
 Once the history gate permits index reconciliation, verify the saved checkpoint from the reader's entrypoint:
 
-1. Open the project README. Put its coverage entry beside equivalent project-navigation links, then follow README → coverage index → batch evidence.
+1. Follow the project README → coverage index → batch evidence. Verify generated navigation after saving. Add missing entries directly only in manually maintained views.
 2. Match every outcome or mode in the current batch, including partial and blocked work, to an independently readable index entry. Check its result and execution identity against the saved trace using the [identity and minimum content](#identity-and-minimum-content) contract. Confirm that the entry distinguishes actual execution, applicability and remaining work. Compact groups pass only when each boundary remains distinguishable.
 3. Follow the retained historical batch links and check that the merge preserved unaffected modes and their original observations. Known older batches may remain dated navigation links; import only the history relevant to the current selection.
 

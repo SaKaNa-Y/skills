@@ -409,12 +409,20 @@ One bounded investigation of selected scenarios, retaining its selection rationa
 _Avoid_: Opportunity record, full-project audit, quota of ideas
 
 **Records**:
-A collection of primary records and their supporting evidence. A declared collection uses `records.json` to identify the source, format version and project directories. A legacy collection keeps its existing layout.
+A collection of **Working Records** and their supporting evidence. Each collection has a stable identity, a declared format version and a list of projects.
 _Avoid_: Issue tracker, skill evolution archive
 
 **Working Record**:
 A persistent account of a concrete engineering problem or improvement, including a Feature Opportunity, its evidence, assessment, user decisions and related implementation and verification work. One current primary record follows each problem or opportunity across discovery methods and work stages; supporting audit records retain separate evidence and refer to that account for current decisions. It may preserve an unconfirmed observation and is distinct from general research notes, a published tracker issue or an accepted specification.
 _Avoid_: Confirmed bug, canonical issue, implementation authorization
+
+**Record Checkpoint**:
+A coherent update to a **Working Record** or a coverage account, its evidence and the affected overviews. Saving the update and committing it require separate authority.
+_Avoid_: Capture Checkpoint, automatic commit
+
+**Check**:
+One attempt to assess behavior or a project requirement on a specific target. A **Working Record** can retain several attempts with different results.
+_Avoid_: Acceptance condition, permission to proceed
 
 **Browse Records**:
 The Explicit-only Skill that presents a read-only view of current Working Records, preserving their Problem Identities, assessments, handling decisions, uncertainty and source links. It supports scoped browsing and detail without reassessing the recorded problem or changing its account.

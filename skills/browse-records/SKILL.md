@@ -24,17 +24,17 @@ identifiers, commands, original quotations, and historical evidence.
 
 ## Resolve the view
 
-Use the current explicit instruction, applicable project guidance, then global configuration to locate the records root. Reuse a known location. Follow a configured migration map to current records; retained historical stores are supporting history. Resolve the project by repository identity or another unambiguous identifier, rather than its folder name alone. If the root is unknown or inaccessible, state that limit and ask for the missing location or access; do not create a replacement store.
+Respect the active workflow's history gate. With history closed, defer all record reads and report that limit. Otherwise use the current explicit instruction, applicable project guidance, then global configuration to locate the records root. Reuse a known location. If unknown or inaccessible, identify the missing location or access. Do not create a store.
+
+Read `records.json` first. Require `type` equal to `records`, integer `schemaVersion` equal to 1, a stable nonempty source `id` and a `projects` array. Require unique nonempty project IDs and distinct relative directory paths inside the root. Reject duplicate keys, overlapping directories, redirects, empty components, `.`, `..`, `#` and backslashes. If the declaration is missing, invalid or unsupported, report the path and cause and stop the view. Never infer a collection from filenames. Match the project by repository identity or another unambiguous ID. A missing project stays unregistered.
 
 Default to the current or clearly identified project. When no project is identified, show the root's project directory and recorded summaries instead of expanding every project. Within a project, show active Findings, Improvements and Explorations separately, with archived counts and a link to archived records. Honor explicit category, item, group and lifecycle scope; “only Improvements” selects the recorded Improvements. Keep lifecycle scope separate: a category or keyword filter retains the active-only default unless the user asks to include archived items. On follow-up, retain applicable scope and replace only the dimensions the user changes; an explicit whole-group request selects its recorded members.
 
-Read the applicable overview and compare its entries with the project record files. Follow primary-record sections for the requested items, displayed status and relevant filter fields. Inspect enough of unindexed candidate records to distinguish an omitted identity from supporting material. Evidence files and audit reports are not automatically additional items. Read lengthy evidence and history only when requested or needed to explain a material conflict.
+Count only `<declared-project>/<findings|improvements|explorations|archive>/<item>/record.md` as primaries. Evidence and attachments can contain complete snapshots. Never open absolute paths found in old material. Read the applicable overview and compare its entries with the project record files. Follow primary-record sections for the requested items, displayed status and relevant filter fields. Inspect enough of unindexed candidate records to distinguish an omitted identity from supporting material. Evidence files and audit reports are not automatically additional items. Read lengthy evidence and history only when requested or needed to explain a material conflict.
 
-## Read the selected format
+## Read Records v1
 
-If the root has `records.json`, read its type, integer version, source ID and declared project IDs and paths. For `records` version 1, match the project identity and resolve its path inside the root. Identify a primary record by source ID and record UUID. If the declaration is invalid or unsupported, report the gap. Never guess a different source. Without a declaration, use v1 only for explicitly selected files in an isolated pilot. Keep the legacy view and wording everywhere else. Do not infer pilot membership from a label or heading.
-
-For v1, read `Current summary` for the assessment, options, handoff, deliveries and plans. Resolve `replaces` within each decision scope. Keep pending questions, recommendations and explicit limits separate. A paused delivery does not pause unrelated work.
+Identify each primary by source ID and lowercase record UUID. Flag missing or duplicate IDs, missing summaries and malformed fields. Qualify affected totals. Read `Current summary` for the assessment, options, handoff, deliveries and plans. Resolve `replaces` within each decision scope. Keep pending questions, recommendations and explicit limits separate. A paused delivery leaves unrelated work unchanged. Defaults and earlier accounts cannot fill a missing current field. Follow explicit historical citations when needed.
 
 Read the event date from the level-two `YYYY-MM-DD` heading. `Undated` means unknown. Flag structured decisions outside those sections and exclude them from current decisions. For each `Check`, read the phase, optional `for` decision and optional pinned commit from the current level-three heading. A new heading at the same or higher level ends that context. Ignore examples and quotes. Count only the inline results under that attempt. Follow `covers` to the agreed cases of that decision. Keep `tool` diagnostics separate. A report, shared result or shared PR adds no case credit. A `Disposition` applies only to its result, stage and target. Report missing or conflicting references. An unpinned attempt cannot establish coverage on the current head.
 
@@ -42,11 +42,11 @@ Show `Work` as last reported progress. Keep `Next action` instructions marked `n
 
 ## Preserve record meaning
 
-A Problem Identity is the recorded problem or opportunity and its acceptance boundary. One file may contain several identities; several files, locations or PRs may concern one identity. Follow former identifiers to the surviving record and count it once. Show its recorded cases and any unmet conditions. A shared PR alone does not combine independent outcomes. Use established links and recorded relationships; show ambiguous identity or a broken primary link as a limitation instead of silently merging or dropping it.
+A Problem Identity is the recorded problem or opportunity and its acceptance boundary. One primary follows each independent outcome. Multiple cases, evidence files, locations or PRs can concern that outcome. Follow former identifiers to the surviving record and count it once. Show its recorded cases and any unmet conditions. A shared PR alone does not combine independent outcomes. Use established links and recorded relationships; show ambiguous identity or a broken primary link as a limitation instead of silently merging or dropping it.
 
 Keep these dimensions separate:
 
-- **Category:** Read the category from the current record and its project entry. If they disagree, report the conflict. For older stores, follow any migration map and preserve the categories recorded there.
+- **Category:** Read the category from the current record and its project entry. If they disagree, report the conflict. For a former path, follow the recorded mapping to the surviving primary.
 - **Assessment:** the recorded judgment, confidence, rationale and suggested priority where present.
 - **Handling and lifecycle:** decisions, selection, deferral, implementation, verification, delivery and active/archived status. An assessed item may still await selection; deferred does not mean archived, and a shared PR does not give every member the same outcome.
 

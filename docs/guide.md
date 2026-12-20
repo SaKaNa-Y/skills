@@ -410,7 +410,7 @@ A checkpoint retains the last completed action, evidence, pending work and resou
 | Archived | No current action is needed; retain the reason, evidence and links, and reopen when warranted |
 | Delete | An explicit removal operation, not the automatic result of merging a PR |
 
-A merged partial fix leaves remaining work active. A declined idea can be archived without being called implemented. PR state, record lifecycle and verified behavior remain separate. Load the active index by default and relevant archived bodies on demand. Reuse existing layouts without automatic migration.
+A merged partial fix leaves remaining work active. A declined idea can be archived without being called implemented. PR state, record lifecycle and verified behavior remain separate. Load the active index by default and relevant archived bodies on demand.
 
 ### Use specialist workers without a fixed team
 
@@ -456,9 +456,9 @@ Add future combinations here with their intended outcome, division of responsibi
 
 ## Records compatibility
 
-The [shared procedure](../skills/assess-findings/references/records.md#select-the-record-format) supports existing records and the Records v1 pilot. Use the [setup template](../skills/setup-sakana-skills/references/records.md) to point a client at its installed copy. Update references to both documents together. Existing collections keep their current format until an authorized migration.
+The [shared procedure](../skills/assess-findings/references/records.md#check-the-collection) requires Records v1. The root `records.json` identifies the collection and its projects. Each independent outcome has a [primary record](../skills/assess-findings/references/record-fields.md) in `record.md`. Browsing reads the saved account offline. A missing or invalid declaration stops record access.
 
-For v1, the root manifest is `records.json`. Each primary account stays in `record.md`. Browsing reads the saved account offline and leaves the source unchanged.
+Use the [setup guidance](../skills/setup-sakana-skills/references/records.md) to point a client at its installed copy. An authorized writer registers a new project with its first eligible record or coverage. The [checkpoint procedure](../skills/assess-findings/references/records.md#save-and-commit-a-checkpoint) uses trusted repository tools where available. Required checks must pass. Collections without automated checks use manual verification. No desktop reader is required.
 
 ## Update Installed Skills
 

@@ -157,7 +157,7 @@ Proceed when the recommendation follows from the assessed goal and evidence, wit
 
 Reconcile outcomes against the original questions and current worklist: evidence-supported judgments, judgments bounded by genuine limitations, and work interrupted before its checks. For repair scope or grouping, include the [affected-scope check](#establish-the-affected-scope). Worker agreement and a full set of status labels do not establish completion.
 
-When persistent capture applies, [select the record format](references/records.md#select-the-record-format). The coordinator carries these outcomes through the [save checkpoint](references/records.md#save-and-commit-a-checkpoint): primary assessments first, affected overview fields from those saved assessments, then coverage of the actual changed files. Preserve decisive evidence, relationships, accepted goal and scope, acceptance conditions, user decisions and next action; link existing discussion or specs. Readiness to discuss a finding and readiness to implement it remain separate.
+For persistent capture, the coordinator [checks the collection](references/records.md#check-the-collection) and follows the [save checkpoint](references/records.md#save-and-commit-a-checkpoint). Preserve decisive evidence, relationships, accepted goal and scope, acceptance conditions, user decisions and next action; link existing discussion or specs. Readiness to discuss a finding and readiness to implement it remain separate.
 
 In the primary record, group material options by the question they answer. Keep each reason beside the recommendation or owner decision it explains. Mark choices still open and apply the [handoff check](references/records.md#check-handoff-quality).
 

@@ -3,7 +3,7 @@ name: review-change
 description: Review a PR, branch, commit range or working-tree change against project standards and its intended requirements. Use for code review, review since a fixed point, or the review stage of implementation. Use the requested or established conversation language from the first progress message.
 metadata:
   author: sakana
-  version: "2026.12.14"
+  version: "2026.12.20"
 ---
 
 # Review Change
@@ -20,7 +20,7 @@ A skill mention and a PR link carry no language request. Use the conversation la
 
 ## 1. Identify the change
 
-Once the target repository is known, the coordinator reads its project AGENTS.md in the configured records store, when available, and uses relevant experience to choose checks.
+When history permits, the coordinator checks the configured Records v1 `records.json` and matches the target by repository identity to its declared path inside the root. Use the project AGENTS.md there to choose checks. If the declaration or match fails, report that limit and continue the review with other available sources.
 
 Recover the requested target and comparison point from the user, active task and repository state. Resolve refs and inspect the worktree before selecting a diff. Ask only when a remaining ambiguity would change what gets reviewed.
 
@@ -45,7 +45,7 @@ Read relevant repository guidance, including `CONTRIBUTING.md`, `CODING_STANDARD
 For Spec, start with the user's agreement, specifications and project documentation. Check both sources for related work:
 
 - **Project tracker:** Use the configured tracker access method to find relevant issues and PRs in the target repository.
-- **Working records:** Look for the project's primary records that cover the change.
+- **Working records:** Within the permitted project, check active and archived primaries that cover the change. Respect the [reviewer input rules](#3-examine-and-verify-findings).
 
 In each source, start with direct links or the repository and issue or PR number. If they leave the match unresolved, search by the affected behavior and its trigger. Confirm a match by comparing the scenario, expected outcome and acceptance scope. Resolve conflicting accounts when they affect a judgment. Derive expectations from the agreement and sources. Check implementation claims against the patch.
 

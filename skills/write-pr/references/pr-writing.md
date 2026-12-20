@@ -21,8 +21,12 @@ claims they affect. Keep this title style and body template.
    change under review. Trace entry points and callers as far as each claim
    about their behavior requires.
 2. Recover the actual use case, problem, acceptance conditions and relevant
-   issue scope. Use the agreement, issue and applicable Working Records. If
-   essential author intent is still unknown after checking these sources, ask
+   issue scope. Use the agreement, issue and applicable Working Records.
+   For direct record access, respect the history gate and require a valid
+   Records v1 `records.json` with a unique project match inside the root.
+   If access or identity is unresolved, report that limit to the caller
+   and use the available handoff and other evidence.
+   If essential author intent is still unknown after checking these sources, ask
    a focused question before finalizing. Never infer personal experience.
 3. Match each material claim to the code or observation that supports it.
    Keep required failure conditions separate from optional triggers. Describe

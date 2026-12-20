@@ -25,7 +25,7 @@ identifiers, commands, original quotations, and historical evidence.
 
 ## Establish the question
 
-For a question that uses Records, query before choosing the discriminating evidence. Return the receipt and observations to the requesting workflow. Ordinary questions without records keep their existing scope. Follow the shared [relationship lookup, handoff and save rules](../assess-findings/references/records.md#use-the-relationship-map).
+For a question that uses Records, respect the history gate. Once it opens, [check the collection](../assess-findings/references/records.md#check-the-collection) and query before choosing the discriminating evidence. Return the receipt and observations to the requesting workflow. Ordinary questions without records keep their existing scope. Follow the shared [relationship lookup, handoff and save rules](../assess-findings/references/records.md#use-the-relationship-map).
 
 For a project-specific investigation, when project experience could change the evidence or experiment, match the repository identity to its directory in the configured records store. Read its AGENTS.md if present and history access permits. Check applicable upstream instructions in the current checkout. Continue without a lookup when no store is configured. General fact checks need no records lookup.
 

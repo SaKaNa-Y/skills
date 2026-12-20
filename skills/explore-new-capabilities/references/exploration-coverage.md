@@ -18,19 +18,18 @@ Progress describes the investigation: pending, active, completed or blocked. Jud
 
 ## Locate and recover records
 
-Within the configured project directory, reuse established exploration paths. For a new layout use:
+Within the declared project directory, follow the [record layout](../../assess-findings/references/records.md#locate-the-project-and-record). Reuse the existing primary and evidence paths when resuming work.
 
 ```text
 README.md
 exploration-coverage.md
-<date>-<topic>-exploration.md
-evidence/<batch>/
-<existing-opportunity>.md
+evidence/<batch>/report.md
+explorations/<number>-<short-name>/record.md
 ```
 
-Link exploration coverage from the project README beside usage coverage. Keep its index and batches independent of Just's `coverage.md` and usage audits. Both can link the same evidence. Exploration batches and coverage entries do not increase item counts; those counts follow primary problem and opportunity identities.
+Verify that the project README links exploration coverage alongside any usage coverage. Edit the README only for manually maintained views. Keep its index and batches independent of Just's `coverage.md` and usage audits. Both can link the same evidence. Exploration batches and coverage entries do not increase item counts; those counts follow primary problem and opportunity identities.
 
-Read the index and relevant batch evidence before choosing routes. Compare the actual scenario, constraints, inspected capabilities and relevant prior work with the current task. Retain dated judgments when their conditions remain useful. Reopen only the affected part when new evidence or changed conditions can alter the decision. A new source revision alone supplies neither a reason to repeat everything nor proof that old conclusions still apply.
+When history permits, read the index and relevant batch evidence before choosing routes. Compare the actual scenario, constraints, inspected capabilities and relevant prior work with the current task. Retain dated judgments when their conditions remain useful. Reopen only the affected part when new evidence or changed conditions can alter the decision. A new source revision alone supplies neither a reason to repeat everything nor proof that old conclusions still apply.
 
 When older opportunity records or reports exist without an exploration index, import only coverage useful for the current selection. Preserve original dates, versions, limits and decisions, and identify the import as historical organization. An unknown field stays unknown. Creating navigation is not fresh exploration or permission to reopen deferred work.
 

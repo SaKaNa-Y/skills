@@ -34,6 +34,10 @@ Count only `<declared-project>/<findings|improvements|explorations|archive>/<ite
 
 ## Read Records v1
 
+Read summary fields, `Decision`, `Check` and `Shared result` only from top-level list items. Require the exact bold label first. Read only the consecutive code spans after it as values and attributes. Follow cases under decisions, results under checks and dispositions under results. A result starts with its status in a code span.
+
+Treat ordinary paragraphs, quotes and examples as prose. If an apparent current field occurs only in prose, flag the gap and link the original text. Surface any apparent action limit even when its scope cannot be resolved.
+
 Identify each primary by source ID and lowercase record UUID. Flag missing or duplicate IDs, missing summaries and malformed fields. Qualify affected totals. Read `Current summary` for the assessment, options, handoff, deliveries and plans. Resolve `replaces` within each decision scope. Keep pending questions, recommendations and explicit limits separate. A paused delivery leaves unrelated work unchanged. Defaults and earlier accounts cannot fill a missing current field. Follow explicit historical citations when needed.
 
 Read the event date from the level-two `YYYY-MM-DD` heading. `Undated` means unknown. Flag structured decisions outside those sections and exclude them from current decisions. For each `Check`, read the phase, optional `for` decision and optional pinned commit from the current level-three heading. A new heading at the same or higher level ends that context. Ignore examples and quotes. Count only the inline results under that attempt. Follow `covers` to the agreed cases of that decision. Keep `tool` diagnostics separate. A report, shared result or shared PR adds no case credit. A `Disposition` applies only to its result, stage and target. Report missing or conflicting references. An unpinned attempt cannot establish coverage on the current head.

@@ -8,7 +8,15 @@ Use one `record.md` per independently resolvable outcome. Generate a lowercase U
 
 Start with one level-one title, then `## Current summary` with `ID` and `Assessment`. The [worked example](#seed-shelf-example) shows a complete active record. Use new IDs and actual evidence when writing.
 
-Choose `confirmed`, `suspected`, `proposed`, `disproved` or `unknown`. Keep explanations, alternatives and limits in Markdown. Start each structured field with its exact bold label. Use one paragraph per summary field or decision. Options can use a nested list. Move superseded instructions into history. Examples, quotations and historical prose create no current facts.
+Choose `confirmed`, `suspected`, `proposed`, `disproved` or `unknown` for the assessment. Move superseded instructions into history.
+
+## Write structured fields
+
+Start each summary field, `Decision`, `Check` and `Shared result` in a top-level Markdown list item. Put the exact bold label first. Put the values and attributes in consecutive code spans immediately after the label. The first link or prose ends that sequence. Keep each summary field or decision in one paragraph.
+
+Nest cases under their decision, results under their check and dispositions under their result. Start a result item with its status in a code span. Options can contain a nested list. Ordinary paragraphs, quotations, fenced examples and historical prose supply no structured fields.
+
+Before saving, read each changed item as the reader will. Compare the recognized fields, scopes and effective decisions with the intended update. For example, the [pause](#append-decisions-and-evidence) must apply to `product-commit` until the matching resumption. A bold label in a paragraph can pass validation while the reader misses the limit.
 
 ## Edit the current summary
 

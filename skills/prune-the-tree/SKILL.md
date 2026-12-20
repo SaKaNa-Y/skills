@@ -1,14 +1,15 @@
 ---
 name: prune-the-tree
-description: Prune low-value questions while preserving decisions that belong to the user. Use only when the user explicitly invokes $prune-the-tree.
+description: Reduce unnecessary questions while keeping important decisions with the user.
+disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.11.02"
+  version: "2026.12.20"
 ---
 
 # Prune the Tree
 
-Keep the trunk. Prune the branches.
+Apply this modifier only when the user selects it.
 
 Act as a Modifier Skill for the current User Problem: the outcome and boundaries the user has authorized. Stay active across turns until that problem is resolved or the user asks to return to normal questioning. The active task and its skills retain ownership of the work.
 

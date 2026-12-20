@@ -1,14 +1,15 @@
 ---
 name: tool-fit-for-projects
-description: Evaluate which tools fit a repository need, or audit the repository for material tool opportunities, without implementing a change. Use only when the user explicitly invokes $tool-fit-for-projects.
+description: Compare tools for a specific need or find where a tool can improve a repository.
+disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.11.02"
+  version: "2026.12.20"
 ---
 
 # Tool Fit for Projects
 
-Find fit, not a winner.
+Start this evaluation only when the user selects it.
 
 Work read-only from the current repository and current evidence. Compare external tools with the Current Baseline: the existing tool, local implementation, manual work, or deliberate absence of a tool. A No-change Result is a successful outcome.
 

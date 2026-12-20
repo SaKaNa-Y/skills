@@ -1,14 +1,15 @@
 ---
 name: set-theory-for-projects
-description: Discover evidence-backed ways an existing project could serve more real contexts while preserving necessary specificity. Use only when the user explicitly invokes $set-theory-for-projects.
+description: Find where an existing project can serve new use cases while keeping what each case needs.
+disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.11.02"
+  version: "2026.12.20"
 ---
 
 # Set Theory for Projects
 
-Find the deeper seam, not a larger pile.
+Start this discovery only when the user selects it.
 
 Run a bounded, read-only discovery around one **Anchor Project**. Look for a stable **Universal Core**, a bounded **Adapter Opportunity**, or a credible **Platform Opportunity** that could make the project's existing value useful in more real contexts. Treat a **No-expansion Result** as a successful outcome.
 

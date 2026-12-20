@@ -38,7 +38,11 @@ Use deterministic checks for observable properties such as file identities or ac
 
 ## Review the instructions before execution
 
-For wording-only edits, check meaning and references. For behavior changes, read the whole candidate against its purpose and agreed responsibility boundaries, consulting earlier decisions. Check decision order, context-pointer triggers, duplication, conflicting rules, and branches whose cost exceeds their value. For each materially changed behavior branch, trace its trigger, responsible actor, action and observable result, and completion or pending condition. Pending work needs an owner and next action; a blocked branch needs its limitation and resumption condition. Keep each rule in its authoritative location. This review precedes expensive runs so a readily visible instruction defect can be corrected first.
+Review before costly runs. For wording-only edits, check meaning and references. For behavior changes, review the whole candidate against its purpose, agreed responsibilities and prior decisions. Check decision order, context-pointer triggers, duplication, conflicts and disproportionate costs. Trace each materially changed branch through trigger, actor, action, observable result and completion or pending condition. Name the owner and next action for pending work, plus any blocker and condition for resuming.
+
+Keep each rule with its owner. Point to an exact source or command for volatile values and retrievable implementation details. Maintain essential current values in one place. Preserve requirements, dated evidence and what readers need to act, decide and understand why. Before deduplicating, check access in supported distributions and installations. Retain only necessary local guidance.
+
+When behavior changes, trace the old wording or scenario to related instructions, examples and templates that still prescribe the old action. Report out-of-scope gaps without expanding edits. Check existing user-facing entry points only when prerequisites, choices (including skill selection) or expected results change. Can users decide what to do and predict the outcome?
 
 Distinguish documented domain requirements from unexplained inherited defaults. Bring an unsupported default's retention or removal into the proposal when material to this change. Generality means serving the intended domain; a whole-method review neither authorizes unrelated rewrites nor requires replaying every historical test.
 

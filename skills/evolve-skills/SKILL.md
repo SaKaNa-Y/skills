@@ -4,7 +4,7 @@ description: Improve or derive skills from conversations, experience and externa
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.04"
+  version: "2026.12.20"
 ---
 
 # Evolve Skills
@@ -81,7 +81,7 @@ For each supported opportunity, connect:
 - The specific method or material to change, its intended value, and evidence sufficient to judge that value.
 - Alternative explanations, likely trade-offs, and a way to distinguish improvement from coincidence.
 
-Inspect the existing instructions and relevant tools and environment constraints before proposing changes. For each target, locate the decision or operation a conversation episode or external insight could improve. Compare the existing method with the proposed approach: a principle mentioning the concern may or may not provide a sufficient method. Distinguish an adequate method that was not followed from a missing or poorly placed decision step or inadequate operational support, keeping uncertain attribution explicit.
+Before proposing changes, inspect instructions, tools and environmental constraints. For each target, identify the decision or action the evidence could improve and where the guidance belongs. Separate reusable judgment from local policy and case evidence. Check how agents find and use existing rules. Compare how the current and proposed methods guide that decision in practice. Distinguish missing or misplaced steps and inadequate support from failure to follow an adequate method. Preserve uncertainty about causes.
 
 An outcome such as a missed capability is an entry point for investigation, not proof that another checklist is needed. Match the proposed change to the work it should improve. For context-dependent judgment, consider clearer instructions or examples, clearer context pointers, or moving a decision earlier. For repeatable operations or checks with stable inputs and expected results, consider reusable tools, checking existing capabilities before proposing new ones. When an invalid action or state can be reliably detected at a workflow boundary, consider an environment constraint; this skill's role is to analyze and recommend that constraint, with implementation left to a separate task. Also consider changing the unit of work, merging or removing steps, and carrying forward effective adaptations when the evidence supports them. Combine approaches where warranted, and explain the choice through the proposal's existing benefit and trade-off discussion. Preserve useful constraints; fewer words or steps alone do not establish improvement.
 

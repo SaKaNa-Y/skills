@@ -1,5 +1,10 @@
 ## Agent skills
 
+### Write instructions
+
+When writing or revising skills, their references or agent instructions, use the installed `writing-for-agents` skill if available.
+For skills, also read its `SKILL-MECHANICS.md`. If unavailable, check invocation policy, conditional references and completion criteria directly.
+
 ### Skill metadata
 
 When adding or changing a skill or its supporting files, follow the [metadata policy](docs/agents/skill-metadata.md) for author and date-version updates.

@@ -4,6 +4,8 @@ Use these templates when creating or updating record navigation and current summ
 
 For declared v1 data and selected pilot records, follow the [shared writing rules](records.md#write-a-records-v1-checkpoint). Project the recorded next step from the summary. Keep any suggestion separate. Preserve legacy summaries and overview conventions for other records.
 
+If the repository generates overviews, edit the primary record and the relevant `README.md.in` for authored notes. Run the documented save command. Inspect the generated rows and counts. Apply the layouts below to manually maintained views.
+
 ## Root overview
 
 Keep the repository purpose, reading instructions and a Projects table:

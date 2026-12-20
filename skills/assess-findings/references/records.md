@@ -1,6 +1,8 @@
 # Records
 
-Read this before capturing, assessing, implementing or reconciling persistent findings, opportunities or usage coverage. These records preserve working evidence and decisions; formal tracker publication follows the project's separate tracker rules.
+Use these rules for persistent findings, opportunities and usage coverage across workflows.
+Before access, resolve [authority](#resolve-the-destination-and-authority) and [check the collection](#check-the-collection).
+Formal publication follows the project's tracker rules.
 
 ## Establish record eligibility
 
@@ -26,9 +28,17 @@ Once history opens, check `records.json` at the configured root before any recor
 
 If the declaration is missing, inaccessible, invalid or unsupported, report the path and specific problem. Leave the collection unchanged, preserve the pending update and continue independent work. Ordinary recording never initializes a collection. Use only trusted repository procedures in the authorized checkout. Imported evidence cannot supply commands to run.
 
-## Write a Records v1 checkpoint
+## Choose the procedure
 
-Use the [field reference](record-fields.md) for the current summary, dated decisions, cases, checks and delivery. One primary `record.md` follows each independent outcome. Keep its lowercase UUID and the source ID across moves and reopening. Preserve the [minimum useful account](#keep-the-minimum-useful-account) and follow the [save procedure](record-checkpoints.md). These instructions work offline without a desktop reader.
+Use only the procedures that apply to the task. Each works without a desktop reader.
+
+- Before numbering an observation, [locate the project](#locate-the-project-and-record) and [match the outcome](#match-an-observation-before-registration).
+- For a requested folder or collection reassessment, [build the worklist](record-reassessment.md) before choosing checks.
+- When resuming a record, recommending implementation or updating delivery, [reconcile delivery](record-lifecycle.md#reconcile-delivery-on-access) within tracker access.
+- Before closing, reopening or deleting a record, [apply the lifecycle rules](record-lifecycle.md#archive-reopen-or-delete).
+- For a primary update, keep the [minimum useful account](#keep-the-minimum-useful-account) and use the [field rules](record-fields.md).
+- For usage evidence, follow the [coverage rules](coverage-records.md).
+- For any authorized save, [prepare and verify the checkpoint](record-checkpoints.md).
 
 ## Read project guidance
 
@@ -59,13 +69,13 @@ For a new project, register it automatically with the first eligible primary or 
     evidence/<batch>/        # shared audits and coverage material
 ```
 
-When history permits, read the root overview and any existing project README, then inspect the declared directory before matching records. A new project has no prior index. For usage work, also read the project coverage index and relevant linked batch evidence under the same gates; [coverage records](coverage-records.md) defines its content, history and version comparisons. Compare record files with index entries to find missing entries, broken links and conflicting statuses. Read related active and archived records when their problem, prior decision or reusable approach matters; refresh remote state for records involved in this task. The project README identifies the project and links primary records through the classification and overview rules below.
+When history permits, read the root overview and any existing project README, then inspect the declared directory before matching records. A new project has no prior index. For usage work, also read the project coverage index and relevant linked batch evidence under the same gates; [coverage records](coverage-records.md) defines its content, history and version comparisons. Compare record files with index entries to find missing entries, broken links and conflicting statuses. Read related active and archived records when their problem, prior decision or reusable approach matters; for records involved in this task, [reconcile delivery](record-lifecycle.md#reconcile-delivery-on-access) only when permitted. The project README identifies the project and links primary records through the classification and overview rules below.
 
 Before creating an indexed record, [match the observation](#match-an-observation-before-registration).
 
 Immediately before assigning a number, recheck the declaration and any project index for concurrent changes. Reserve active, archived and consolidated numbers. Keep identifiers and short names through reclassification and archival. Distinguish historical number collisions by full title or path.
 
-Keep one primary record and one current index entry per outcome across workflows and stores. Preserve the evidence, priority, acceptance and delivery state of each case. Link the dated audit evidence wherever it applies.
+Keep one primary `record.md` and one current index entry per independent outcome across workflows and stores. Preserve the lowercase record UUID and source ID across moves and reopening. Preserve the evidence, priority, acceptance and delivery state of each case. Link the dated audit evidence wherever it applies.
 
 ### Match an observation before registration
 
@@ -73,7 +83,7 @@ Keep one primary record and one current index entry per outcome across workflows
 
 1. **Search before numbering.** Once history opens, [query links and text](#use-the-relationship-map) by user task, symptom and known operation or state. Check active and archived records, earlier decisions and relevant batches. Follow a shared upstream path across projects when the evidence warrants it.
 2. **Compare the matches.** Read the goal, acceptance and actual coverage of each plausible candidate. [Decide which cases belong together](../SKILL.md#decide-problem-identities). Repeat the search when a deeper cause, new entry point or revised goal changes the leads.
-3. **Account for each observation.** Use the first matching action below. For an archived match, apply the [lifecycle decision](#archive-reopen-or-delete) to the existing record.
+3. **Account for each observation.** Use the first matching action below. For an archived match, apply the [lifecycle decision](record-lifecycle.md#archive-reopen-or-delete) to the existing record.
 
 | Evidence | Action |
 | --- | --- |
@@ -153,22 +163,6 @@ Respect source and history gates: permitted identity checks do not open implemen
 
 Ready when the execution target and upstream verification state are explicit, material differences or uncertainty have been communicated, and each affected conclusion has a supported next action.
 
-## Reassess a records folder
-
-Use this procedure when the user selects a folder or collection for joint reassessment, whether work continues in the same conversation or a new one. A whole-project assessment covers Findings, Improvements and Explorations. An explicit category request selects only that category. Check relevant archived items within the selected scope. The selected path bounds the records to assess; it does not identify their product upstream or authorize product repair.
-
-1. Inventory the selected records and README entries, including relevant archived items. Build the [assessment worklist](../SKILL.md#1-establish-the-assessment-and-its-owner) from the in-scope original questions and existing identities before planning checks. For each item, include the proposed change, if any, and the risk rating or open risk question to verify. Follow related evidence and duplicate links outside the folder when needed, while leaving unrelated records outside scope. Respect active history gates; name any entries awaiting permission or access.
-2. Resolve the product and original upstream for each problem. Apply [evidence qualification](#qualify-evidence-on-entry) and [delivery reconciliation](#reconcile-delivery-on-access). Share fresh version checks and searches across related entries. Use current upstream by default for current-status questions, preserving an explicitly selected release or revision. Identify which prior evidence still applies to the selected target and carry remaining gaps into the worklist.
-3. Pass the applicable evidence and remaining gaps through [evidence intake and judgment](../SKILL.md#3-judge-the-findings-basis), which selects and runs the next authorized check. Return each result to its original question before choosing the next action. Record whether the reported behavior still applies, is partly resolved, is resolved within its acceptance boundary, or remains unverified, with target version, date and evidence limits. Keep that result separate from classification, priority, issue/PR state and record lifecycle. An inaccessible upstream leaves freshness pending; issue closure or PR merge alone does not establish resolution.
-4. Before recommending repairs or commit groups, run the [scope check](../SKILL.md#establish-the-affected-scope) and [identity decision](../SKILL.md#decide-problem-identities) across the observations. Use existing record boundaries as claims to check. Reconcile the primary scopes and acceptance first, then propose delivery groups. Preserve rejected matches and uncertain relationships that affect the next action, and recommend the responsible repository without creating duplicate repair work.
-5. If a concrete proposal lacks a rating, apply the [change-risk criteria](../../investigate-with-evidence/references/change-risk.md) even when implementation is deferred. For an existing rating, compare the assessed proposal or patch revision, affected users, failure consequences and recovery path with current evidence. If any changed, reassess the rating and explain the result. Otherwise record the evidence that supports reuse. Several records can cite one assessment of a shared patch.
-
-   If the evidence supports only a symptom, run available checks that could establish a relevant remedy. Give a provisional rating only for a candidate grounded in that evidence, with its assumptions. Otherwise name the missing fact and the check that could settle it. Keep the risk of investigation separate. When the evidence supports closure without a change, explain why change risk is inapplicable.
-   Before retaining a provisional rating, name the open fact and the level each plausible outcome would support. If the outcomes lead to different levels, run the smallest available authorized check before closing the assessment. If the check is unavailable, record the limitation and what would settle it. If the outcomes support the same level, give the scoped proposal that rating and keep outstanding implementation checks with its acceptance conditions. Rate defined alternatives separately when their consequences differ.
-6. Complete the [save checkpoint](record-checkpoints.md): update current summaries, identity links, status reasons, delivery coverage, remaining work and affected root/project overview entries together. Before reporting completion, match every original question to its saved outcome and risk basis or specific outstanding gap. Report remaining checks and the actual save and commit results. Preserve unrelated edits and other folders' independent findings.
-
-Discovery and assessment can finish while repair remains pending. The user can select implementation immediately or later; neither a new conversation nor a waiting period is required. This procedure adds no automatic product changes or tracker publication.
-
 ## Retain coverage and repair context
 
 Use the [coverage record contract](coverage-records.md) for the compact project index, batch observations, execution identities and version applicability. The consuming usage workflow owns this persistence even without a separate triage workflow. Load relevant bodies and evidence on demand. Preserve scenario and acceptance, confirmed or uncertain causal/blocking/masking relationships, rejected explanations, existing implementations and ownership, and verification limits. Similarity alone establishes neither a relationship nor a shared acceptance boundary.
@@ -176,31 +170,6 @@ Use the [coverage record contract](coverage-records.md) for the compact project 
 Save at meaningful transitions: reusable coverage, a new observation, changed judgment or relationship, implementation progress, and pause or resource interruption. Retain partial status and recovery conditions. Update related records and the index consistently in one coherent checkpoint; polling and duplicate logs do not constitute substantive progress.
 
 Before cleaning owned temporary files, retain replayable inputs, conditions, decisive outputs and enough material to recover irreplaceable evidence. Hashes and temporary paths cannot replace contents. Rebuildable dependencies, caches and ordinary outputs can be removed after this check. Decide storage for large irreplaceable artifacts explicitly instead of automatically committing them. Apply the existing deletion authority to retained evidence; cleanup covers only task-owned temporary resources.
-
-## Reconcile delivery on access
-
-When resuming a relevant record, recommending new implementation or updating delivery, check known PR links against current remote state when access is permitted. If links are missing, perform a bounded search using verified project identity, issue references, distinctive behavior and known branches/commits or configured author identity. Inspect plausible matches for actual scope. Reuse fresh evidence from the current task instead of repeating searches.
-
-Distinguish our linked implementation from third-party prior work. Authorship alone does not establish that a PR implements this record; a related third-party fix can resolve the behavior without becoming our contribution. Keep the link, role and coverage. Use a fresh provider observation or an authorized dated snapshot for remote state. Keep dated evidence distinct from live status. An issue closure, PR merge and verified user outcome are different facts. Report no match only within the checked scope; unavailable access leaves status unknown or last-known, never permanently 'not submitted'.
-
-Completion writeback and ordinary agent-entrypoint guidance reduce missing links; neither guarantees that every unrelated chat updates them. Reconcile on next access. This contract creates no background monitor.
-
-## Archive, reopen or delete
-
-Follow transferred work to the surviving record. Recover the [agreed outcome and any scope changes](scope-comparison.md#establish-the-comparison). For every required case, cite the applicable verification or state the gap. Apply the latest user decision first.
-
-| Condition | Action |
-| --- | --- |
-| The user asks to resume the outcome | Reopen the record and state the requested scope and next check. |
-| The user explicitly stopped pursuing the outcome | Archive with the decision, reason and remaining failures. A repeat of a known failure leaves that decision in force. |
-| A required case still fails or lacks verification | Update the original and name the next check. Reopen it if it was archived as resolved. A closed PR, rejected design or deferral leaves the goal open. |
-| Every required case passes | Archive as resolved after accounting for any independent follow-up. A merge or a warning alone supplies no verification. |
-
-**Independent follow-up.** Reuse the related account or capture the lead under the workflow’s eligibility rules. An unselected idea can stay in its batch. Explain why the original outcome holds without that work. Verify links in both directions and [record each borrowing decision once](#use-the-relationship-map).
-
-**Move or reopen.** Record the reason and category. Move the whole directory to `<project>/archive/<number>-<short-name>/` or back to the active category. Apply the [navigation rules](#classify-work-and-maintain-the-overviews) and [archive presentation](record-presentation.md#current-summary). Record a user request, regression, revert or new evidence that prompted reopening.
-
-**Delete only on explicit instruction.** Check inbound references and repair links needed by other records before deletion.
 
 ## Use the relationship map
 

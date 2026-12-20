@@ -35,7 +35,9 @@ When history permits, [query related work](references/records.md#use-the-relatio
 
 Before persistent capture, apply [record eligibility](references/records.md#establish-record-eligibility). An assessment can remain in the conversation when no persistent capture is requested or required. For eligible work, [match the observation](references/records.md#match-an-observation-before-registration) before you assign a number. Keep the observation and prior decisions even when the assessment is provisional. Establish missing destination or save authority while continuing permitted analysis; retain unsaved evidence explicitly.
 
-For a request to reassess a records folder or collection, read the [batch assessment procedure](references/records.md#reassess-a-records-folder) before selecting checks. A request to arrange fixes or commits also requires the [scope check](#establish-the-affected-scope) and [identity decision](#decide-problem-identities) before choosing delivery groups. Use this same assessment workflow for each distinct problem and its relationships, in the current conversation or a later one. A batch request does not require a separate skill or defer an individually ready finding.
+For a folder or collection, read the [batch assessment procedure](references/record-reassessment.md) before selecting checks. Use this assessment for each distinct problem and its relationships. A batch request does not defer an individually ready finding.
+
+When resuming a record or recommending implementation, [reconcile delivery](references/record-lifecycle.md#reconcile-delivery-on-access) within the caller's history and tracker permissions. Before arranging fixes or commits, check [scope](#establish-the-affected-scope) and [identity](#decide-problem-identities) across the proposed groups.
 
 Identify the scenario, affected version and environment, inspectable evidence, expectation basis, demonstrated or proposed value, current response goal, material unknowns and source/history permissions. For an opportunity, a concrete desired outcome takes the place of a claimed behavioral failure.
 

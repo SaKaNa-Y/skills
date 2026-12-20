@@ -10,7 +10,7 @@ metadata:
 
 Resolve the factual uncertainty that could change the current judgment. This is the shared investigation method for `expand-the-frame` and `challenge-the-claim`, and can also answer a direct factual investigation request. The consuming task owns the question, scope, and decision; this skill supplies evidence and its limits. A request to investigate permits bounded, reversible local checks within existing permissions, not product implementation or external publication.
 
-Return evidence to the consuming task. General factual inquiries can finish in the conversation. Before creating a persistent record, apply [record eligibility](../assess-findings/references/records.md#establish-record-eligibility); using this investigation method does not itself start a recording workflow.
+Return evidence to the consuming task. General factual inquiries can finish in the conversation. Investigation alone starts no recording workflow.
 
 ## English output
 
@@ -25,11 +25,17 @@ identifiers, commands, original quotations, and historical evidence.
 
 ## Establish the question
 
-For a question that uses Records, respect the history gate. Once it opens, [check the collection](../assess-findings/references/records.md#check-the-collection) and query before choosing the discriminating evidence. Return the receipt and observations to the requesting workflow. Ordinary questions without records keep their existing scope. Follow the shared [relationship lookup, handoff and save rules](../assess-findings/references/records.md#use-the-relationship-map).
+Ordinary factual questions need no Records dependency. For a question that uses Records, respect the caller's history gate.
+While history is closed, defer record access, including project guidance and indexes.
+When it opens, use the shared Records instructions from `assess-findings` in the active installation or selected checkout.
+If unavailable, report the missing method and leave dependent lookups, judgments and saves pending.
+Continue with permitted handoff evidence and independent sources. Do not install skills during the investigation.
 
-For a project-specific investigation, when project experience could change the evidence or experiment, match the repository identity to its directory in the configured records store. Read its AGENTS.md if present and history access permits. Check applicable upstream instructions in the current checkout. Continue without a lookup when no store is configured. General fact checks need no records lookup.
+With history open and the method available, [check the collection](../assess-findings/references/records.md#check-the-collection) and [query related work](../assess-findings/references/records.md#use-the-relationship-map) before choosing decisive evidence. For inherited records, apply the [identity and freshness rules](../assess-findings/references/records.md#qualify-evidence-on-entry). Carry unresolved source correspondence and relationships into the answer. Return the receipt and observations to the caller. Before persistent capture, apply [record eligibility](../assess-findings/references/records.md#establish-record-eligibility) and the shared handoff and save rules.
 
-Identify the fact to determine, its relevant conditions and version, and what different answers would change. Reuse evidence already obtained when its source, conditions, and freshness still fit. For inherited Records, use their [identity and freshness rules](../assess-findings/references/records.md#qualify-evidence-on-entry), carrying unresolved source correspondence and relationships into the answer. An adjacent issue becomes a separate direction for the consuming task rather than silently replacing the question.
+For project work, read the applicable upstream instructions in the current checkout. If recorded project experience can change the experiment, use the same access rules above. When permitted, match the repository to its declared directory and read its AGENTS.md if present. Continue without a lookup when no store is configured.
+
+Identify the fact to determine, its relevant conditions and version, and what different answers would change. Reuse evidence already obtained when its source, conditions, and freshness still fit. Return adjacent issues to the caller separately.
 
 For a claim about an existing system, identify the relevant entry point or documented contract. Choose the smallest sufficient check below; trace consumers, implementation, and tests when actual execution paths, ownership, or integration behavior could change the answer. For a proposal or unrealized idea, distinguish requirements and assumptions from demonstrated behavior. Match documentation and source to the version under discussion. Resolve accessible facts yourself; ask the user only for unavailable context or user-owned requirements that change what counts as relevant evidence.
 

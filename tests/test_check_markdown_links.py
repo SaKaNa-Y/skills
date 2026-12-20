@@ -3,6 +3,7 @@
 import importlib.util
 import json
 from pathlib import Path
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -28,6 +29,14 @@ class LinkChecks(unittest.TestCase):
 
     def run_check(self):
         return checker.Checker(self.root).run()
+
+    def test_shared_record_methods_work_without_optional_consumers(self):
+        # A usage result can change a prior exploration even without Explore.
+        for name in ('assess-findings', 'investigate-with-evidence'):
+            folder = Path('skills') / name
+            shutil.copytree(SCRIPT.parents[1] / folder, self.root / folder)
+        report = self.run_check()
+        self.assertEqual(report['exit_code'], 0, report['errors'] + report['incomplete'])
 
     def test_historical_unchanged_incoming_reference(self):
         # Minimal verbatim excerpts from the Oct 11 Yak revision. The reference

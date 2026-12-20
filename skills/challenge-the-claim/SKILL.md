@@ -4,7 +4,7 @@ description: Test a specific claim with the strongest relevant evidence, disting
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.11.02"
+  version: "2026.12.20"
 ---
 
 # Challenge the Claim

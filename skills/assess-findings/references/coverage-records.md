@@ -52,7 +52,20 @@ Give each user task a stable section. Use one row per behavior that can be rerun
 
 Show the last actual observation, including failures, partial execution and blocked attempts. Keep unexplained earlier failures visible beside later passes. A shared batch key can supply dates and identities only when each row resolves them unambiguously. Keep complete SHAs and artifact provenance in linked identity evidence; an index can use short SHAs. Use explicit unknowns instead of inferring execution dates from filenames. Keep historical batches as links.
 
-Exploration coverage records examined scenarios, alternatives, judgments and their dated basis. Keep it separate from usage verification coverage. Neither an examined opportunity nor a source comparison establishes runtime coverage. Keep usage state, scope exclusions, problem assessment and version applicability separate. A failed journey can be exercised coverage; a reused pass is not new execution. Verification still requires the consuming workflow's positive trace, not an index label. If a usage result changes a recorded exploration judgment, update the affected scenario under the [exploration coverage rules](../../explore-new-capabilities/references/exploration-coverage.md). Link the same evidence there.
+Keep usage state, scope exclusions, problem assessment and version applicability separate. A failed journey can count as exercised. A reused pass keeps its original execution date. Verification requires the consuming workflow's positive trace. An exploration judgment, source comparison or index label alone cannot establish runtime coverage.
+
+## Update related coverage
+
+Keep exploration scenarios, alternatives and dated judgments in `exploration-coverage.md`, separate from usage evidence in `coverage.md`.
+While history is closed, keep provisional evidence and defer reconciliation. Once it opens, match the scenario by its intended outcome.
+Update an existing exploration judgment only when the usage result changes it.
+Within save authority, update that section with the new judgment, date, reason and next action.
+Preserve earlier decisions, batch links and unaffected scenarios. Link the same evidence from both accounts.
+This update works without starting a discovery task or installing Explore.
+
+If exploration changes a usage entry, apply the [execution and applicability rules](#identity-and-minimum-content) within the same authority.
+If the match or update authority is unclear, keep the evidence and report the specific pending update.
+At the [checkpoint](#save-and-verify-the-checkpoint), follow both affected links back to the observation.
 
 ## Compare before reuse
 

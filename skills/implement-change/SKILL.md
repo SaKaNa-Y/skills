@@ -82,10 +82,10 @@ Handle in-scope defects discovered during implementation. Preserve independently
 Keep three questions distinct: does the change implement the agreement, does it follow repository standards, and does the behavior work under the tested conditions? Use [Review Change](../review-change/SKILL.md) when available for the Standards and Spec review of the selected change. Give it the agreement, examined state and relevant guidance; it returns evidence and findings for this workflow to handle. It does not replace execution. If unavailable, perform proportionate review inline and state that the shared method did not run. Activate explicit-only alternatives only when the user selects them.
 
 For final verification that compares behavior, use the [comparison evidence
-method](../write-pr/references/comparison-evidence.md). When drafting a PR,
-give the writer the
-examined base and integrated revision, matched observations and their limits,
-including publishable media when the claim needs it.
+method](../write-pr/references/comparison-evidence.md) from `write-pr`. If unavailable,
+preserve the inputs and observations and report the dependent comparison as pending.
+When drafting a PR, give the writer the examined base and integrated revision,
+matched observations and their limits, including publishable media when the claim needs it.
 
 When repairing runnable commands or configuration examples, use the [documentation verification example](references/documentation-verification.md) to check the edited document from its stated starting conditions.
 

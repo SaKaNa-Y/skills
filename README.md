@@ -23,6 +23,8 @@ Some skills also need shared methods from this collection. Select these dependen
 | `setup-sakana-skills`, when configuring ordinary change-risk review | `investigate-with-evidence` |
 | `setup-sakana-skills`, when configuring working records | `assess-findings`, `investigate-with-evidence` |
 
+For investigations that read or save Records directly, also select `assess-findings`. Ordinary factual checks and reviews can use supplied evidence without it.
+
 Install `review-change` alongside implementation skills to use the shared review method. Without it, Implement Change keeps its proportionate inline review.
 
 For PR writing, install `write-pr` alongside `implement-change` and make the external `simple-english` skill available. You can also select `write-pr` directly.

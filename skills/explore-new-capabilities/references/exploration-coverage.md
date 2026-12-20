@@ -39,7 +39,7 @@ History gates take precedence over recovery. During an explicitly independent Ju
 
 The index points to evidence and decisions. Give each user scenario a stable, short section. State the intended result, routes examined, dated evidence, and why work continues, pauses or ends. Name the next action or the evidence that would change the decision. Record product capability and evidence of demand separately when they support different judgments.
 
-On the next use, update the affected judgment in its existing section and keep the earlier batch links. For example, a release can supply a previously missing command while demand for a broader workflow remains unknown. If the same evidence changes a usage entry, update that entry under the [usage coverage rules](../../assess-findings/references/coverage-records.md). Both indexes can link the same batch.
+On the next use, update the affected judgment in its existing section and keep the earlier batch links. For example, a release can supply a previously missing command while demand for a broader workflow remains unknown. When evidence affects both accounts, [update related coverage](../../assess-findings/references/coverage-records.md#update-related-coverage).
 
 The batch retains:
 

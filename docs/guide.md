@@ -240,6 +240,8 @@ $challenge-the-claim Test the claim that initializing this module once prevents 
 
 Install this skill with either discussion entry point. If it is missing, the entry point reports that dependency and leaves affected investigation pending rather than claiming complete verification.
 
+For direct access to Records, include `assess-findings`. Without that method, continue with supplied evidence and report the missing lookup or save.
+
 ## Get Started with a Complete Guide
 
 ### Get Up to Speed
@@ -266,7 +268,7 @@ Get Up to Speed delivers a bounded guide and examples as one artifact; it does n
 
 **Boundary:** Review covers the selected change and its impact. It can perform bounded checks under existing authority, but does not fix product code, publish comments or approve a merge. Implement Change retains final integrated-state verification. No spec evidence means that axis remains unavailable; it is not invented from the code.
 
-Install `review-change` with `investigate-with-evidence`. Implement can still review inline when the shared reviewer is unavailable.
+Install `review-change` with `investigate-with-evidence`. For investigations that access Records directly, include `assess-findings`. Without its Records instructions, the investigator reports pending lookups and uses the available handoff and independent evidence. Implement can still review inline when the shared reviewer is unavailable.
 
 ```text
 $review-change Review the current branch against main and the agreed issue requirements. Return supported findings and identify checks or requirements you could not verify.

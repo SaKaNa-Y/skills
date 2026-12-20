@@ -36,7 +36,7 @@ Count only `<declared-project>/<findings|improvements|explorations|archive>/<ite
 
 Read summary fields, `Decision`, `Check` and `Shared result` only from top-level list items. Require the exact bold label first. Read only the consecutive code spans after it as values and attributes. Follow cases under decisions, results under checks and dispositions under results. A result starts with its status in a code span.
 
-Ignore examples and quotes. If a current instruction appears only in ordinary prose, flag the missing field and link the text. Show any apparent restriction separately when its scope is unclear.
+Ignore examples and quotes. If a current field such as `Risk` appears only in ordinary prose, flag the missing field and link the text. Show any apparent restriction separately when its scope is unclear.
 
 Identify each primary by source ID and lowercase record UUID. Flag missing or duplicate IDs, missing summaries and malformed fields. Qualify affected totals. Read `Current summary` for the assessment, options, handoff, deliveries and plans. Keep pending questions, recommendations and explicit limits separate. Defaults and earlier accounts cannot fill a missing current field. Follow explicit historical citations when needed.
 

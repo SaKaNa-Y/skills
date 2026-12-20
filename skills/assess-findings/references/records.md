@@ -73,7 +73,7 @@ Keep the summary above the event history. Use a level-two heading for each actua
 
 Give each decision a local ID. Start with a lowercase letter. Use lowercase letters, digits and hyphens. Record the decision owner when known. Use `pending` for an open question without cases. Other choices are `selected`, `deferred`, `paused`, `resumed`, `rejected` and `stopped`. A replacement gets a new ID and names its predecessor with `replaces`. Give independent decisions distinct `scope` values. Keep the same scope on replacements. A rejected alternative cannot displace the selected change.
 
-Define the complete agreed cases once under the decision. Keep tentative lists in prose. For a user limit, record a separate `paused` decision without cases. Use `scope=product-delivery` to keep changes local and uncommitted, `scope=product-commit` to withhold a commit or `scope=pr-changes` to protect a PR. For the last scope, link the same PR as its Delivery. A `resumed` decision replaces that hold without granting new authority.
+Define the complete agreed cases once under the decision. Keep tentative lists in prose. Nest only `Case` items under a decision. Keep any conditions in the decision paragraph. For a user limit, record a separate `paused` decision without cases. Use `scope=product-delivery` to keep changes local and uncommitted, `scope=product-commit` to withhold a commit or `scope=pr-changes` to protect a PR. For the last scope, link the same PR as its Delivery. A `resumed` decision replaces that hold without granting new authority.
 
 Start a level-three heading with the phase in a code span. Use `baseline`, `patch`, `integrated` or `release`. For case coverage, add `for=<decision-id>` in a second code span. If a verified GitHub commit identifies the build, link the exact commit once in that heading. Use the full SHA in the URL. Otherwise, omit the commit and link the specific evidence in each Check. A moving branch or an old report cannot establish current coverage. Start a new group when the phase, decision or target changes. A new level-three heading ends the previous group.
 
@@ -113,7 +113,7 @@ A failure count cannot settle review. When authorized evidence settles an except
 
 Record a documented skill contribution once where the evidence lives. Include the method, result or interruption and any known version. A shared audit belongs in its report. Linking that report from several records supplies no invocation count. A skill name or installation alone proves no use.
 
-For a declared source, run the full repository checks without `--pilot`. For an isolated pilot without a declaration, pass `--pilot` once per selected path to `save`, `check` and `check --staged` in the trial copy. Preserve other records as read-only dependencies. Stop on an unresolved link outside the selection. A normal hook cannot infer a trial selection.
+For a declared source, run the full repository checks without `--pilot`. For an isolated pilot without a declaration, pass `--pilot` once per selected path to `save`, `check` and `check --staged` in the trial copy. Preserve other records as read-only dependencies. Stop on an unresolved link outside the selection. With overview templates, the hook validates every slot. Explicit pilot paths restrict link repairs. Without templates, run the staged pilot check explicitly because the hook cannot infer the selection.
 
 ## Read project guidance
 

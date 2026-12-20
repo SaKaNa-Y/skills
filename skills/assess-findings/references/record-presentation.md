@@ -1,6 +1,6 @@
 # Record presentation
 
-Use the [field reference](record-fields.md) for primary records. Use the [checkpoint procedure](records.md#save-and-commit-a-checkpoint) to save them. Where the repository generates overviews, change their sources and inspect the result. The layouts below guide manually maintained views.
+Use the [field reference](record-fields.md) for primary records. Use the [checkpoint procedure](record-checkpoints.md) to save them. Where the repository generates overviews, change their sources and inspect the result. The layouts below guide manually maintained views.
 
 Keep recorded instructions separate from suggestions. Missing information stays unknown or unrecorded. Preserve explicit history links and original evidence. Never fill an empty cell with a generic link to a previous account.
 

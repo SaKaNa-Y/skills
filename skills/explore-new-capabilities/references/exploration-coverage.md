@@ -56,7 +56,7 @@ A record needs enough evidence to distinguish “no independent opportunity foun
 
 Explore owns the record loop even when Just or Yak is absent. Initialize the selected batch before substantive discovery. Save after a material lead judgment, on entering opportunity discussion, and at interruption, blocking or closure. Group incidental notes into these checkpoints rather than writing a transcript.
 
-Execute the shared [save checkpoint](../../assess-findings/references/records.md#save-and-commit-a-checkpoint) for saving, index updates, readback, repairs and authorized commits. During its readback, check these exploration-specific relationships:
+Execute the shared [save checkpoint](../../assess-findings/references/record-checkpoints.md) for saving, index updates, readback, repairs and authorized commits. During its readback, check these exploration-specific relationships:
 
 - README → exploration index → batch → evidence is navigable, subject to the active history gates.
 - Each selected scenario's progress, judgment, limits and next action match its batch and any linked opportunity record.

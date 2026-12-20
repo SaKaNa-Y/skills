@@ -4,7 +4,9 @@ Use when a supported consumer needs persistent observations, opportunities, asse
 
 When history permits, [verify Records v1](../../assess-findings/references/records.md#check-the-collection) at the chosen root. If the declaration is missing or invalid, report the exact gap and leave the collection unchanged. Verify that each installed consumer resolves the same shared contract, including its [field reference](../../assess-findings/references/record-fields.md). Use the active installation or selected checkout. Do not assume the source checkout matches an installed copy.
 
-Identify any required validator, generator, relationship lookup and single-record command. Record how to invoke them from the root. If the collection defines no automated checks, point to the [manual checks](../../assess-findings/references/records.md#manual-checks). A failed or unavailable required check remains a blocker. Setup creates no project entries. A writer can [register a project](../../assess-findings/references/records.md#locate-the-project-and-record) with its first eligible update.
+When history permits, identify the relationship map, query command, generator, save commands and required checks. Record how to invoke each from the root. Identify which rules they cover. For every uncovered rule, point to the installed [manual checks](../../assess-findings/references/record-checkpoints.md#manual-checks). This includes all rules when no validator exists. A failed or unavailable required check remains a blocker.
+
+Setup creates no project entries. A writer can [register a project](../../assess-findings/references/records.md#locate-the-project-and-record) with its first eligible update.
 
 Prepare a guidance document with the exact choices the user has made:
 

@@ -458,7 +458,7 @@ Add future combinations here with their intended outcome, division of responsibi
 
 The [shared procedure](../skills/assess-findings/references/records.md#check-the-collection) requires Records v1. The root `records.json` identifies the collection and its projects. Each independent outcome has a [primary record](../skills/assess-findings/references/record-fields.md) in `record.md`. Browsing reads the saved account offline. A missing or invalid declaration stops record access.
 
-Use the [setup guidance](../skills/setup-sakana-skills/references/records.md) to point a client at its installed copy. An authorized writer registers a new project with its first eligible record or coverage. The [checkpoint procedure](../skills/assess-findings/references/records.md#save-and-commit-a-checkpoint) uses trusted repository tools where available. Required checks must pass. Collections without automated checks use manual verification. No desktop reader is required.
+Use the [setup guidance](../skills/setup-sakana-skills/references/records.md) to point a client at its installed copy. An authorized writer registers a new project with its first eligible record or coverage. The [checkpoint procedure](../skills/assess-findings/references/record-checkpoints.md) uses trusted repository tools where available. Required checks must pass. Writers verify any rules that automation leaves uncovered, including all rules when no validator exists. No desktop reader is required.
 
 ## Update Installed Skills
 

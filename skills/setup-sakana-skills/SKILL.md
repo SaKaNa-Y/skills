@@ -28,6 +28,8 @@ Read applicable user-level and project `AGENTS.md`, `CLAUDE.md` and their pointe
 
 Resolve settings from the current explicit instruction, then project overrides, then global defaults. Record the source of each effective value. Existing user-selected record locations and commit permissions remain valid within their stated scope. Detect conflicting guidance, duplicate pointers and shared or symlinked files before editing.
 
+For Records, follow the [setup guide](references/records.md) before deciding that existing guidance is sufficient. Check the installed references and the repository's procedures within the history gate.
+
 **Complete when:** every required setting has an effective value, a missing choice or a specific conflict. With no missing or requested change, report that setup is unnecessary.
 
 ## 2. Resolve only missing choices
@@ -42,7 +44,7 @@ Carry forward decisions already made. Configure only supported consumers and the
 - **Evolution history:** when Evolve is a supported consumer, resolve its central archive independently of Records. Read the [evolution-history guidance](references/evolution-history.md) for source identity, policy, access and cross-project behavior. Reuse existing values; configuration does not run screening or migrate records.
 - **Canonical tracker:** reuse established Tracker Guidance. When absent and needed, propose GitHub Issues for a verified GitHub project or a user-selected local Markdown directory. Preserve another established tracker. Confirm its exact destination and tool; supplemental remote evidence does not create a second canonical destination.
 
-Read the [records guidance template](references/records.md) when configuring records. Its shared contract comes from Assess; declare that dependency for consumers using it. Read the existing [GitHub](references/issue-tracker-github.md) or [local tracker](references/issue-tracker-local.md) template only when configuring that tracker.
+Read the existing [GitHub](references/issue-tracker-github.md) or [local tracker](references/issue-tracker-local.md) template only when configuring that tracker.
 
 **Complete when:** required choices have exact existing or user-selected values. Missing access is an explicit limit, not a successful connection.
 
@@ -62,8 +64,8 @@ Apply only approved configuration. Verify pointers from each selected entrypoint
 
 For a configured risk policy, trace an ordinary repair with no selected skill and a project with its own scale. Verify that each client can read the guide and distinguish the reported grade from its reviewer choice.
 
+For Records, follow the installed [shared entry point](../assess-findings/references/records.md#check-the-collection) from each client. Confirm that the guidance covers the available relationship lookup, save procedure and validation gaps. Report any checks deferred by the history gate.
+
 Re-read the result as a second setup pass: unchanged guidance should require no further edits. Report changed files, global versus project effect, consumers and unverified access. Do not create findings, publish issues, migrate history or schedule synchronization as part of setup.
 
 **Complete when:** approved guidance is readable, effective choices are unambiguous, and a second pass finds no duplicate or necessary rewrite.
-
-When configuring Records, verify the installed [shared entry point](../assess-findings/references/records.md#check-the-collection) within the history gate. Identify its relationship map, query command and save/check procedure in the repository guidance. Reuse existing configuration.

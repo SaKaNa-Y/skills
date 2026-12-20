@@ -79,7 +79,7 @@ For example, A verifies ESM and CJS; B verifies only ESM; C's source comparison 
 
 While an independent history gate is closed, save only the unique provisional batch and its evidence; defer result-bearing index reads, merges and navigation updates until the gate opens. Mark that reconciliation gate-pending, not a failed write.
 
-Initialize the active batch after target/scope selection; save each completed group or material observation, pause and final result through the [save checkpoint](records.md#save-and-commit-a-checkpoint).
+Initialize the active batch after target/scope selection; save each completed group or material observation, pause and final result through the [save checkpoint](record-checkpoints.md).
 
 Once the history gate permits index reconciliation, verify the saved checkpoint from the reader's entrypoint:
 

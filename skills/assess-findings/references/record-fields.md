@@ -1,6 +1,6 @@
 # Records v1 fields
 
-Use this syntax after [matching the outcome](records.md#match-an-observation-before-registration). The [checkpoint procedure](records.md#save-and-commit-a-checkpoint) covers evidence review, saving and verification. The examples are fictional.
+Use this syntax after [matching the outcome](records.md#match-an-observation-before-registration). The [checkpoint procedure](record-checkpoints.md) covers evidence review, saving and verification. The examples are fictional.
 
 ## Start or resume
 

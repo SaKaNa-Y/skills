@@ -3,7 +3,7 @@ name: investigate-with-evidence
 description: Resolve a bounded factual question through matching sources and, when needed, controlled execution. Use when expansion or claim challenges need evidence, or when the user asks to investigate a concrete fact.
 metadata:
   author: sakana
-  version: "2026.12.20"
+  version: "2026.12.21"
 ---
 
 # Investigate with Evidence
@@ -52,6 +52,10 @@ Use the smallest check that can settle the uncertainty: primary documentation, s
 Before an experiment, state the uncertainty and which possible results would support, contradict, or leave the judgment unresolved. Inspect the relevant code and command effects before running them. Use disposable workspaces or fixtures for generated code and state; preserve the user's working tree and shared environments. Product edits, persistent external changes, deployments, and substantial resource use remain subject to their own authorization. If a decisive check is unavailable or outside scope, preserve the exact unresolved fact and the check that would settle it.
 
 When reconstructing an experiment in a copied or archived workspace, resolve the source location and revision separately from the execution directory. Use the existing setup guidance and chosen entry point to check that required files and dependencies are present and runtime output locations are writable before starting the comparison. Limit this check to that experiment. Reuse prior setup checks when the source revision, entry-point requirements, and execution conditions have no changes relevant to those checks.
+
+If a failure can change acceptance and a retry passes, keep both results. Compare the revisions, inputs, setup, timing and order. If the difference remains unexplained, choose the smallest check that separates the likely causes. Report what remains uncertain even when no record is required.
+
+Before substituting a smaller example, check that it exposes the same fault. Two inputs can fail the same assertion for different reasons. If that distinction affects the explanation or repair, keep enough to replay the original and compare both. Treat a different failure separately.
 
 Keep the causal mechanism being tested intact. Record substitutions such as mocks, simulated transports, simplified inputs, or a proposed implementation of an underspecified idea. A fixture that assumes the disputed behavior cannot establish that behavior in the real system. A failed prototype constrains that implementation; it does not by itself disprove every implementation of the proposal. A passing run supports the conditions exercised, not all environments or schedules. A resource cutoff establishes an interrupted check. Distinguish setup, permission, and resource limits from product behavior; attribute a failure to the product only when evidence supports that connection. Choose comparisons and repetitions to answer a concrete remaining uncertainty rather than merely accumulating runs.
 

@@ -4,7 +4,7 @@ description: Expand a project's decision space through informed questioning, unc
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.20"
+  version: "2026.12.21"
 ---
 
 # Expand the Frame

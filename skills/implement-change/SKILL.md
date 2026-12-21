@@ -33,6 +33,8 @@ Query when recovering a record-backed agreement to identify shared repairs and i
 
 Read applicable repository instructions, the requested record/issue/spec and relevant decisions. Inspect current code, worktree changes and related PR state. Reuse sufficient prior research, checking its revision and material assumptions. The Implementation Agreement states the selected outcome, scope, preserved behavior, observable acceptance and remaining decisions. A small fix may need only its reproduction, expected result and regression boundary; link a larger spec rather than copying it.
 
+If a specific test defines acceptance, keep the agreed version as the reference. Prefer running it against the integrated change. Respect protected files. For authorized maintenance, show that the revised test preserves the inputs, user actions, observations and failures the original must detect. A changed expectation needs a revised agreement.
+
 After recovering the agreement, read the matched [project guidance](../assess-findings/references/records.md#read-project-guidance) before choosing verification scenarios. This also applies to direct repair requests.
 
 Before editing, apply [evidence freshness and target selection](../assess-findings/references/records.md#qualify-evidence-on-entry), including for direct repair requests without a record. For prior findings, restore the scenario, impact, acceptance, related evidence and uncertainty, rejected explanations and existing work. State which evidence remains usable, what needs refresh and what this repair will validate. Load related records by demonstrated relevance rather than copying the entire history.
@@ -65,9 +67,13 @@ Read [roles and handoffs](references/roles.md) when delegating or integrating mu
 
 ## 3. Implement and integrate
 
+Size the next step by what your checks cover, how reliably they catch mistakes and how soon they return a result. If later work depends on an uncertain assumption, prefer a quick check that can expose the error. With weak feedback, take a smaller verifiable step. Continue independent work. For costly errors that depend on shared state, [check possible interruptions](references/concurrent-changes.md) before committing to a design.
+
 Follow the repository's design and validation conventions. When deciding whether a change needs new or updated tests, use the shared [test-value method](../investigate-with-evidence/references/test-value.md). For a new capability, check the agreed outcome and preservation conditions. Low-impact wording edits need proportionate checks, not artificial tests.
 
 Before reusing a build or validation entry point, identify the executable that will run and its startup or persistent write effects. When those effects are uncertain, use the [investigation setup method](../investigate-with-evidence/SKILL.md#choose-a-discriminating-check). Wait for the build that produces a required artifact before running it; independent work can continue. A separate checkout does not isolate shared build outputs or user-level installation state.
+
+For a defect without reliable baseline evidence, prefer a safe, inexpensive reproduction before editing. An existing test or manual check can suffice. If the original unexpectedly passes, check the trigger, executed path and assertion. Compare the same case on the integrated repair.
 
 Workers return changes, inspected code state, actual checks, new evidence and remaining limits. Integrate dependency-ready contributions while preserving unrelated work. Resolve conflicts against the agreement, then validate the integrated state. If new evidence changes a shared assumption, update the record and affected owners before they continue dependent work.
 

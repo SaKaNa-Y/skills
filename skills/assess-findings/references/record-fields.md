@@ -59,6 +59,8 @@ Start a level-three heading with the phase in a code span. Use `baseline`, `patc
 
 Append one `Check` per attempt. Under each Check, write at least one inline result. Start with `passed`, `failed`, `blocked`, `skipped` or `untested`. Add either `covers` with comma-separated case IDs or `tool` with the diagnostic name. Keep earlier attempts when retesting. Save original reports as optional attachments. Where the repository reserves `raw/`, use `attachments/raw/` or the shared packet’s `raw/` directory. Link the relevant run, line range or entry. Never generate a second results file for Records or derive a missing result from an attachment.
 
+Keep the conditions needed to repeat each attempt in the `Check` or its directly linked evidence. For a command, include the working directory relative to the project root, the command with material arguments and essential setup. For a manual check, give the relevant starting state and action. Link to a report that already gives these details instead of copying them. Omit secrets and flag missing details. Before a rerun, confirm that the command still applies and check its effects.
+
 For a shared diagnostic from the same execution, keep the result under one Check. Add `share=<name>` to its `tool` row. In another record in that project, use a top-level `Shared result` item with the name in a code span. Add `for` only for a decision in the receiving record. A reference supplies context only. Never transfer case coverage or authorization. Similar dates, counts or tool names alone cannot establish a shared execution. For example, another primary that used the identical label check below can include this body item.
 
 ```markdown
@@ -122,15 +124,15 @@ This fictional record shows an active repair after review. Both calendar cases p
 
 ## Baseline calendar
 
-Offline input and output were May, April B, April A.
+In the offline catalog, open Calendar with May, April B, April A in that order. The baseline displayed May, April B, April A.
 
 ## First patch
 
-The calendar showed April A, April B, May. Review found the extra alphabetical sort.
+With the same input in Calendar, the first patch showed April A, April B, May. Review found the extra alphabetical sort.
 
 ## Revision
 
-The revised calendar showed April B, April A, May for the original input.
+The revised Calendar showed April B, April A, May for the original input. From `tools` under the project root, `python labels.py --catalog offline` reported two missing units.
 
 ## Label comparison
 

@@ -39,3 +39,5 @@ See the [history policy](../agents/evolution-history.md) for selection and reten
 - [End-to-end coverage and declared behavior](discussions/068-coverage-and-verification/record.md) covers decisions during implementation and review.
 
 - [One working record for the same outcome](discussions/074-working-record-problem-identity/record.md) explains when to extend a record, separate a follow-up and close the original.
+
+- [Check the behavior a passing test can miss](discussions/078-testing-for-coding-agents/record.md) covers test selection, suite delivery and replaying a recorded check.

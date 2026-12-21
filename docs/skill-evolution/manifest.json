@@ -281,6 +281,15 @@
       "limitations": [
         "The exercises cover specific historical examples. General matching accuracy remains unmeasured."
       ]
+    },
+    {
+      "path": "discussions/078-testing-for-coding-agents/record.md",
+      "status": "completed",
+      "adoption": "applied",
+      "validation": "supported",
+      "limitations": [
+        "One written comparison and one local suite exercise per version. These examples do not measure overall effectiveness. See the summary for the source commits."
+      ]
     }
   ],
   "files": [],

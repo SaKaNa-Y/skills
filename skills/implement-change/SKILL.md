@@ -69,13 +69,17 @@ Read [roles and handoffs](references/roles.md) when delegating or integrating mu
 
 Size the next step by what your checks cover, how reliably they catch mistakes and how soon they return a result. If later work depends on an uncertain assumption, prefer a quick check that can expose the error. With weak feedback, take a smaller verifiable step. Continue independent work. For costly errors that depend on shared state, [check possible interruptions](references/concurrent-changes.md) before committing to a design.
 
-Follow the repository's design and validation conventions. When deciding whether a change needs new or updated tests, use the shared [test-value method](../investigate-with-evidence/references/test-value.md). For a new capability, check the agreed outcome and preservation conditions. Low-impact wording edits need proportionate checks, not artificial tests.
+Follow the repository's design and validation conventions. When choosing tests or building a requested suite, use the shared [test-value method](../investigate-with-evidence/references/test-value.md). For a new capability, check the agreed outcome and preservation conditions. Low-impact wording edits need proportionate checks, not artificial tests.
 
 Before reusing a build or validation entry point, identify the executable that will run and its startup or persistent write effects. When those effects are uncertain, use the [investigation setup method](../investigate-with-evidence/SKILL.md#choose-a-discriminating-check). Wait for the build that produces a required artifact before running it; independent work can continue. A separate checkout does not isolate shared build outputs or user-level installation state.
 
 For a defect without reliable baseline evidence, prefer a safe, inexpensive reproduction before editing. An existing test or manual check can suffice. If the original unexpectedly passes, check the trigger, executed path and assertion. Compare the same case on the integrated repair.
 
+For a new or extended suite, [choose the setup and exercise uncertain shared steps](references/test-suites.md) before expanding dependent cases.
+
 Workers return changes, inspected code state, actual checks, new evidence and remaining limits. Integrate dependency-ready contributions while preserving unrelated work. Resolve conflicts against the agreement, then validate the integrated state. If new evidence changes a shared assumption, update the record and affected owners before they continue dependent work.
+
+For a requested suite, [verify the command, selected cases and project instructions](references/test-suites.md#verify-the-command) against the integrated version.
 
 When the repair changes mechanism or intervention layer, revisit the affected paths and preservation checks. Update the rating and validation plan when their assumptions change.
 
@@ -123,6 +127,8 @@ to choose the upload target before publishing and verify the result afterward.
 For every published PR, check the actual title, base, head revision and
 rendered body against the handoff.
 Attach the PR to the current task when the host requires it. Never merge it as part of this skill.
+
+When delivering a new or extended suite, [hand off the verified command](references/test-suites.md#hand-off-the-run) and any coverage gaps.
 
 Report the actual patch's risk with its reason, the decisive checks and any gap that affects the requested endpoint. Reconcile differences from the initial estimate using evidence from the integrated change. For recorded work, include this judgment in the same writeback.
 

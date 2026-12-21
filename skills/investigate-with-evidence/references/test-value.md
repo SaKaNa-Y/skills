@@ -6,7 +6,16 @@ Use this method when choosing verification during implementation, reviewing chan
 
 Name the observable behavior or contract, a supported triggering condition, and the relevant error a check must detect. Trace the input through the supported entry point when reachability matters. A contract can justify a test before any reported failure. A reproduced bug supplies useful evidence, but does not by itself require a new test file or case.
 
-Inspect nearby tests, assertions and applicable runs. Compare the behavior and failure conditions they distinguish, rather than counting tests or matching names. State what remains unsupported and what another check would add. Derive expectations from the agreement, contract or an independent example, not the production calculation repeated in an assertion.
+Inspect nearby assertions and applicable runs. Which failures can they detect? Derive the expected result from the agreement, a contract or an independent example. If two readings differ, pick an input that separates them. A discount for orders over 100 leaves an order of exactly 100 at full price. Copying the production calculation into the assertion can hide the same mistake on both sides.
+
+If a new test disagrees with the application, compare the promise with the actual input, setup, action and observation before editing either. Correct a mistaken test within the agreement and edit permissions. If the application violates the promise, preserve the failing case for the repair. Resolve available evidence first. Ask only about a remaining product choice that blocks the decision.
+
+Include reachable failures that change the promised result, prohibited effects or recovery options. Check the resulting state and what the user can do next. Group errors with the same guarantees.
+
+For gaps that remain, use the relevant guidance.
+
+- [Which cases expose the error?](test-cases.md) Use for rule scope, input combinations, equivalent results, operation order, interfaces and observable effects, including delays and retries.
+- [Which conditions can change the result?](test-conditions.md) Use for shared state, host settings, external services or browser input.
 
 ## Choose the smallest sufficient verification
 
@@ -17,15 +26,21 @@ Respect required repository gates. For the remaining question, choose among thes
 - Add a test when it protects a distinct outcome or boundary that existing tests cannot express clearly.
 - Use a one-time reproduction, inspection or manual check when it supplies sufficient evidence and a durable test would add disproportionate setup or maintenance cost. Preserve the result and its limits in the task's existing evidence account.
 
-Before grouping end-to-end cases, decide whether the project needs recurring end-to-end coverage for the workflow. Identify what users would lose if it broke and which failure a cheaper check would miss. A one-time run can verify the repair. Keep cases whose added protection justifies their ongoing cost.
+When a reminder or investigation reveals a hidden dependency or a recurring manual check, confirm the rule and its scope. Could a future change break it without a test failing? Include the risk of losing that knowledge in the value of a lasting check.
 
-When a result depends on earlier operations, state what must hold at each observable checkpoint. Compare the operation orders covered by existing tests. Use a fixed sequence if it exposes the remaining failure. Consider generated sequences when several orders threaten the same property and fixed examples would leave relevant combinations untested. Keep separate assertions for guarantees the property cannot detect.
+Balance the added protection against fixtures, mocks, dependencies, runtime, flakiness and maintenance. If a harness costs too much, seek a cheaper check or state the remaining gap. Keep broader infrastructure proposals separate.
 
-Weigh the additional protection against fixtures, mocks, dependencies, runtime, flakiness and maintenance through valid changes. Required checks and material unsupported behavior still need resolution. An expensive harness is a reason to seek a cheaper valid check, not proof that the behavior works. Separate this repair's verification from a broader testing-infrastructure proposal.
+Use the same criteria before retaining, replacing or removing tests. A duplicate pass adds little. A precise assertion on a snapshot, constant, empty result or mock call can protect a required format, default or boundary. Check whether it rejects a valid change for an incidental reason.
 
-When reviewing or assessing tests already present, apply the same comparison before recommending retention, extension, replacement or removal. A passing duplicate can add little protection. A precise assertion can enforce a real contract: snapshots, empty results, constants and mock calls are clues to inspect, not automatic defects. Ask whether a valid implementation change would fail the assertion for an irrelevant reason. Keep genuine wire formats, defaults and boundary obligations intact.
+If detection still matters and remains uncertain, use [test effectiveness](test-effectiveness.md). Reuse a relevant failure on the known defect and a pass on its valid repair.
 
-If detection ability remains uncertain and matters to the decision, use [test effectiveness](test-effectiveness.md). Reuse an applicable failure on the known defect followed by success on its valid repair. Additional fault injection is useful only for a remaining question.
+## Choose end-to-end journeys
+
+For a requested suite without a journey list, trace user goals from supported entry points, docs, examples and tests through state changes to observable outcomes. Group equivalent paths. Match each agreed critical outcome to the shortlist and existing evidence. Distinguish covered, explicitly deferred and missing outcomes.
+
+For each proposed journey, identify the promise it protects, what users lose if it breaks and which failure a cheaper check misses. Resolve scope from the request and project decisions. If a remaining choice blocks delivery, recommend a scope to the user and ask.
+
+Keep recurring end-to-end checks when the protection justifies their cost. A single run can verify a repair. Honor required checks and user priorities. Among remaining gaps, prioritize serious losses that are hard to reverse. Preserve all agreed cases.
 
 ## Carry the decision forward
 

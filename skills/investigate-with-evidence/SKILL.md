@@ -53,6 +53,8 @@ Before an experiment, state the uncertainty and which possible results would sup
 
 When reconstructing an experiment in a copied or archived workspace, resolve the source location and revision separately from the execution directory. Use the existing setup guidance and chosen entry point to check that required files and dependencies are present and runtime output locations are writable before starting the comparison. Limit this check to that experiment. Reuse prior setup checks when the source revision, entry-point requirements, and execution conditions have no changes relevant to those checks.
 
+If a third-party action remains unverified, check [which steps the provider’s test mode covers](references/test-conditions.md#environment-and-services).
+
 If a failure can change acceptance and a retry passes, keep both results. Compare the revisions, inputs, setup, timing and order. If the difference remains unexplained, choose the smallest check that separates the likely causes. Report what remains uncertain even when no record is required.
 
 Before substituting a smaller example, check that it exposes the same fault. Two inputs can fail the same assertion for different reasons. If that distinction affects the explanation or repair, keep enough to replay the original and compare both. Treat a different failure separately.

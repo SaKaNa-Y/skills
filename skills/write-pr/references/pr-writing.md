@@ -171,15 +171,15 @@ gains, even when tests pass. Omit unrelated checks and debugging history.
 Check whether an older assessment still applies to the final diff. Reuse a
 supported rating when the evidence still establishes its basis. A change in
 scope, shared callers, persistence or recovery can require a fresh judgment.
-If no Working Record exists, use an applicable assessment or assess the
-current patch with the [change-risk criteria](../../investigate-with-evidence/references/change-risk.md).
-If the fallback is unavailable and there
-is no project scale, explain the consequences and missing basis.
+When a fresh rating is needed, use the project scale first. If neither
+a current assessment nor a project scale is available, use the
+[shared change-risk criteria](../../investigate-with-evidence/references/change-risk.md).
+If material facts are missing, pursue an authorized check that could settle them.
 
-If material facts are missing, pursue an authorized check that could settle
-them. A discussion draft can keep the field with the specific gap, for
-example `Not yet rated for the final patch` followed by what needs checking.
-If the requested result needs a final rating, identify that part as pending.
+If the criteria are unavailable or evidence is insufficient, explain the
+consequences and the missing basis. A discussion draft can proceed with
+`Not yet rated for the final patch` and the next check. If the user needs
+a final rating, leave that rating pending until its basis is available.
 Formal record updates belong to the assessment or implementation workflow.
 
 ### Issue references
@@ -219,4 +219,4 @@ For local media, hand the publisher the files and their exact positions in
 the body (scenario and Before or After). Distinguish pending uploads from
 usable URLs. Keep needed copies available through publication and verification.
 For an authorized attachment publisher, include the [publication guide](../../implement-change/references/pr-publication.md)
-when `implement-change` is available. Its absence leaves the media handoff unchanged.
+when available. Otherwise hand off the same files and placement instructions without the guide.

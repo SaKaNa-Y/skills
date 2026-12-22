@@ -4,7 +4,6 @@ description: Assess Findings, Improvements and Explorations, preserve evidence a
 metadata:
   author: sakana
   version: "2026.12.22"
-  dependencies: references/dependencies.json
 ---
 
 # Assess Findings
@@ -13,7 +12,7 @@ Turn an observed finding into a supported judgment and a useful next-action reco
 
 If the user supplies only a PR, recover the finding from its stated purpose and linked records. Assess its impact, the proposed response and coverage of the original outcome. Select checks, delegated work and evidence from existing records by the same question: can this fact change the judgment about the original finding? State the remaining gap against that finding’s acceptance conditions. Leave other recorded defects and their repair decisions in their own records. A patch review or merge verdict requires a separate request.
 
-Use [investigate-with-evidence](../investigate-with-evidence/SKILL.md) for factual uncertainties that could change the judgment. Install both skills together. This workflow authorizes analysis and bounded investigation within the consuming task's permissions; repair and publication remain separate actions.
+Use [investigate-with-evidence](../investigate-with-evidence/SKILL.md) for factual uncertainties that could change the judgment. Install both skills together. If the method is missing, leave only the dependent judgment pending. Keep analysis and bounded investigation within the consuming task's permissions. Repair and publication require separate authorization.
 
 ## English output
 
@@ -28,7 +27,7 @@ identifiers, commands, original quotations, and historical evidence.
 
 ## 1. Establish the assessment and its owner
 
-Keep one accountable assessment owner for a bounded set of related findings or opportunities. The coordinator may assess directly or delegate under [coordination](references/coordination.md); reuse that owner and existing judgments across Just, Yak and Explore. Investigations return through the coordinator rather than recursively creating teams. Missing investigation support leaves only the dependent judgment pending.
+Keep one accountable assessment owner for a bounded set of related findings or opportunities. The coordinator may assess directly or delegate under [coordination](references/coordination.md). Reuse that owner and existing judgments across Just, Yak and Explore. Investigations return through the coordinator rather than recursively creating teams.
 
 Use an independent assessment when the user requests it, the evaluator chose the remedy, material counterevidence remains unexplained or competing interpretations change classification or scope. Name the judgment to recheck. The coordinator screens query results and guidance under the [independent input rules](references/coordination.md#independent-assessment-inputs) until the assessor records a first judgment. Ordinary evidence updates stay with the existing owner.
 
@@ -134,7 +133,7 @@ When the cost of an implementation leads you to consider dropping or delaying a 
 
 Before recommending that a constraint be removed or relaxed, trace what relies on it and what would enforce it after the change. Check a supported input that could invalidate the replacement guarantee. Use the result to choose the repair and its acceptance checks. Stop when the remaining uncertainty would not change that choice.
 
-When proposed or existing tests affect a repair recommendation or acceptance judgment, use the shared [test-value method](../investigate-with-evidence/references/test-value.md). An assessment without a patch does not require a test-suite audit.
+When proposed or existing tests affect a repair recommendation or acceptance judgment, use the shared [test-value method](../investigate-with-evidence/references/test-value.md). If the method is missing, identify which judgment remains pending. An assessment without a patch does not require a test-suite audit.
 
 When a dependency boundary affects the remedy, distinguish the evidence-supported defect location from the proposed intervention location. Explain what that intervention resolves and leaves unresolved, including meaningful compatibility or delivery trade-offs. Mark uncertain attribution explicitly; an effective consumer workaround establishes its tested scope, while upstream resolution needs its own evidence.
 
@@ -142,7 +141,7 @@ Before recommending that a consumer infer missing information, trace its input t
 
 A positive PR recommendation needs a concrete scenario and goal, a practical benefit from fixing a supported defect or making an improvement, a plausible change that achieves that goal in the appropriate owner, relevant tracker reconciliation, and no outstanding factual uncertainty that could overturn the recommendation. State reasoned benefits as reasoning when they have not been directly observed. Necessity is a stronger claim than worthwhile improvement; assess it only when the decision requires it. When a finding summary or the requested decision calls for priority, assess it using the method below. Yak requests this assessment by default for confirmed findings; other callers retain their reporting scope.
 
-When a concrete repair is proposed, apply the [change-risk criteria](../investigate-with-evidence/references/change-risk.md). Compare alternatives separately when risk affects the choice. With only an observed problem, leave repair risk open until a proposal exists. Carry the selected proposal, level, failure path and material assumptions into the handoff and any eligible primary record. If the shared reference is unavailable, use an applicable project scale or describe the consequences and identify the missing rating basis.
+When a concrete repair is proposed, apply the [change-risk criteria](../investigate-with-evidence/references/change-risk.md) when available. Compare alternatives separately when risk affects the choice. With only an observed problem, leave repair risk open until a proposal exists. Carry the selected proposal, level, failure path and material assumptions into the handoff and any eligible primary record. If the shared reference is unavailable, use an applicable project scale or describe the consequences and identify the missing rating basis.
 
 Choose the next action separately from priority. Recommend a scoped independent PR, a contribution to existing work, a specific check, a reasoned deferral or no change under the assessed conditions.
 
@@ -152,7 +151,7 @@ Use the related-work account to justify the contribution route, cite decisive di
 
 ### Assess suggested priority
 
-Use the [shared priority criteria](../investigate-with-evidence/references/suggested-priority.md). Give the level, the reason to act at that time and any material limits. Use the project's scale first. If neither scale is available, report **Priority undetermined** and identify the missing basis and next check.
+Use the project's scale first. Otherwise apply the [shared priority criteria](../investigate-with-evidence/references/suggested-priority.md). Give the level, the reason to act at that time and any material limits. If neither scale is available, report **Priority undetermined** and identify the missing basis and next check.
 
 Proceed when the recommendation follows from the assessed goal and evidence, with ownership and decision-relevant limits explicit, and any requested priority has a supported level or an explicit unresolved dependency.
 

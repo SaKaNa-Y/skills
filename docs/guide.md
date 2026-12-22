@@ -12,7 +12,7 @@ Install from this GitHub repository:
 npx skills@latest add SaKaNa-Y/skills
 ```
 
-The interactive installer discovers the available skills and lets you choose which ones and which detected agents to use. Installation is project-scoped by default. Select `investigate-with-evidence` alongside `assess-findings`, `review-change`, `expand-the-frame` or `challenge-the-claim`. These skills use it for factual investigation. Select `assess-findings` and `investigate-with-evidence` alongside `just-use-it`, `yak-shaving-triage`, `explore-new-capabilities` or `implement-change` for shared assessment, investigation and record methods. Setup also uses these dependencies for records. For ordinary change-risk review alone, install Setup with Investigate. These declared dependencies must be installed separately; the workflows do not install them at runtime.
+The interactive installer discovers the available skills and lets you choose which ones and which detected agents to use. Installation is project-scoped by default. Select `investigate-with-evidence` alongside `assess-findings`, `review-change`, `expand-the-frame` or `challenge-the-claim`. These skills use it for factual investigation. Select `assess-findings` and `investigate-with-evidence` alongside `just-use-it`, `yak-shaving-triage`, `explore-new-capabilities` or `implement-change` for shared assessment, investigation and record methods. Setup also uses these dependencies for records. For ordinary change-risk review alone, install Setup with Investigate. Install the skills you need before starting the workflow.
 
 Preview the available skills without installing anything:
 
@@ -38,7 +38,7 @@ For a complete task-specific combination and first invocation, start with [Just 
 
 This repository does not publish its own npm package. `npx` runs the general-purpose `skills` CLI, which installs the skill folders directly from GitHub.
 
-Each maintained skill includes a [direct dependency declaration](skill-dependencies.md). The installation recipes also include indirect dependencies where needed. For example, Implement Change can finish a local commit without Write PR. Drafting a PR title or description requires the Write PR method and its Simple English dependency. A declaration describes the instructions in that copy. It cannot install or invoke a skill.
+Check the [instructions for each task](skill-dependencies.md) in the installed `SKILL.md` and the Markdown files it links to. The recipes below include indirect dependencies. A local commit can finish without Write PR. Drafting a PR title or description needs its writing method and the external `simple-english` skill.
 
 ## Invoke Skills
 
@@ -48,7 +48,7 @@ Yak Shaving Triage supports model selection at the start of engineering tasks. A
 $prune-the-tree Help me implement this feature. Resolve routine choices yourself and ask me only about decisions that change the outcome.
 ```
 
-You can invoke compatible skills together. Each remains responsible for its own behavior. Declared assessment and evidence dependencies supply methods to their consuming task; they do not select that task’s goal or broaden its authority.
+You can invoke compatible skills together. Each remains responsible for its own behavior. Shared assessment and investigation methods follow the active task’s scope and permissions.
 
 ## Configure Defaults and Projects
 

@@ -4,7 +4,6 @@ description: Review a PR, branch, commit range or working-tree change against pr
 metadata:
   author: sakana
   version: "2026.12.22"
-  dependencies: references/dependencies.json
 ---
 
 # Review Change
@@ -17,7 +16,7 @@ For factual uncertainty that could change a finding, use [Investigate with Evide
 
 ## Response language
 
-A skill mention and a PR link carry no language request. Use the conversation language or the user's established language preference from the first update. Honor explicit language requests for the output they apply to. Use `simple-english` only for prose that will be in English and only when the skill is available. Preserve meaning, uncertainty, requirement strength, source quotations and requested formats.
+A skill mention and a PR link carry no language request. Use the conversation language or the user's established language preference from the first update. Honor explicit language requests for the output they apply to. For English prose, `simple-english` is optional. Use it when available. Otherwise write clear English and finish the review. Preserve meaning, uncertainty, requirement strength, source quotations and requested formats.
 
 ## 1. Identify the change
 
@@ -70,7 +69,7 @@ If a reviewer cannot run or its context isolation cannot be confirmed, record wh
 
 ### Inspect the change
 
-Use the [change-risk criteria](../investigate-with-evidence/references/change-risk.md) to judge the actual patch independently and choose the depth of inspection. A direct review can make the first rating. If the reference is unavailable, use an applicable project scale or explain the consequences and missing rating basis. The reviewer assignments above apply at every level.
+Use the [change-risk criteria](../investigate-with-evidence/references/change-risk.md) when available to judge the actual patch independently and choose the depth of inspection. A direct review can make the first rating. If the reference is unavailable, use an applicable project scale or explain the consequences and missing rating basis. The reviewer assignments above apply at every level.
 
 For changes with several behaviors or shared boundaries, organize inspection by observable outcomes, contracts and behavior that must remain intact. Connect each to changed code, necessary unchanged context and shared dependencies. Use failure consequences and unresolved questions to choose focused checks and review depth. Check interactions between these behaviors as well as each behavior itself. Keep the selected change covered by both axes. A small change can keep this reasoning inline.
 
@@ -89,7 +88,7 @@ For a promise the patch adds, identify who relies on it and what that consumer c
 
 To judge whether a particular change is needed, compare the full patch with an alternative that omits or replaces that part while keeping the rest of the repair. Use the same caller, input and agreed outcome. Trace where the alternatives would behave differently and whether the supported workflow reaches that condition. If source and contract settle it, use that evidence. If the recommendation still turns on runtime behavior, a supported platform or public types, run the smallest check that can distinguish those alternatives.
 
-When reviewing changed tests or a claimed coverage gap, use the shared [test-value method](../investigate-with-evidence/references/test-value.md) within the selected scope.
+When reviewing changed tests or a claimed coverage gap, use the shared [test-value method](../investigate-with-evidence/references/test-value.md) within the selected scope. If it is missing, identify the unresolved test evaluation and continue the supported review.
 
 When changed end-to-end cases are worth keeping and repeat costly setup, compare their required starting states, the failure each assertion detects, and the states their assertions establish. Look for two parts of one user workflow where the first ends at a valid starting state for the second. Weigh the setup saved against cold-start coverage, state leakage and failure isolation. Keep separate cases when the independent start or distinct failure justifies it.
 

@@ -4,7 +4,6 @@ description: Guard engineering tasks against yak shaving. Capture independent ob
 metadata:
   author: sakana
   version: "2026.12.22"
-  dependencies: references/dependencies.json
 ---
 
 # Yak Shaving Triage
@@ -30,7 +29,7 @@ identifiers, commands, original quotations, and historical evidence.
 
 When capturing a side finding, compare its outcome with the parent lookup before deciding whether to reuse a record. Inherit the parent history gate. When it opens, reuse a matching receipt or query for the side finding and pass the result to the coordinator. Follow the shared [relationship lookup, handoff and save rules](../assess-findings/references/records.md#use-the-relationship-map).
 
-Read the [records contract](../assess-findings/references/records.md#resolve-the-destination-and-authority) to resolve the user-selected repository, project identity, save/commit authority and [Records v1 declaration](../assess-findings/references/records.md#check-the-collection) within the history gate. Reuse configuration; if the destination is missing, ask once while continuing the main task. Preserve unsaved observations with that blocker until it is resolved. Read prior findings only when the active task's history gates permit it. Setup is optional and is not invoked automatically.
+Read the [records contract](../assess-findings/references/records.md#resolve-the-destination-and-authority) to resolve the user-selected repository, project identity, save/commit authority and [Records v1 declaration](../assess-findings/references/records.md#check-the-collection) within the history gate. Reuse configuration. If the destination is missing, ask once while continuing the main task. If the contract or destination is unavailable, preserve unsaved observations with the blocker and continue feasible main work. Read prior findings only when the active task's history gates permit it. Setup is optional and is not invoked automatically.
 
 When triaging a concrete project clue, consult the matched [project guidance](../assess-findings/references/records.md#read-project-guidance) within the main task’s history limits. Reuse guidance the coordinator already read.
 
@@ -42,7 +41,7 @@ Once history opens, [match the observation](../assess-findings/references/record
 
 ## 2. Assess and reconcile without duplicate work
 
-Use the shared [coordination method](../assess-findings/references/coordination.md). The coordinator chooses direct work or a bounded worker by task fit, rather than requiring a separate agent for each role. A discovery worker checks one concrete clue; an Assess owner judges the finding and its relationships; a reconciliation worker searches existing records and implementation coverage. These assignments have distinct questions and reuse existing results. None independently repairs the side problem or publishes it.
+Use the shared [coordination method](../assess-findings/references/coordination.md). If it is missing, report the gap and leave unsupported judgments pending. The coordinator can handle each question directly or assign a bounded role. A discovery worker checks one concrete clue. An Assess owner judges the finding and its relationships. A reconciliation worker searches existing records and implementation coverage. These assignments have distinct questions and reuse existing results. None independently repairs the side problem or publishes it.
 
 Before canonical tracker research, check [search eligibility](references/issue-capture.md#wait-for-search-eligibility). When eligible and independent search can proceed while the main task continues, use [background reconciliation](references/background-reconciliation.md). Otherwise perform a bounded search at a suitable checkpoint or retain it with a reason and next action. Closed gates apply to workers too. Revisit pending work on gate changes, resumption and completion.
 

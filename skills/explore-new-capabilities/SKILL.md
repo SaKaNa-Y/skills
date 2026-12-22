@@ -5,7 +5,6 @@ disable-model-invocation: true
 metadata:
   author: sakana
   version: "2026.12.22"
-  dependencies: references/dependencies.json
 ---
 
 # Explore New Capabilities
@@ -33,9 +32,9 @@ When history access permits, query by user scenario across projects before choos
 
 Use the permitted project guidance, examples, and public capabilities to identify users, their situations, intended results, and the part the project serves. Treat this task understanding as provisional and revise it when later evidence conflicts. Establish enough context to choose useful tasks before tracing their implementation. Use the user's supplied direction, role, and available effort. Ask only for missing context that changes the exploration scope.
 
-When the user also selects Just Use It, follow its [outcome scope](../just-use-it/SKILL.md#establish-the-outcome-scope) before usage and preserve its source and tracker gates. Just owns usage completion; Explore owns the discovery decision that follows. Otherwise, read relevant source as part of project grounding.
+When the user also selects Just Use It, follow its [outcome scope](../just-use-it/SKILL.md#establish-the-outcome-scope) before usage and preserve its source and tracker gates. Just owns usage completion. Explore owns the discovery decision that follows. If the scope instructions are missing, leave the usage audit pending and continue research within those gates. When working without Just, read relevant source as part of project grounding.
 
-Use [Assess Findings](../assess-findings/SKILL.md), installed with `investigate-with-evidence`, for common evidence, relationship and action judgment. Read its [records contract](../assess-findings/references/records.md#resolve-the-destination-and-authority) on project entry to resolve configured history. Within the active history limits, reconcile the root overview, project overview and relevant primary records, qualify current evidence, and handle saves, delivery and lifecycle. Reuse configured paths without another question; when unavailable, continue project grounding but defer presenting a new opportunity until its history can be checked and saved. Missing assessment support leaves the judgment pending rather than claimed complete.
+Use [Assess Findings](../assess-findings/SKILL.md), installed with `investigate-with-evidence`, for common evidence, relationship and action judgment. Read its [records contract](../assess-findings/references/records.md#resolve-the-destination-and-authority) on project entry to resolve configured history. Within the active history limits, reconcile the root overview, project overview and relevant primary records, qualify current evidence, and handle saves, delivery and lifecycle. Reuse configured paths. If the Records method or destination is missing, continue project grounding and defer presenting a new opportunity until its history can be checked and saved. Leave any unsupported assessment pending.
 
 Read the matched [project guidance](../assess-findings/references/records.md#read-project-guidance) before choosing discovery scenarios, within the active history limits.
 
@@ -89,7 +88,7 @@ At each material discovery checkpoint, save the examined leads, judgments and ne
 
 ### Delegate a factual question when useful
 
-Use the shared [coordination method](../assess-findings/references/coordination.md) when an independent question about the user scenario, alternatives, prior work or feasibility merits a research worker. Give it the current opportunity, the decision-changing question, relevant records and phase permissions, allowed checks and a stopping condition. It returns evidence, limits and record-update suggestions; it does not choose a different opportunity, implement the product or write shared records. Keep the user discussion with the main agent and send material results to the same Assess owner. Small or tightly coupled research stays inline.
+Use the shared [coordination method](../assess-findings/references/coordination.md) when an independent question about the user scenario, alternatives, prior work or feasibility merits a research worker. Give it the current opportunity, the decision-changing question, relevant records and phase permissions, allowed checks and a stopping condition. The worker returns evidence, limits and record-update suggestions. It cannot choose a different opportunity, implement the product or write shared records. Keep the user discussion with the main agent and send material results to the same Assess owner. Keep small or tightly coupled research inline. If the coordination method is missing, do the research inline or report which assignment remains blocked.
 
 ## 3. Discuss the selected direction
 

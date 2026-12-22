@@ -5,7 +5,6 @@ disable-model-invocation: true
 metadata:
   author: sakana
   version: "2026.12.22"
-  dependencies: references/dependencies.json
 ---
 
 # Setup Sakana Skills
@@ -25,7 +24,7 @@ identifiers, commands, original quotations, and historical evidence.
 
 ## 1. Inspect effective guidance
 
-Read applicable user-level and project `AGENTS.md`, `CLAUDE.md` and their pointers, including `docs/agents/` when present. Verify the selected clients' actual instruction locations rather than inventing a native configuration key. Inspect repository identity and installed consumers' requirements. Distinguish records from canonical issues, evaluation fixtures and private evolution history. For English output, inspect existing writing policies and any installed `simple-english` skill. Its absence does not block configuration. If present, check access from each selected client.
+Read applicable user-level and project `AGENTS.md`, `CLAUDE.md` and their pointers, including `docs/agents/` when present. Verify the selected clients' actual instruction locations rather than inventing a native configuration key. Inspect repository identity and installed consumers' requirements. Distinguish records from canonical issues, evaluation fixtures and private evolution history. For English output, inspect existing writing policies. Configuring `simple-english` is optional. Check access from each selected client and include a pointer only where the skill is readable.
 
 Resolve settings from the current explicit instruction, then project overrides, then global defaults. Record the source of each effective value. Existing user-selected record locations and commit permissions remain valid within their stated scope. Detect conflicting guidance, duplicate pointers and shared or symlinked files before editing.
 
@@ -65,7 +64,7 @@ Apply only approved configuration. Verify pointers from each selected entrypoint
 
 For a configured risk policy, trace an ordinary repair with no selected skill and a project with its own scale. Verify that each client can read the guide and distinguish the reported grade from its reviewer choice.
 
-For Records, follow the installed [shared entry point](../assess-findings/references/records.md#check-the-collection) from each client. Confirm that the guidance covers the available relationship lookup, save procedure and validation gaps. Report any checks deferred by the history gate.
+For Records, follow the installed [shared entry point](../assess-findings/references/records.md#check-the-collection) from each client. If it is missing, report the gap and leave that client's Records pointer unverified. Confirm that the guidance covers the available relationship lookup, save procedure and validation gaps. Report any checks deferred by the history gate.
 
 Re-read the result as a second setup pass: unchanged guidance should require no further edits. Report changed files, global versus project effect, consumers and unverified access. Do not create findings, publish issues, migrate history or schedule synchronization as part of setup.
 

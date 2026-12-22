@@ -2,7 +2,7 @@
 
 Apply the main workflow’s execution choice to existing Capability Groups and Vertical Capability Slices. Each executor performs real user journeys, variations, and exploration. The main agent retains combined coverage, target identity, phase transitions, and the final report.
 
-Read the shared [coordination contract](../../assess-findings/references/coordination.md) for assignment context, evidence updates and ownership transfer. The usage-specific rules below also apply.
+Read the shared [coordination contract](../../assess-findings/references/coordination.md) for assignment context, evidence updates and ownership transfer. If the contract is missing, keep feasible work with the main agent. Apply the following rules to delegated work.
 
 ## Assign a Slice
 

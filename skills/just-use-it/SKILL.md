@@ -5,7 +5,6 @@ disable-model-invocation: true
 metadata:
   author: sakana
   version: "2026.12.22"
-  dependencies: references/dependencies.json
 ---
 
 # Just Use It
@@ -37,7 +36,7 @@ Identify the target, its intended user, its user-facing documentation, and the e
 
 ### Establish the outcome scope
 
-At entry, resolve the configured records destination, save authority and target repository through the [record contract](../assess-findings/references/records.md#resolve-the-destination-and-authority). Read [coverage records](../assess-findings/references/coverage-records.md) before selecting routes or creating the batch. Reuse known settings; a missing destination or permission leaves persistence pending while independent usage can proceed.
+At entry, resolve the configured records destination, save authority and target repository through the [record contract](../assess-findings/references/records.md#resolve-the-destination-and-authority). Read [coverage records](../assess-findings/references/coverage-records.md) before selecting routes or creating the batch. Reuse known settings. If the Records method, destination or permission is missing, continue permitted usage and leave the affected lookups and saves pending.
 
 For ordinary usage, read the matched [project guidance](../assess-findings/references/records.md#read-project-guidance) before choosing routes. For independent discovery, defer the whole file until the Audit Reconciliation Gate opens. Apply that limit to workers too.
 

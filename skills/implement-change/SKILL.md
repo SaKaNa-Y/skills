@@ -5,7 +5,6 @@ disable-model-invocation: true
 metadata:
   author: sakana
   version: "2026.12.22"
-  dependencies: references/dependencies.json
 ---
 
 # Implement Change
@@ -14,7 +13,13 @@ Use this skill only when the user explicitly selects it by name. A request to im
 
 Deliver the selected outcome through code, evidence and a Draft PR, with progress written back to existing authorized Records. Honor a narrower requested endpoint such as local changes or a commit. Merging PRs, deploying and releasing are outside this workflow.
 
-Use Assess Findings and its Investigate with Evidence dependency for shared records and decision-changing factual gaps. Reuse an existing assessment; implementing an agreed request does not require running discovery first. Read the [records contract](../assess-findings/references/records.md#resolve-the-destination-and-authority) when source records or configured history exist and [coordination](../assess-findings/references/coordination.md) before assigning work. If a dependency is unavailable, report the missing method and continue only work whose scope and evidence remain supported; do not claim its checks occurred.
+An agreed request needs no prior discovery run. Reuse any existing assessment.
+
+- For factual gaps that could change the implementation, use [Investigate with Evidence](../investigate-with-evidence/SKILL.md).
+- When source records or configured history exist, read the Assess Findings [records contract](../assess-findings/references/records.md#resolve-the-destination-and-authority).
+- Before assigning work, read the [coordination method](../assess-findings/references/coordination.md). If it is missing, keep supported work with the current owner.
+
+Report any missing method and leave the affected checks, lookups or saves pending. Continue only work supported by the available evidence.
 
 ## English output
 
@@ -44,7 +49,7 @@ Before editing, use the proposed mechanism to identify affected behavior. If the
 
 When changing a shared transformation, comparator, cache or derived state, trace how relevant inputs are created, transformed, updated and consumed again. Use those paths to identify preservation conditions and discriminating checks in the existing agreement. Stop at the paths needed to establish the change's impact; a local wording edit needs only proportionate inspection.
 
-When the repair takes shape, use the [change-risk criteria](../investigate-with-evidence/references/change-risk.md) to choose checks before editing. Recheck the assumptions behind an earlier proposal rating or make the first assessment here. Identify a failure the checks must distinguish. If the criteria are unavailable, use an applicable project scale or explain the consequences and missing rating basis.
+When the repair takes shape, use the [change-risk criteria](../investigate-with-evidence/references/change-risk.md) when available to choose checks before editing. Recheck the assumptions behind an earlier proposal rating or make the first assessment here. Identify a failure the checks must distinguish. If the criteria are unavailable, use an applicable project scale or explain the consequences and missing rating basis.
 
 Investigate factual gaps. Ask the user only about unresolved behavior or scope decisions that block correct implementation. A positive Assess recommendation alone is not authorization to select new product behavior. A direct, sufficiently clear implementation request can supply the agreement without a record or a new spec.
 

@@ -4,7 +4,6 @@ description: Resolve a bounded factual question through matching sources and, wh
 metadata:
   author: sakana
   version: "2026.12.22"
-  dependencies: references/dependencies.json
 ---
 
 # Investigate with Evidence
@@ -28,7 +27,7 @@ identifiers, commands, original quotations, and historical evidence.
 
 Ordinary factual questions need no Records dependency. For a question that uses Records, respect the caller's history gate.
 While history is closed, defer record access, including project guidance and indexes.
-When it opens, use the shared Records instructions from `assess-findings` in the active installation or selected checkout.
+When it opens, use the [Records instructions](../assess-findings/references/records.md) from `assess-findings` in the active installation or selected checkout.
 If unavailable, report the missing method and leave dependent lookups, judgments and saves pending.
 Continue with permitted handoff evidence and independent sources. Do not install skills during the investigation.
 

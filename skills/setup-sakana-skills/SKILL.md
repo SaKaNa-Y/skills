@@ -5,6 +5,7 @@ disable-model-invocation: true
 metadata:
   author: sakana
   version: "2026.12.22"
+  dependencies: references/dependencies.json
 ---
 
 # Setup Sakana Skills

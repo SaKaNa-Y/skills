@@ -4,7 +4,8 @@ description: Make substantive questions and answers understandable and actionabl
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.11.06"
+  version: "2026.12.22"
+  dependencies: references/dependencies.json
 ---
 
 # Make It Land

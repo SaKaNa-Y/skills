@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "dependencies": [
+    {
+      "name": "assess-findings",
+      "provider": {"repository": "https://github.com/SaKaNa-Y/skills", "path": "skills/assess-findings"},
+      "required": true,
+      "when": "Configuring Records for supported clients",
+      "unavailable": "Report the missing Records instructions and leave the pointer unverified.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "For Records, follow the installed [shared entry point](../assess-findings/references/records.md#check-the-collection)"
+      }
+    },
+    {
+      "name": "investigate-with-evidence",
+      "provider": {"repository": "https://github.com/SaKaNa-Y/skills", "path": "skills/investigate-with-evidence"},
+      "required": true,
+      "when": "Configuring ordinary change-risk review",
+      "unavailable": "Report the missing guide before writing its pointer.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "When configuring ordinary code changes, locate the installed [change-risk guide](../investigate-with-evidence/references/change-risk.md)"
+      }
+    },
+    {
+      "name": "simple-english",
+      "required": false,
+      "when": "Configuring English writing support",
+      "unavailable": "Continue configuration without a pointer to an unavailable skill.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "For English output, inspect existing writing policies and any installed `simple-english` skill. Its absence does not block configuration."
+      }
+    },
+    {
+      "name": "simple-english",
+      "required": false,
+      "when": "Writing or revising English prose",
+      "unavailable": "Write clear English and continue normally.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "`simple-english` is optional. If it is installed and readable, use it when writing or revising English prose."
+      }
+    }
+  ]
+}

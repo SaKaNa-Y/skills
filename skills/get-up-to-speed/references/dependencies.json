@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "dependencies": [
+    {
+      "name": "simple-english",
+      "required": false,
+      "when": "Writing or revising English prose",
+      "unavailable": "Write clear English and continue normally.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "`simple-english` is optional. If it is installed and readable, use it when writing or revising English prose."
+      }
+    }
+  ]
+}

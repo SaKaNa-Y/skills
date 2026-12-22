@@ -4,6 +4,7 @@ description: Assess Findings, Improvements and Explorations, preserve evidence a
 metadata:
   author: sakana
   version: "2026.12.22"
+  dependencies: references/dependencies.json
 ---
 
 # Assess Findings

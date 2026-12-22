@@ -4,6 +4,7 @@ description: Resolve a bounded factual question through matching sources and, wh
 metadata:
   author: sakana
   version: "2026.12.22"
+  dependencies: references/dependencies.json
 ---
 
 # Investigate with Evidence

@@ -4,7 +4,8 @@ description: Find where an existing project can serve new use cases while keepin
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.20"
+  version: "2026.12.22"
+  dependencies: references/dependencies.json
 ---
 
 # Set Theory for Projects

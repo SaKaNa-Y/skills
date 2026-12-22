@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "dependencies": [
+    {
+      "name": "assess-findings",
+      "provider": {"repository": "https://github.com/SaKaNa-Y/skills", "path": "skills/assess-findings"},
+      "required": true,
+      "when": "Checking audit history and saving coverage, including runs without findings",
+      "unavailable": "Continue permitted usage and keep coverage persistence pending.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "Read [coverage records](../assess-findings/references/coverage-records.md) before selecting routes or creating the batch."
+      }
+    },
+    {
+      "name": "assess-findings",
+      "provider": {"repository": "https://github.com/SaKaNa-Y/skills", "path": "skills/assess-findings"},
+      "required": true,
+      "when": "Qualifying findings and recommending actions",
+      "unavailable": "Continue feasible usage and preserve the unassessed packets.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "Use [assess-findings](../assess-findings/SKILL.md) for evidence qualification and action recommendations"
+      }
+    },
+    {
+      "name": "assess-findings",
+      "provider": {"repository": "https://github.com/SaKaNa-Y/skills", "path": "skills/assess-findings"},
+      "required": true,
+      "when": "Delegating a usage assignment",
+      "unavailable": "Retain feasible usage with the main agent.",
+      "evidence": {
+        "file": "references/delegated-usage.md",
+        "quote": "Read the shared [coordination contract](../../assess-findings/references/coordination.md) for assignment context, evidence updates and ownership transfer."
+      }
+    },
+    {
+      "name": "yak-shaving-triage",
+      "provider": {"repository": "https://github.com/SaKaNa-Y/skills", "path": "skills/yak-shaving-triage"},
+      "required": true,
+      "when": "Reporting findings when Yak Shaving Triage is also active",
+      "unavailable": "Keep the audit report. Leave the requested joint findings section pending.",
+      "evidence": {
+        "file": "references/finding-packets.md",
+        "quote": "When Yak is co-active, use its [outcome reporting contract](../../yak-shaving-triage/references/issue-capture.md#report-the-outcome)"
+      }
+    },
+    {
+      "name": "simple-english",
+      "required": false,
+      "when": "Writing or revising English prose",
+      "unavailable": "Write clear English and continue normally.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "`simple-english` is optional. If it is installed and readable, use it when writing or revising English prose."
+      }
+    }
+  ]
+}

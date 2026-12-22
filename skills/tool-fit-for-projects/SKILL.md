@@ -4,7 +4,8 @@ description: Compare tools for a specific need or find where a tool can improve 
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.20"
+  version: "2026.12.22"
+  dependencies: references/dependencies.json
 ---
 
 # Tool Fit for Projects

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "dependencies": [
+    {
+      "name": "assess-findings",
+      "provider": {"repository": "https://github.com/SaKaNa-Y/skills", "path": "skills/assess-findings"},
+      "required": true,
+      "when": "Resolving the Records destination and capturing side findings within the history gate",
+      "unavailable": "Preserve pending observations and continue feasible main work.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "Read the [records contract](../assess-findings/references/records.md#resolve-the-destination-and-authority)"
+      }
+    },
+    {
+      "name": "assess-findings",
+      "provider": {"repository": "https://github.com/SaKaNa-Y/skills", "path": "skills/assess-findings"},
+      "required": true,
+      "when": "Qualifying findings, deciding relationships and recommending actions",
+      "unavailable": "Leave the judgment pending and continue feasible main work.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "Use [Assess Findings](../assess-findings/SKILL.md), installed with `investigate-with-evidence`, for qualification, relationships and recommendations."
+      }
+    },
+    {
+      "name": "assess-findings",
+      "provider": {"repository": "https://github.com/SaKaNa-Y/skills", "path": "skills/assess-findings"},
+      "required": true,
+      "when": "Coordinating assessment and reconciliation",
+      "unavailable": "Report the missing method and leave unsupported judgments pending.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "Use the shared [coordination method](../assess-findings/references/coordination.md)."
+      }
+    },
+    {
+      "name": "simple-english",
+      "required": false,
+      "when": "Writing or revising English prose",
+      "unavailable": "Write clear English and continue normally.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "`simple-english` is optional. If it is installed and readable, use it when writing or revising English prose."
+      }
+    }
+  ]
+}

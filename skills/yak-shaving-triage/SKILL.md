@@ -4,6 +4,7 @@ description: Guard engineering tasks against yak shaving. Capture independent ob
 metadata:
   author: sakana
   version: "2026.12.22"
+  dependencies: references/dependencies.json
 ---
 
 # Yak Shaving Triage

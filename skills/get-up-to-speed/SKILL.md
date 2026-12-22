@@ -4,7 +4,8 @@ description: Deliver a complete, self-contained quickstart guide with runnable e
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.11.02"
+  version: "2026.12.22"
+  dependencies: references/dependencies.json
 ---
 
 # Get Up to Speed

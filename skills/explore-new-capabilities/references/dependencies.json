@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "dependencies": [
+    {
+      "name": "assess-findings",
+      "provider": {"repository": "https://github.com/SaKaNa-Y/skills", "path": "skills/assess-findings"},
+      "required": true,
+      "when": "Checking project history and maintaining exploration records within the history gate",
+      "unavailable": "Continue project research. Defer presenting a new opportunity until history can be checked and the opportunity saved.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "Read its [records contract](../assess-findings/references/records.md#resolve-the-destination-and-authority) on project entry"
+      }
+    },
+    {
+      "name": "assess-findings",
+      "provider": {"repository": "https://github.com/SaKaNa-Y/skills", "path": "skills/assess-findings"},
+      "required": true,
+      "when": "Assessing an opportunity and its relationships",
+      "unavailable": "Leave the assessment pending.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "Use [Assess Findings](../assess-findings/SKILL.md), installed with `investigate-with-evidence`, for common evidence, relationship and action judgment."
+      }
+    },
+    {
+      "name": "assess-findings",
+      "provider": {"repository": "https://github.com/SaKaNa-Y/skills", "path": "skills/assess-findings"},
+      "required": true,
+      "when": "Delegating an independent research question",
+      "unavailable": "Keep independent research inline or report the missing coordination method.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "Use the shared [coordination method](../assess-findings/references/coordination.md) when an independent question"
+      }
+    },
+    {
+      "name": "just-use-it",
+      "provider": {"repository": "https://github.com/SaKaNa-Y/skills", "path": "skills/just-use-it"},
+      "required": true,
+      "when": "Setting the usage scope when the user also selects Just Use It",
+      "unavailable": "Continue permitted project research. Preserve active source and tracker limits and leave the usage audit pending.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "When the user also selects Just Use It, follow its [outcome scope](../just-use-it/SKILL.md#establish-the-outcome-scope) before usage"
+      }
+    },
+    {
+      "name": "simple-english",
+      "required": false,
+      "when": "Writing or revising English prose",
+      "unavailable": "Write clear English and continue normally.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "`simple-english` is optional. If it is installed and readable, use it when writing or revising English prose."
+      }
+    }
+  ]
+}

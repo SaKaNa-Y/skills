@@ -4,6 +4,7 @@ description: Review a PR, branch, commit range or working-tree change against pr
 metadata:
   author: sakana
   version: "2026.12.22"
+  dependencies: references/dependencies.json
 ---
 
 # Review Change

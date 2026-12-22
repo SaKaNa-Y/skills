@@ -38,6 +38,8 @@ For a complete task-specific combination and first invocation, start with [Just 
 
 This repository does not publish its own npm package. `npx` runs the general-purpose `skills` CLI, which installs the skill folders directly from GitHub.
 
+Each maintained skill includes a [direct dependency declaration](skill-dependencies.md). The installation recipes also include indirect dependencies where needed. For example, Implement Change can finish a local commit without Write PR. Drafting a PR title or description requires the Write PR method and its Simple English dependency. A declaration describes the instructions in that copy. It cannot install or invoke a skill.
+
 ## Invoke Skills
 
 Yak Shaving Triage supports model selection at the start of engineering tasks. Assess Findings supports model selection for findings and opportunities and is reached by Just Use It, Yak Shaving Triage and Explore New Capabilities. Implement Change requires explicit user selection; an implementation request alone does not activate it. Investigate with Evidence supports bounded factual questions and is their assessment method as well as a dependency of Expand the Frame and Challenge the Claim. These shared methods also accept direct invocation. Review Change supports model selection for a specified change and is used by Implement Change when installed. Its shared factual-check method is Investigate with Evidence. The remaining entrypoints retain their explicit-selection policy. Automatic selection depends on the host and task matching; it is not a guaranteed startup hook. The examples use the `$skill-name` convention; use the equivalent explicit-invocation syntax supported by your agent.

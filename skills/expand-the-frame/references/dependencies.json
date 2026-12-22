@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "dependencies": [
+    {
+      "name": "investigate-with-evidence",
+      "provider": {"repository": "https://github.com/SaKaNa-Y/skills", "path": "skills/investigate-with-evidence"},
+      "required": true,
+      "when": "Resolving a fact that could change a direction, its options or the recommendation",
+      "unavailable": "Leave the investigation pending and continue with directions supported by existing evidence.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "When a factual uncertainty could change a direction, its options, or the recommendation, use [investigate-with-evidence](../investigate-with-evidence/SKILL.md)."
+      }
+    },
+    {
+      "name": "simple-english",
+      "required": false,
+      "when": "Writing or revising English prose",
+      "unavailable": "Write clear English and continue normally.",
+      "evidence": {
+        "file": "SKILL.md",
+        "quote": "`simple-english` is optional. If it is installed and readable, use it when writing or revising English prose."
+      }
+    }
+  ]
+}

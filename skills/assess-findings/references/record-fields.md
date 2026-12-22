@@ -10,6 +10,10 @@ Start with one level-one title, then `## Current summary` with `ID` and `Assessm
 
 Choose `confirmed`, `suspected`, `proposed`, `disproved` or `unknown` for the assessment. Move superseded instructions into history.
 
+Preserve the original observation, Markdown and evidence across updates. If an assessment explanation holds the only copy of the initial sentence, retain that sentence in the earlier account before replacing it. Date the change of judgment and explain what changed. Keep the latest assessment in the summary.
+
+Keep full descriptive Markdown separate from formal fields. Under a separate heading such as `## Initial observation`, quote each line of a simple example, including blank lines. A quoted link definition can change links elsewhere in the record. For arbitrary pasted Markdown, reference definitions or links that must remain verbatim, use a literal code fence longer than any run of its delimiter in the source. Keep navigable evidence links outside that fence. Before a repair that moves link targets, preserve a verbatim copy of any earlier description whose links could change. Preserve the content and any inner fences exactly. Begin a summary explanation with prose so a leading code span cannot become an attribute. Compare the recovered description with the source. Check the resolved targets of deliveries, checks and evidence links. Verify that sample headings, decisions, actions, results and relationships added no formal facts or graph edges. If the comparison fails, preserve the draft outside the primary until resolved.
+
 ## Write structured fields
 
 Start each summary field, `Decision`, `Check` and `Shared result` in a top-level Markdown list item. Put the exact bold label first. Put the values and attributes in consecutive code spans immediately after the label. The first link or prose ends that sequence. Keep each summary field or decision in one paragraph.
@@ -34,7 +38,7 @@ Use `Options` for actual alternatives in the summary. Add `recommend=no-change` 
 
 Keep each remaining instruction once in `Next action`. Mark an immediate instruction with `now`. Omit it when a pending decision or the review state supplies the whole next step. Replace or retire it on completion, cancellation or a change of plan. Use `after-merge` for a separate integration plan. Keep a pause and its resume condition with the decision. Report an unknown step as a gap. Keep routine suggestions separate from instructions.
 
-Add a `Delivery` with its role (`fix`, `alternative`, `reproduction` or `reference`), ownership (`ours`, `external` or `unknown`), link and scope. Put the target link first. Use separate items for different PRs. Keep the link across pushes. Preserve dated delivery evidence and its source.
+Add a `Delivery` with its role (`fix`, `alternative`, `reproduction` or `reference`), ownership (`ours`, `external` or `unknown`), link and scope. Put the target link first. Use separate items for different PRs. Keep the link across pushes. Preserve dated delivery evidence and its source. With several fixes, keep each target's role, cases and review separate. The combined status may be uncertain. A single fix PR is the default merge condition for `after-merge`. Link additional required PRs in that instruction. With multiple fixes, name the required set explicitly or keep it unresolved. A reference link alone adds no condition. Reading a record grants no permission for live checks.
 
 For `Archive`, give the original kind (`finding`, `improvement` or `exploration`), outcome (`resolved`, `unresolved`, `partial` or `unknown`), known `on` date and reason. Use this field only in the archive. When reopening, remove it from the summary and keep its substance in dated prose. For example, after verifying both cases on the integrated build, retire the completed Work and plans and add the following item.
 

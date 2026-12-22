@@ -114,7 +114,7 @@ These skills create evidence and decision checkpoints. They stop before implemen
 
 **You get:** A slice-first Usage-First Audit that completes real user journeys, then reads source for missed public capabilities and runnable environments that expose meaningful component states or integrations. Usage evidence reaches Assess early; source investigation and tracker checks wait for the audit gates. The report includes coverage, replayable observations, assessed defects, improvement opportunities, unresolved observations, and excluded claims.
 
-Just saves version-bound coverage under your configured records authority even when an audit finds no problems, without requiring Yak. Each target repository has its own coverage index linked to batch evidence. Later use reads that history to select new depth or affected revalidation; reuse keeps the original execution revision and date. Actual source and artifact identities distinguish an executed result from a current applicability judgment.
+Just saves version-bound coverage under your configured records authority even when an audit finds no problems, without requiring Yak. Each project has its own coverage index linked to batch evidence. When projects share a repository, keep their coverage separate and identify the repository and revision in each run. Later use reads that history to select new depth or affected revalidation; reuse keeps the original execution revision and date. Actual source and artifact identities distinguish an executed result from a current applicability judgment.
 
 Continuation uses relevant records to choose routes without replacing actual usage or free exploration. An explicitly independent audit defers historical findings and preserves the original phase gates; prior exposure is reported honestly.
 
@@ -458,7 +458,9 @@ Add future combinations here with their intended outcome, division of responsibi
 
 ## Records compatibility
 
-The [shared procedure](../skills/assess-findings/references/records.md#check-the-collection) requires Records v1. The root `records.json` identifies the collection and its projects. Each independent outcome has a [primary record](../skills/assess-findings/references/record-fields.md) in `record.md`. Browsing reads the saved account offline. A missing or invalid declaration stops record access.
+The [shared procedure](../skills/assess-findings/references/records.md#check-the-collection) requires Records v1. The root `records.json` identifies the collection and its projects. Each independent outcome has a [primary record](../skills/assess-findings/references/record-fields.md) in `record.md`. Browsing reads the saved account offline. A missing or invalid required declaration stops record access. The optional `name` and `repositoryUrl` help identify each project. An older entry with only `id` and `path` still works. A malformed detail produces a warning without hiding the rest of the project.
+
+For example, two projects named Journey Planner can share a repository. Use the selected project or the one containing a known record. When only the repository is known, [compare all matches offline](../skills/assess-findings/references/records.md#locate-the-project-and-record). The older full repository ID convention applies only to entries without a repository address. If two projects match, choose by stable ID and relative directory before reading a guide, numbering a record or saving coverage.
 
 Use the [setup guidance](../skills/setup-sakana-skills/references/records.md) to point a client at its installed copy. An authorized writer registers a new project with its first eligible record or coverage. The [checkpoint procedure](../skills/assess-findings/references/record-checkpoints.md) uses trusted repository tools where available. Required checks must pass. Writers verify any rules that automation leaves uncovered, including all rules when no validator exists. No desktop reader is required.
 

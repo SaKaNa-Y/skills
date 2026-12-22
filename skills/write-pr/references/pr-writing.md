@@ -24,6 +24,13 @@ claims they affect. Keep this title style and body template.
    issue scope. Use the agreement, issue and applicable Working Records.
    For direct record access, respect the history gate and require a valid
    Records v1 `records.json` with a unique project match inside the root.
+   Use the known record or explicit project. Otherwise compare all valid
+   repository addresses offline, including equivalent GitHub SSH and HTTPS
+   forms. Use an established full repository ID only for an absent address.
+   For a missing address without that convention, retain a matching full ID
+   as a tentative candidate alongside explicit matches. Resolve uncertainty
+   before using project guidance. An invalid address disables matching for
+   that entry. Keep forks separate.
    If access or identity is unresolved, report that limit to the caller
    and use the available handoff and other evidence.
    If essential author intent is still unknown after checking these sources, ask

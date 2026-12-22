@@ -4,7 +4,7 @@ description: Experience a source-accessible library or developer tool through ou
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.21"
+  version: "2026.12.22"
 ---
 
 # Just Use It

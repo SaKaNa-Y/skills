@@ -3,7 +3,7 @@ name: investigate-with-evidence
 description: Resolve a bounded factual question through matching sources and, when needed, controlled execution. Use when expansion or claim challenges need evidence, or when the user asks to investigate a concrete fact.
 metadata:
   author: sakana
-  version: "2026.12.21"
+  version: "2026.12.22"
 ---
 
 # Investigate with Evidence
@@ -33,7 +33,7 @@ Continue with permitted handoff evidence and independent sources. Do not install
 
 With history open and the method available, [check the collection](../assess-findings/references/records.md#check-the-collection) and [query related work](../assess-findings/references/records.md#use-the-relationship-map) before choosing decisive evidence. For inherited records, apply the [identity and freshness rules](../assess-findings/references/records.md#qualify-evidence-on-entry). Carry unresolved source correspondence and relationships into the answer. Return the receipt and observations to the caller. Before persistent capture, apply [record eligibility](../assess-findings/references/records.md#establish-record-eligibility) and the shared handoff and save rules.
 
-For project work, read the applicable upstream instructions in the current checkout. If recorded project experience can change the experiment, use the same access rules above. When permitted, match the repository to its declared directory and read its AGENTS.md if present. Continue without a lookup when no store is configured.
+For project work, read the applicable upstream instructions in the current checkout. If recorded project experience can change the experiment, use the same access rules above. When permitted, [resolve the project](../assess-findings/references/records.md#locate-the-project-and-record) before reading its AGENTS.md. If the match is uncertain, leave the guide unopened and continue independent checks. Continue without a lookup when no store is configured.
 
 Identify the fact to determine, its relevant conditions and version, and what different answers would change. Reuse evidence already obtained when its source, conditions, and freshness still fit. Return adjacent issues to the caller separately.
 

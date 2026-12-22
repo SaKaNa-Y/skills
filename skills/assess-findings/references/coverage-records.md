@@ -4,7 +4,7 @@ Use this contract when a workflow records actual engineering usage, including su
 
 ## Project navigation and batch evidence
 
-Use a separate directory for each verified target repository within the configured records root. Reuse existing project and batch paths. A branch or temporary checkout is an execution location, not a new project identity. Distinguish independently targeted forks and cross-repository evidence from coverage of the target itself.
+Resolve the [declared project](records.md#locate-the-project-and-record) before opening or creating coverage. Keep each project's coverage in its own directory, even when two projects use one repository. Reuse its existing batch paths. Retain the actual repository and revision with the execution evidence. A branch or temporary checkout is an execution location, not a new project identity. Distinguish independently targeted forks and cross-repository evidence from coverage of the target itself.
 
 ```text
 <records-root>/<project>/

@@ -4,7 +4,7 @@ description: Browse working records, their recorded status, and the evidence beh
 disable-model-invocation: true
 metadata:
   author: sakana
-  version: "2026.12.20"
+  version: "2026.12.22"
 ---
 
 # Browse Records
@@ -26,7 +26,13 @@ identifiers, commands, original quotations, and historical evidence.
 
 Respect the active workflow's history gate. With history closed, defer all record reads and report that limit. Otherwise use the current explicit instruction, applicable project guidance, then global configuration to locate the records root. Reuse a known location. If unknown or inaccessible, identify the missing location or access. Do not create a store.
 
-Read `records.json` first. Require `type` equal to `records`, integer `schemaVersion` equal to 1, a stable nonempty source `id` and a `projects` array. Require unique nonempty project IDs and distinct relative directory paths inside the root. Reject duplicate keys, overlapping directories, redirects, empty components, `.`, `..`, `#` and backslashes. If the declaration is missing, invalid or unsupported, report the path and cause and stop the view. Never infer a collection from filenames. Match the project by repository identity or another unambiguous ID. A missing project stays unregistered.
+Read `records.json` first. Require `type` equal to `records`, integer `schemaVersion` equal to 1, a stable nonempty source `id` and a `projects` array. Require unique nonempty project IDs and distinct relative directory paths inside the root. Require a regular manifest and IDs without surrounding whitespace. Reject duplicate keys, overlapping or aliased directories, redirects, absolute or drive-prefixed paths, `#`, backslashes and empty, `.`, `..`, `.git`, `.venv` or `__pycache__` components. Check actual directories, including nested paths. A missing, unsupported or invalid required declaration stops the view. Report the path and cause. Never infer a collection from filenames.
+
+Read optional `name` and `repositoryUrl` independently. Show a nonblank single-line name or the relative path. Show only a direct credential-free HTTPS or SSH repository address, including `git@host:owner/repo.git`. Reject personal usernames, aliases, checkout paths, page links, queries and fragments. Report each invalid field by project and reason, hiding its value. A missing field needs no warning. Preserve usable fields.
+
+Use the known record's project or the explicit choice. Resolve conflicts first. Otherwise compare repository addresses offline. On GitHub match the full owner and repository ignoring case, a trailing slash, clone suffix and standard HTTPS versus SSH spelling. Keep forks separate. On other hosts preserve the path, port and transport. Only if the address is absent, include a complete host, owner and repository ID match under an established convention. Without an established convention, include a plausible complete ID as a tentative candidate. An invalid address disables both matches. Never generate a link from an ID.
+
+Use a unique, unambiguous match. For competing or tentative matches, show each name, stable ID, reason and address. Use relative directories when addresses cannot distinguish namesakes. Wait for selection before expanding one project. A name, branch, directory or host prefix alone cannot select it. Leave the collection unchanged, including missing and empty projects.
 
 Default to the current or clearly identified project. When no project is identified, show the root's project directory and recorded summaries instead of expanding every project. Within a project, show active Findings, Improvements and Explorations separately, with archived counts and a link to archived records. Honor explicit category, item, group and lifecycle scope; “only Improvements” selects the recorded Improvements. Keep lifecycle scope separate: a category or keyword filter retains the active-only default unless the user asks to include archived items. On follow-up, retain applicable scope and replace only the dimensions the user changes; an explicit whole-group request selects its recorded members.
 
@@ -46,7 +52,7 @@ For these limits, `resumed` must replace the matching `paused` decision. For `pr
 
 Read the event date from the level-two `YYYY-MM-DD` heading. `Undated` means unknown. Flag structured decisions outside those sections and exclude them from current decisions. For each `Check`, read the phase, optional `for` decision and optional pinned commit from the current level-three heading. A new heading at the same or higher level ends that context. Count only the inline results under that attempt. Follow `covers` to the agreed cases of that decision. Keep `tool` diagnostics separate. A report, shared result or shared PR adds no case credit. A `Disposition` applies only to its result, stage and target. Report missing or conflicting references. An unpinned attempt cannot establish coverage on the current head.
 
-Show `Work` as last reported progress. Keep `Next action` instructions marked `now` separate from `after-merge` plans. Only a confirmed merge of the relevant delivery makes a retest due. If the delivery is ambiguous, report that gap. Preserve explicit holds. Show missing instructions as unknown. A routine suggestion to await review cannot fill the recorded next action column. Read only the saved evidence. Never run a validator, synchronize a PR or write a file while browsing.
+Show `Work` as last reported progress. Keep `Next action` instructions marked `now` separate from `after-merge` plans. Keep each fix, role and recorded review separate. A single fix PR supplies the default merge condition. Include all additional required PRs in the instruction. A reference alone supplies no condition. With several fixes, use the stated set or report the ambiguity. A retest becomes due only when the recorded evidence confirms all required merges. Preserve explicit holds. Show missing instructions as unknown. A routine suggestion to await review cannot fill the recorded next action column. Read only the saved evidence. Never run a validator, synchronize a PR or write a file while browsing.
 
 ## Preserve record meaning
 

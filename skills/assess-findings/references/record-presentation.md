@@ -10,11 +10,11 @@ Keep the repository purpose, reading instructions and a Projects table:
 
 `Project | Findings | Improvements | Explorations | Archived records`
 
-Link each project name to its README. Each category column counts its active items, including deferred work. Archived records count all archived items. Count each indexed identity once. Keep item-level conclusions in the project overview and primary record.
+Link each project name to its README. Fall back to the relative directory or ID. Distinguish namesakes with the confirmed addresses, or the directories when addresses are shared or missing. Each category column counts its active items, including deferred work. Archived records count all archived items. Count each indexed identity once. Keep item-level conclusions in the project overview and primary record.
 
 ## Project overview
 
-Start with the project title, repository link and link to the root overview. Use this section order in every project:
+Start with the project title, stable ID and a link to the root overview. Show a repository only from a valid explicit address. Link it when the web destination is known. Link `ABOUT.md` if present. Preserve the author's introduction and project documents. A placeholder alone needs no evidence link. Use this section order in every project:
 
 1. Findings
 2. Improvements
@@ -36,7 +36,7 @@ Archived records use:
 
 Link each Item to the current summary of its independent primary record. Type is the item’s category at archival. State whether the accepted problem or outcome is resolved and why the item was archived in Outcome and reason. For example, `Both ordering cases passed on the integrated calendar.` or `The owner chose to keep the manual workflow.` A bare `Archived`, `Done` or `See record` leaves the reason missing. Keep detailed dates, acceptance evidence, limitations and reopening conditions in the primary record.
 
-Coverage and supporting material links the existing usage and exploration indexes. Link the evidence directory when present. Primary records and coverage indexes own their detailed evidence links. Keep batch narratives, assessment history and repeated aggregate counts out of the project introduction. A coverage index is optional when no coverage account exists. The project README owns the item inventory.
+Coverage and supporting material links the existing usage and exploration indexes. Link the evidence directory when it contains evidence. Primary records and coverage indexes own their detailed evidence links. Keep batch narratives, assessment history and repeated aggregate counts out of the project introduction. A coverage index is optional when no coverage account exists. The project README owns the item inventory.
 
 ## Delivery notation
 

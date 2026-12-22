@@ -3,7 +3,7 @@ name: review-change
 description: Review a PR, branch, commit range or working-tree change against project standards and its intended requirements. Use for code review, review since a fixed point, or the review stage of implementation. Use the requested or established conversation language from the first progress message.
 metadata:
   author: sakana
-  version: "2026.12.21"
+  version: "2026.12.22"
 ---
 
 # Review Change
@@ -20,7 +20,7 @@ A skill mention and a PR link carry no language request. Use the conversation la
 
 ## 1. Identify the change
 
-When history permits, the coordinator checks the configured Records v1 `records.json` and matches the target by repository identity to its declared path inside the root. Use the project AGENTS.md there to choose checks. If the declaration or match fails, report that limit and continue the review with other available sources.
+While history is closed, defer the entire Records lookup. Once permitted, the coordinator checks the configured Records v1 `records.json` and resolves the known record or selected project inside the root. With only a repository, compare all valid repository addresses offline, including equivalent GitHub SSH and HTTPS forms. Use an established full repository ID only when the address is absent. For a missing address without an established convention, keep a matching full ID as a tentative candidate alongside explicit matches. An invalid address blocks automatic matching for that entry. Keep forks distinct and require a unique, unambiguous match. Use the project AGENTS.md there to choose checks. If the declaration or match fails, report that limit and continue the review with other available sources.
 
 Recover the requested target and comparison point from the user, active task and repository state. Resolve refs and inspect the worktree before selecting a diff. Ask only when a remaining ambiguity would change what gets reviewed.
 

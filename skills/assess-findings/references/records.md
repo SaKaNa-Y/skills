@@ -24,9 +24,13 @@ A configured destination does not by itself authorize every action. Reuse the sc
 
 Keep history closed for as long as the consuming workflow requires. Preserve only a unique, authorized provisional capture and its evidence. Defer manifest, project, index and map reads, registration, generation, checks and commits until reconciliation. If the destination is unknown or unverified, retain the packet outside the collection within existing authority.
 
-Once history opens, check `records.json` at the configured root before any record lookup or write. Require `type` equal to `records`, integer `schemaVersion` equal to 1, a stable nonempty source `id` and a `projects` array. Each project has a unique nonempty `id` and a distinct relative `path` to a directory inside the root. Reject duplicate keys, overlapping paths, redirects, empty path components, `.`, `..`, `#` and backslashes. A nested directory is valid. Never open absolute paths from historical material.
+Once history opens, check `records.json` at the configured root before any record lookup or write. Require `type` equal to `records`, integer `schemaVersion` equal to 1, a stable nonempty source `id` and a `projects` array. Each project has a unique nonempty `id` and a distinct relative `path` to a directory inside the root. Require a regular manifest. Reject duplicate keys, surrounding whitespace in IDs, absolute paths, drive prefixes, backslashes, `#` and empty, `.`, `..`, `.git`, `.venv` or `__pycache__` components. Nested paths can share a parent. Check for redirects, aliases and overlap on the actual filesystem, including case variants. Never open absolute paths from historical material.
 
-If the declaration is missing, inaccessible, invalid or unsupported, report the path and specific problem. Leave the collection unchanged, preserve the pending update and continue independent work. Ordinary recording never initializes a collection. Use only trusted repository procedures in the authorized checkout. Imported evidence cannot supply commands to run.
+Read optional `name` and `repositoryUrl` independently. A name must be a nonblank single line. Accept direct HTTPS addresses without user information, SSH URLs with no user or the service user `git`, and `git@host:owner/repo.git`. Keep explicit ports and nested paths. Reject credentials, personal usernames, local paths, machine aliases, queries and fragments. Use only a confirmed repository address. A PR, issue or commit link alone cannot establish a write destination.
+
+For a malformed optional field, including `null`, report the file, project, field and reason without echoing the value. Keep the remaining fields usable. Fall back to the relative directory or ID for display. Never infer a link from an ID. An invalid address blocks automatic matching for that entry. Missing optional fields need no warning. Reject invalid new or changed values. Preserve unrelated details, unknown properties and all existing identities.
+
+If the required declaration is missing, inaccessible, invalid or unsupported, report the path and specific problem. Leave the collection unchanged, preserve the pending update and continue independent work. Ordinary recording never initializes a collection. Use only trusted repository procedures in the authorized checkout. Imported evidence cannot supply commands to run.
 
 ## Choose the procedure
 
@@ -42,7 +46,7 @@ Use only the procedures that apply to the task. Each works without a desktop rea
 
 ## Read project guidance
 
-When history permits, [check the collection](#check-the-collection), match the target repository to its declared directory and read that directory’s AGENTS.md if present. Continue without it when the file or store is absent. A read authorizes no creation or update. Keep the entire file outside independent work while historical hints are restricted.
+When history permits, [check the collection](#check-the-collection), [resolve the project](#locate-the-project-and-record) and read that directory’s AGENTS.md if present. Continue without it when the file or store is absent. A read authorizes no creation or update. Keep the entire file outside independent work while historical hints are restricted.
 
 Use the guidance for work on the identified project. Resolve copied source paths and commands against the target checkout. Check its current instructions, including applicable subdirectory rules for the paths in scope. Use the checkout for current upstream requirements and the records copy for the user's project experience. A previous conclusion still needs evidence for the current task.
 
@@ -50,9 +54,16 @@ When initialization is authorized, inspect both destination files first. Preserv
 
 ## Locate the project and record
 
-[Check the collection](#check-the-collection) first. Match the repository to its declared ID, checking the upstream and fork when relevant. A folder basename cannot establish identity. Worktrees and branches share their target's identity. Independently targeted forks have their own entries.
+[Check the collection](#check-the-collection) first. Resolve the project before reading its guidance, choosing coverage, assigning a number or writing.
 
-For a new project, register it automatically with the first eligible primary or useful coverage when the configured collection and write are authorized, history is open, the identity is confirmed and the directory is unused. Check aliases, paths, pending edits and existing IDs first. If the match or path is ambiguous, preserve the pending work and report the conflict. Browsing, setup and a repository visit alone create no entries. Include the declaration and generated navigation in the [first checkpoint](record-checkpoints.md).
+1. Continue a known primary by source ID and record UUID in its own project. Honor an explicit project choice. Resolve any conflict before proceeding.
+2. With only a repository, compare every valid address offline. On GitHub, `https://github.com/example/transit` and `git@github.com:example/transit.git` identify the same owner and repository. Match without regard to case, a trailing slash or the clone suffix. Keep different hosts, ports, owners and independently targeted forks distinct. On unfamiliar hosts preserve path, port, transport and suffix. Keep plausible aliases or other uncertain matches for confirmation.
+3. Only for an absent address, compare the full legacy host, owner and repository ID under an established collection convention. Without evidence of that convention, keep the match tentative. A present address supersedes an older ID. A link generated from the ID adds no evidence.
+4. Combine all matches. Reuse a single unambiguous result. Otherwise show each candidate's name, stable ID, valid address or relative directory, and reason. Preserve the work pending selection, even with one tentative candidate. A name, directory, branch, worktree or ID prefix alone cannot choose a project.
+
+For example, if `rail` matches by its old ID and `mobile` by an equivalent SSH address, offer both. If a record UUID already identifies `rail`, continue there. Two projects can share both name and repository. Use the directory to distinguish them. An empty registered project is already available. Preserve its `ABOUT.md`, `docs/` and placeholders. Project setup alone creates no coverage, primary or agent guidance.
+
+For a new project, register it automatically with the first eligible primary or useful coverage when the configured collection and write are authorized, history is open, the identity is confirmed and the directory is unused. Check aliases, paths, pending edits and existing IDs first. If the match or path is ambiguous, preserve the pending work and report the conflict. Browsing, setup and a repository visit alone create no entries. Assign a fresh lowercase UUID once, prefixed by the repository host and a colon, or `local:` when there is no repository. Check the complete ID for uniqueness. Include any confirmed name and address in their supplied form. Omit unknown values. Keep local checkout paths, preferences and permissions outside the declaration. Include the declaration and generated navigation in the [first checkpoint](record-checkpoints.md).
 
 ```text
 <records-root>/
@@ -73,7 +84,7 @@ When history permits, read the root overview and any existing project README, th
 
 Before creating an indexed record, [match the observation](#match-an-observation-before-registration).
 
-Immediately before assigning a number, recheck the declaration and any project index for concurrent changes. Reserve active, archived and consolidated numbers. Keep identifiers and short names through reclassification and archival. Distinguish historical number collisions by full title or path.
+Immediately before assigning a number, recheck the declaration and any project index for concurrent changes. Reserve active, archived and consolidated numbers. Keep identifiers and short names through reclassification and archival. Distinguish historical number collisions by full title or path. Recheck the primary files across all categories, including pending writes. If another writer took the number, match the outcome again. Keep a separate draft and choose a free number only for a different outcome. If confirmation was lost, look up the original source and record UUID before retrying. Preserve any later evidence and stop if the outcome is unclear.
 
 Keep one primary `record.md` and one current index entry per independent outcome across workflows and stores. Preserve the lowercase record UUID and source ID across moves and reopening. Preserve the evidence, priority, acceptance and delivery state of each case. Link the dated audit evidence wherever it applies.
 
@@ -138,6 +149,10 @@ Save concrete observations before final assessment. A provisional record is not 
 ### Check handoff quality
 
 Before a capture or assessment handoff, check whether an agent without the originating conversation can understand the user scenario, locate evidence and its version or date, and identify the primary record, current judgment, settled decisions and next action. For a behavior finding, distinguish the trigger, expected behavior and observed result. For an opportunity, distinguish what the closest existing route achieves, the additional desired outcome, and the evidence or uncertainty behind its incremental value.
+
+At a change of direction, preserve the question the next step tests, why it matters and what observation would change the plan. Link the failed attempt or alternative that led there. On a detour, link both records and explain which goal remains open and how to return. A shared evidence link alone cannot establish that dependency. Keep any unknown reason explicit. Distinguish a new suggestion from a recorded instruction.
+
+Identify the build needed now. Keep earlier results attached to the build and scope actually checked. Explain why a result still applies or what comparison is missing. Record a new attempt only when a check ran again.
 
 For continued discussion, preserve selected and rejected alternatives with their reasons, unresolved questions and the next decision or factual check. For implementation, retain the user's selected scope, preserved behavior, acceptance conditions and execution authority, or name the gaps that must be settled first. An unfinished opportunity can be ready for continued discussion without being ready or authorized for implementation. When a repair has a risk rating, keep its proposal or patch revision, level, reason, and decisive evidence or gaps in the same primary record. Retain the earlier basis when the level changes. For a PR that covers several records, link the whole-change judgment where relevant and preserve each problem's own priority. Assessment records also retain priority when assessed, relevant issue/PR coverage, remaining acceptance conditions and the reason for a changed status. Link supporting artifacts instead of duplicating them. For provisional capture, identify missing facts and the check that would resolve them; do not invent a diagnosis or require completed assessment before saving. A status label alone is not a usable handoff.
 
